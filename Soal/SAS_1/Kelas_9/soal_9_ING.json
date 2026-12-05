@@ -1,0 +1,475 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Inggris",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>A cheetah is ______ than a lion.</b>",
+      "pilihan_jawaban": [
+        "A. more fast",
+        "B. fast",
+        "C. faster",
+        "D. fastest"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "<b>Determine whether each sentence is grammatically correct (True) or incorrect (False)!</b>",
+      "pernyataan": [
+        "1. A car is faster than a bicycle.",
+        "2. This book is more good than that one.",
+        "3. My sister is taller than me."
+      ],
+      "kunci_jawaban": {
+        "1": "B",
+        "2": "S",
+        "3": "B"
+      }
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Agnes is the ______ girl in the class.</b>",
+      "pilihan_jawaban": [
+        "A. more confident",
+        "B. most confident",
+        "C. confidentest",
+        "D. confidenter"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>An electric light shines ______ than a candle does, but the sun shines ______.</b>",
+      "pilihan_jawaban": [
+        "A. brighter, brightly",
+        "B. more brightly, most brightly",
+        "C. more bright, most bright",
+        "D. brightly, most brightly"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>SUMATRAN ELEPHANTS</b><br><br>Sumatran elephants are a type of Asian elephant, and their scientific name is <i>Elephas maximus sumatranus</i>. They come from Sumatra. These elephants are the smallest among Asian elephants. They can be as long as 6 meters, and their height is between 1.5 to 2.7 meters. They are quite heavy, weighing around 5 tons.<br><br>APPEARANCE<br>In terms of their appearance, Sumatran elephants have colorful skin with a few spots that are not colored, and they are almost bald and grey. They are round in shape, with small ears and long trunks. Both male and female Sumatran elephants have tusks. Male tusks are visible but not very long, while female tusks are short and often hidden under their upper lip. Sometimes, female elephants don't have tusks at all. These big animals use their trunks for many things, such as taking up water, grabbing objects, breathing, smelling, showering, and making sounds.<br><br>HABITS<br>Sumatran elephants are social animals. They live in groups of 20 to 35, or sometimes as few as 2 or 3 elephants. The biggest and oldest female leads the group. When male elephants become teenagers, they are on their own and only return to the group for mating. Female elephants stay with the group, taking care of the young ones. In the group, there is a strong bond between them.<br><br>BREEDING SYSTEM<br>Regarding their breeding habits, there is not much information, but it is known that they mate throughout the year. The most common time for breeding is during the rainy season. Female Sumatran elephants are pregnant for about 22 months, and they give birth to one baby every four years. When born, these elephants weigh about 100 kg or even less.<br><br><b>Who leads a herd of Sumatran elephants?</b>",
+      "pilihan_jawaban": [
+        "A. The biggest and oldest female elephant",
+        "B. The female that has given birth most recently",
+        "C. The female with the longest visible tusks",
+        "D. Any female accompanied by teenage males"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>SUMATRAN ELEPHANTS</b><br><br>Sumatran elephants are a type of Asian elephant, and their scientific name is <i>Elephas maximus sumatranus</i>. They come from Sumatra. These elephants are the smallest among Asian elephants. They can be as long as 6 meters, and their height is between 1.5 to 2.7 meters. They are quite heavy, weighing around 5 tons.<br><br>APPEARANCE<br>In terms of their appearance, Sumatran elephants have colorful skin with a few spots that are not colored, and they are almost bald and grey. They are round in shape, with small ears and long trunks. Both male and female Sumatran elephants have tusks. Male tusks are visible but not very long, while female tusks are short and often hidden under their upper lip. Sometimes, female elephants don't have tusks at all. These big animals use their trunks for many things, such as taking up water, grabbing objects, breathing, smelling, showering, and making sounds.<br><br>HABITS<br>Sumatran elephants are social animals. They live in groups of 20 to 35, or sometimes as few as 2 or 3 elephants. The biggest and oldest female leads the group. When male elephants become teenagers, they are on their own and only return to the group for mating. Female elephants stay with the group, taking care of the young ones. In the group, there is a strong bond between them.<br><br>BREEDING SYSTEM<br>Regarding their breeding habits, there is not much information, but it is known that they mate throughout the year. The most common time for breeding is during the rainy season. Female Sumatran elephants are pregnant for about 22 months, and they give birth to one baby every four years. When born, these elephants weigh about 100 kg or even less.<br><br><b>According to the text, which function is <u>NOT</u> mentioned as a use of the elephant's trunk?</b>",
+      "pilihan_jawaban": [
+        "A. Showering and smelling",
+        "B. Defending the herd against predators",
+        "C. Taking up water and grabbing objects",
+        "D. Breathing and making sounds"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>SUMATRAN ELEPHANTS</b><br><br>Sumatran elephants are a type of Asian elephant, and their scientific name is <i>Elephas maximus sumatranus</i>. They come from Sumatra. These elephants are the smallest among Asian elephants. They can be as long as 6 meters, and their height is between 1.5 to 2.7 meters. They are quite heavy, weighing around 5 tons.<br><br>APPEARANCE<br>In terms of their appearance, Sumatran elephants have colorful skin with a few spots that are not colored, and they are almost bald and grey. They are round in shape, with small ears and long trunks. Both male and female Sumatran elephants have tusks. Male tusks are visible but not very long, while female tusks are short and often hidden under their upper lip. Sometimes, female elephants don't have tusks at all. These big animals use their trunks for many things, such as taking up water, grabbing objects, breathing, smelling, showering, and making sounds.<br><br>HABITS<br>Sumatran elephants are social animals. They live in groups of 20 to 35, or sometimes as few as 2 or 3 elephants. The biggest and oldest female leads the group. When male elephants become teenagers, they are on their own and only return to the group for mating. Female elephants stay with the group, taking care of the young ones. In the group, there is a strong bond between them.<br><br>BREEDING SYSTEM<br>Regarding their breeding habits, there is not much information, but it is known that they mate throughout the year. The most common time for breeding is during the rainy season. Female Sumatran elephants are pregnant for about 22 months, and they give birth to one baby every four years. When born, these elephants weigh about 100 kg or even less.<br><br><b>What can be inferred about the lifestyle of male Sumatran elephants after reaching adolescence?</b>",
+      "pilihan_jawaban": [
+        "A. They form permanent leadership roles in newly established herds.",
+        "B. They remain with their birth group to assist in raising new calves.",
+        "C. They live mostly independent lives, returning to the group primarily for reproduction.",
+        "D. They are permanently banned from ever interacting with any elephant group again."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>SUMATRAN ELEPHANTS</b><br><br>Sumatran elephants are a type of Asian elephant, and their scientific name is <i>Elephas maximus sumatranus</i>. They come from Sumatra. These elephants are the smallest among Asian elephants. They can be as long as 6 meters, and their height is between 1.5 to 2.7 meters. They are quite heavy, weighing around 5 tons.<br><br>APPEARANCE<br>In terms of their appearance, Sumatran elephants have colorful skin with a few spots that are not colored, and they are almost bald and grey. They are round in shape, with small ears and long trunks. Both male and female Sumatran elephants have tusks. Male tusks are visible but not very long, while female tusks are short and often hidden under their upper lip. Sometimes, female elephants don't have tusks at all. These big animals use their trunks for many things, such as taking up water, grabbing objects, breathing, smelling, showering, and making sounds.<br><br>HABITS<br>Sumatran elephants are social animals. They live in groups of 20 to 35, or sometimes as few as 2 or 3 elephants. The biggest and oldest female leads the group. When male elephants become teenagers, they are on their own and only return to the group for mating. Female elephants stay with the group, taking care of the young ones. In the group, there is a strong bond between them.<br><br>BREEDING SYSTEM<br>Regarding their breeding habits, there is not much information, but it is known that they mate throughout the year. The most common time for breeding is during the rainy season. Female Sumatran elephants are pregnant for about 22 months, and they give birth to one baby every four years. When born, these elephants weigh about 100 kg or even less.<br><br><b>Determine whether each of the following statements is True or False based on the text!</b>",
+      "pernyataan": [
+        "1. Female Sumatran elephants always possess long, clearly visible tusks.",
+        "2. Female elephants stay with their group to take care of the young ones.",
+        "3. Sumatran elephants can reach a body length of up to 6 meters."
+      ],
+      "kunci_jawaban": {
+        "1": "S",
+        "2": "B",
+        "3": "B"
+      }
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>Orangutan</b><br><br>In Southeast Asia, there are big apes called orangutan in the Malay language, or the \"jungle man.\" Native to Indonesia and Malaysia, they are only found on Kalimantan Island and the northern parts of Sumatra Island.<br><br><i>Behavior</i><br>Orangutans mostly live in trees. They travel from tree to tree through the branches using their long limbs. They seldom roam on the ground. As they find it hard going through treetops, each day they only climb a few hundreds of meter. On the tops of trees, they build a nest. Older males are often found travelling and sleeping on the ground.<br><br><i>Physical Description</i><br>Male orangutans can reach a little below 1 m tall and weigh around 77 kg. The females are smaller, only around three-quarter of a meter tall and half the weight of the male. Both male and female orangutans have coarse, long, reddish-brown fur. Appearance-wise, the males are different. Their cheeks are puffy and they have a kind of pouch hanging from their throat, which contains air sacks. These sacks are needed to make loud groans that can be heard from far distance.<br><br><i>Diet</i><br>Orangutans eat mostly fruit, young leaves, inner bark, and eggs. In the dry season, they built up fat reserves to anticipate the monsoon season, which lasts from April through October, when food is much less available.<br><br><i>Mating System and Baby Orangutan</i><br>Orangutans like to live alone. They travel and find food on their own and gather only for mating. Female orangutans look for adult males when they are ready to mate. Each pair will stay together until the female is pregnant, which takes a few days. Then they will separate. Like humans, orangutans experience about nine months of pregnancy. One baby is born to a female orangutan every four to eight years. Until they stop breastfeeding at about three years old, infant orangutans remain very dependent on their mothers. In the next three to five years, they learn to be more independent and are completely independent by the age of eight. Sometimes orangutan mothers pair up for a few days, during which time their infants become playmates.<br><br><i>Dangers</i><br>People hunt orangutans continuously, although there is a policy against killing, owning or exporting them. Their natural habitat is fast disappearing due to illegal logging, forest cleaning for palm oil and forest burning. In the 90s, in Sumatra and Kalimantan, thousands of orangutans were killed, and the habitat of thousands more was destroyed in major forest fires. Those fires and killings were a threat to the existence of orangutans.<br><br><b>Why do male orangutans have a throat pouch containing air sacks?</b>",
+      "pilihan_jawaban": [
+        "A. To produce loud groans that can be heard from a long distance.",
+        "B. To store excess fat and nutrients for the monsoon season.",
+        "C. To carry young infants when traveling through treetops.",
+        "D. To help them maintain balance while swinging on branches."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>Orangutan</b><br><br>In Southeast Asia, there are big apes called orangutan in the Malay language, or the \"jungle man.\" Native to Indonesia and Malaysia, they are only found on Kalimantan Island and the northern parts of Sumatra Island.<br><br><i>Behavior</i><br>Orangutans mostly live in trees. They travel from tree to tree through the branches using their long limbs. They seldom roam on the ground. As they find it hard going through treetops, each day they only climb a few hundreds of meter. On the tops of trees, they build a nest. Older males are often found travelling and sleeping on the ground.<br><br><i>Physical Description</i><br>Male orangutans can reach a little below 1 m tall and weigh around 77 kg. The females are smaller, only around three-quarter of a meter tall and half the weight of the male. Both male and female orangutans have coarse, long, reddish-brown fur. Appearance-wise, the males are different. Their cheeks are puffy and they have a kind of pouch hanging from their throat, which contains air sacks. These sacks are needed to make loud groans that can be heard from far distance.<br><br><i>Diet</i><br>Orangutans eat mostly fruit, young leaves, inner bark, and eggs. In the dry season, they built up fat reserves to anticipate the monsoon season, which lasts from April through October, when food is much less available.<br><br><i>Mating System and Baby Orangutan</i><br>Orangutans like to live alone. They travel and find food on their own and gather only for mating. Female orangutans look for adult males when they are ready to mate. Each pair will stay together until the female is pregnant, which takes a few days. Then they will separate. Like humans, orangutans experience about nine months of pregnancy. One baby is born to a female orangutan every four to eight years. Until they stop breastfeeding at about three years old, infant orangutans remain very dependent on their mothers. In the next three to five years, they learn to be more independent and are completely independent by the age of eight. Sometimes orangutan mothers pair up for a few days, during which time their infants become playmates.<br><br><i>Dangers</i><br>People hunt orangutans continuously, although there is a policy against killing, owning or exporting them. Their natural habitat is fast disappearing due to illegal logging, forest cleaning for palm oil and forest burning. In the 90s, in Sumatra and Kalimantan, thousands of orangutans were killed, and the habitat of thousands more was destroyed in major forest fires. Those fires and killings were a threat to the existence of orangutans.<br><br><b>According to the text, when is food much less available for orangutans?</b>",
+      "pilihan_jawaban": [
+        "A. During the dry season before April.",
+        "B. During the monsoon season from April through October.",
+        "C. When female orangutans are pregnant.",
+        "D. When older males travel on the ground."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>Orangutan</b><br><br>In Southeast Asia, there are big apes called orangutan in the Malay language, or the \"jungle man.\" Native to Indonesia and Malaysia, they are only found on Kalimantan Island and the northern parts of Sumatra Island.<br><br><i>Behavior</i><br>Orangutans mostly live in trees. They travel from tree to tree through the branches using their long limbs. They seldom roam on the ground. As they find it hard going through treetops, each day they only climb a few hundreds of meter. On the tops of trees, they build a nest. Older males are often found travelling and sleeping on the ground.<br><br><i>Physical Description</i><br>Male orangutans can reach a little below 1 m tall and weigh around 77 kg. The females are smaller, only around three-quarter of a meter tall and half the weight of the male. Both male and female orangutans have coarse, long, reddish-brown fur. Appearance-wise, the males are different. Their cheeks are puffy and they have a kind of pouch hanging from their throat, which contains air sacks. These sacks are needed to make loud groans that can be heard from far distance.<br><br><i>Diet</i><br>Orangutans eat mostly fruit, young leaves, inner bark, and eggs. In the dry season, they built up fat reserves to anticipate the monsoon season, which lasts from April through October, when food is much less available.<br><br><i>Mating System and Baby Orangutan</i><br>Orangutans like to live alone. They travel and find food on their own and gather only for mating. Female orangutans look for adult males when they are ready to mate. Each pair will stay together until the female is pregnant, which takes a few days. Then they will separate. Like humans, orangutans experience about nine months of pregnancy. One baby is born to a female orangutan every four to eight years. Until they stop breastfeeding at about three years old, infant orangutans remain very dependent on their mothers. In the next three to five years, they learn to be more independent and are completely independent by the age of eight. Sometimes orangutan mothers pair up for a few days, during which time their infants become playmates.<br><br><i>Dangers</i><br>People hunt orangutans continuously, although there is a policy against killing, owning or exporting them. Their natural habitat is fast disappearing due to illegal logging, forest cleaning for palm oil and forest burning. In the 90s, in Sumatra and Kalimantan, thousands of orangutans were killed, and the habitat of thousands more was destroyed in major forest fires. Those fires and killings were a threat to the existence of orangutans.<br><br><b>What can be inferred about female orangutans based on the section about their mating and parenting habits?</b>",
+      "pilihan_jawaban": [
+        "A. They rely heavily on male orangutans to help feed and protect their young.",
+        "B. They permanently stay in large social groups to raise their offspring together.",
+        "C. They invest several consecutive years in caring for a single infant before it becomes fully independent.",
+        "D. They leave their infants to fend for themselves immediately after breastfeeding ends at age three."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>Orangutan</b><br><br>In Southeast Asia, there are big apes called orangutan in the Malay language, or the \"jungle man.\" Native to Indonesia and Malaysia, they are only found on Kalimantan Island and the northern parts of Sumatra Island.<br><br><i>Behavior</i><br>Orangutans mostly live in trees. They travel from tree to tree through the branches using their long limbs. They seldom roam on the ground. As they find it hard going through treetops, each day they only climb a few hundreds of meter. On the tops of trees, they build a nest. Older males are often found travelling and sleeping on the ground.<br><br><i>Physical Description</i><br>Male orangutans can reach a little below 1 m tall and weigh around 77 kg. The females are smaller, only around three-quarter of a meter tall and half the weight of the male. Both male and female orangutans have coarse, long, reddish-brown fur. Appearance-wise, the males are different. Their cheeks are puffy and they have a kind of pouch hanging from their throat, which contains air sacks. These sacks are needed to make loud groans that can be heard from far distance.<br><br><i>Diet</i><br>Orangutans eat mostly fruit, young leaves, inner bark, and eggs. In the dry season, they built up fat reserves to anticipate the monsoon season, which lasts from April through October, when food is much less available.<br><br><i>Mating System and Baby Orangutan</i><br>Orangutans like to live alone. They travel and find food on their own and gather only for mating. Female orangutans look for adult males when they are ready to mate. Each pair will stay together until the female is pregnant, which takes a few days. Then they will separate. Like humans, orangutans experience about nine months of pregnancy. One baby is born to a female orangutan every four to eight years. Until they stop breastfeeding at about three years old, infant orangutans remain very dependent on their mothers. In the next three to five years, they learn to be more independent and are completely independent by the age of eight. Sometimes orangutan mothers pair up for a few days, during which time their infants become playmates.<br><br><i>Dangers</i><br>People hunt orangutans continuously, although there is a policy against killing, owning or exporting them. Their natural habitat is fast disappearing due to illegal logging, forest cleaning for palm oil and forest burning. In the 90s, in Sumatra and Kalimantan, thousands of orangutans were killed, and the habitat of thousands more was destroyed in major forest fires. Those fires and killings were a threat to the existence of orangutans.<br><br>Read the following statements about orangutans carefully:<br><br>(1) Female orangutans are taller and heavier than male orangutans.<br>(2) Orangutans build up fat reserves in the dry season to prepare for the monsoon season.<br>(3) Infant orangutans become completely independent by the age of eight.<br>(4) Older male orangutans strictly avoid traveling or sleeping on the ground.<br><br><b>Which combination of statements is <u>CORRECT</u> based on the text?</b>",
+      "pilihan_jawaban": [
+        "A. (1) and (2)",
+        "B. (1) and (4)",
+        "C. (3) and (4)",
+        "D. (2) and (3)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>Orangutan</b><br><br>In Southeast Asia, there are big apes called orangutan in the Malay language, or the \"jungle man.\" Native to Indonesia and Malaysia, they are only found on Kalimantan Island and the northern parts of Sumatra Island.<br><br><i>Behavior</i><br>Orangutans mostly live in trees. They travel from tree to tree through the branches using their long limbs. They seldom roam on the ground. As they find it hard going through treetops, each day they only climb a few hundreds of meter. On the tops of trees, they build a nest. Older males are often found travelling and sleeping on the ground.<br><br><i>Physical Description</i><br>Male orangutans can reach a little below 1 m tall and weigh around 77 kg. The females are smaller, only around three-quarter of a meter tall and half the weight of the male. Both male and female orangutans have coarse, long, reddish-brown fur. Appearance-wise, the males are different. Their cheeks are puffy and they have a kind of pouch hanging from their throat, which contains air sacks. These sacks are needed to make loud groans that can be heard from far distance.<br><br><i>Diet</i><br>Orangutans eat mostly fruit, young leaves, inner bark, and eggs. In the dry season, they built up fat reserves to anticipate the monsoon season, which lasts from April through October, when food is much less available.<br><br><i>Mating System and Baby Orangutan</i><br>Orangutans like to live alone. They travel and find food on their own and gather only for mating. Female orangutans look for adult males when they are ready to mate. Each pair will stay together until the female is pregnant, which takes a few days. Then they will separate. Like humans, orangutans experience about nine months of pregnancy. One baby is born to a female orangutan every four to eight years. Until they stop breastfeeding at about three years old, infant orangutans remain very dependent on their mothers. In the next three to five years, they learn to be more independent and are completely independent by the age of eight. Sometimes orangutan mothers pair up for a few days, during which time their infants become playmates.<br><br><i>Dangers</i><br>People hunt orangutans continuously, although there is a policy against killing, owning or exporting them. Their natural habitat is fast disappearing due to illegal logging, forest cleaning for palm oil and forest burning. In the 90s, in Sumatra and Kalimantan, thousands of orangutans were killed, and the habitat of thousands more was destroyed in major forest fires. Those fires and killings were a threat to the existence of orangutans.<br><br><b>State whether each of the following statements is True or False based on the text!</b>",
+      "pernyataan": [
+        "1. Orangutans build their nests on the tops of trees.",
+        "2. Male and female orangutans stay together for life after mating.",
+        "3. Human activities like illegal logging and forest burning pose a major threat to orangutans."
+      ],
+      "kunci_jawaban": {
+        "1": "B",
+        "2": "S",
+        "3": "B"
+      }
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Read the following statements carefully:<br><br>(1) A year has twelve months.<br>(2) Swimming at the beach is the most fun activity.<br>(3) Tigers are animals that eat meat.<br>(4) Action movies are more interesting than romantic movies.<br><br><b>Which statements are <u>OPINIONS</u>?</b>",
+      "pilihan_jawaban": [
+        "A. (1) and (2)",
+        "B. (1) and (3)",
+        "C. (2) and (4)",
+        "D. (3) and (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>The classroom ______ by the students every morning before the lesson starts.</b>",
+      "pilihan_jawaban": [
+        "A. cleans",
+        "B. is cleaned",
+        "C. was cleaned",
+        "D. cleaning"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>A lot of people ______ by the tsunami.</b>",
+      "pilihan_jawaban": [
+        "A. has been killed",
+        "B. has been killing",
+        "C. has kill",
+        "D. have been killed"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>The animals ______ by the zookeeper tomorrow.</b>",
+      "pilihan_jawaban": [
+        "A. will feed",
+        "B. will fed",
+        "C. will be feeding",
+        "D. will be fed"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Read the following sentences carefully:<br><br>(1) The song was sung by a famous singer yesterday.<br>(2) A new shopping mall is built in our city last month.<br>(3) The computer is used by my brother every day.<br>(4) The boy kicked the ball into the net.<br><br><b>Which sentences are written in the correct Passive Voice?</b>",
+      "pilihan_jawaban": [
+        "A. (1) and (2)",
+        "B. (1) and (3)",
+        "C. (2) and (4)",
+        "D. (3) and (4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "What is the correct passive form of the sentence below?<br><br><i>\"Miss Eno teaches us English.\"</i><br><br><b>Choose the correct passive sentence!</b>",
+      "pilihan_jawaban": [
+        "A. English was taught to us by Miss Eno.",
+        "B. We are taught English by Miss Eno.",
+        "C. We were taught English by Miss Eno.",
+        "D. Miss Eno is taught English by us."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>My Trip to Merbabu Mountain</b><br><br>I remember the most memorable holiday I had was when I went hiking at Mt. Merbabu. In the beginning, I was not sure whether I could climb all the way to the top, but my friends encouraged me, so I decided to give it a try. The journey started on a sand truck from my high school to the first post for hikers located in Boyolali. It was the gathering point for all the climbers, not just students from my school. There, I got to meet new people. Some students were like me, but there were also professional mountain hikers.<br><br>At around 8 P.M., it was time to start the hike, so we prayed together for a safe journey and finally set off. We marched in a single column through a rainforest with flashlights for lighting. I brought a good flashlight with me, so I walked behind the leader of our team and lit the way. We kept on going until a little past midnight when we arrived at the second post, also known as the resting point. It was a windy and rainy night, so setting up camp was a little tricky. We worked together and managed to get some rest.<br><br>The next morning, it was a race against time, as we wanted to get a clear view of Mt. Merapi from the top of Merbabu before it was covered by the clouds. At dawn, we woke up, prayed Subuh, ate some instant noodles, and started the climb to the top. We walked even though we were a little tired from the march last night. Thankfully, the terrain was not too steep, so we could maintain a pace. It was here where the experienced climbers really stood out. They were not out of breath and could climb while jogging.<br><br>One of the most unforgettable moments for me was before reaching the top. We were exhausted and cold; luckily, a nice person gave us a warm drink. With the energy from that nice warm drink, we finally reached the top and got a beautiful view of Merapi mountain. After that, we took some pictures, and as our adrenaline rush came to a stop, we slept soundly—the important rest we needed before descending the mountain.<br><br><b>How did the writer overcome their initial uncertainty about the hike?</b>",
+      "pilihan_jawaban": [
+        "A. By asking the leader to help them",
+        "B. By practicing hiking before the trip",
+        "C. By receiving encouragement from friends",
+        "D. By choosing a shorter hiking route"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>My Trip to Merbabu Mountain</b><br><br>I remember the most memorable holiday I had was when I went hiking at Mt. Merbabu. In the beginning, I was not sure whether I could climb all the way to the top, but my friends encouraged me, so I decided to give it a try. The journey started on a sand truck from my high school to the first post for hikers located in Boyolali. It was the gathering point for all the climbers, not just students from my school. There, I got to meet new people. Some students were like me, but there were also professional mountain hikers.<br><br>At around 8 P.M., it was time to start the hike, so we prayed together for a safe journey and finally set off. We marched in a single column through a rainforest with flashlights for lighting. I brought a good flashlight with me, so I walked behind the leader of our team and lit the way. We kept on going until a little past midnight when we arrived at the second post, also known as the resting point. It was a windy and rainy night, so setting up camp was a little tricky. We worked together and managed to get some rest.<br><br>The next morning, it was a race against time, as we wanted to get a clear view of Mt. Merapi from the top of Merbabu before it was covered by the clouds. At dawn, we woke up, prayed Subuh, ate some instant noodles, and started the climb to the top. We walked even though we were a little tired from the march last night. Thankfully, the terrain was not too steep, so we could maintain a pace. It was here where the experienced climbers really stood out. They were not out of breath and could climb while jogging.<br><br>One of the most unforgettable moments for me was before reaching the top. We were exhausted and cold; luckily, a nice person gave us a warm drink. With the energy from that nice warm drink, we finally reached the top and got a beautiful view of Merapi mountain. After that, we took some pictures, and as our adrenaline rush came to a stop, we slept soundly—the important rest we needed before descending the mountain.<br><br><b>How did the group navigate through the rainforest at night?</b>",
+      "pilihan_jawaban": [
+        "A. They followed the stars in the sky.",
+        "B. They walked in a single column and used flashlights.",
+        "C. They followed a local guide using a map.",
+        "D. They walked in pairs without any lighting."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>My Trip to Merbabu Mountain</b><br><br>I remember the most memorable holiday I had was when I went hiking at Mt. Merbabu. In the beginning, I was not sure whether I could climb all the way to the top, but my friends encouraged me, so I decided to give it a try. The journey started on a sand truck from my high school to the first post for hikers located in Boyolali. It was the gathering point for all the climbers, not just students from my school. There, I got to meet new people. Some students were like me, but there were also professional mountain hikers.<br><br>At around 8 P.M., it was time to start the hike, so we prayed together for a safe journey and finally set off. We marched in a single column through a rainforest with flashlights for lighting. I brought a good flashlight with me, so I walked behind the leader of our team and lit the way. We kept on going until a little past midnight when we arrived at the second post, also known as the resting point. It was a windy and rainy night, so setting up camp was a little tricky. We worked together and managed to get some rest.<br><br>The next morning, it was a race against time, as we wanted to get a clear view of Mt. Merapi from the top of Merbabu before it was covered by the clouds. At dawn, we woke up, prayed Subuh, ate some instant noodles, and started the climb to the top. We walked even though we were a little tired from the march last night. Thankfully, the terrain was not too steep, so we could maintain a pace. It was here where the experienced climbers really stood out. They were not out of breath and could climb while jogging.<br><br>One of the most unforgettable moments for me was before reaching the top. We were exhausted and cold; luckily, a nice person gave us a warm drink. With the energy from that nice warm drink, we finally reached the top and got a beautiful view of Merapi mountain. After that, we took some pictures, and as our adrenaline rush came to a stop, we slept soundly—the important rest we needed before descending the mountain.<br><br><b>Why did the writer mention the experienced climbers standing out?</b>",
+      "pilihan_jawaban": [
+        "A. They were able to climb while jogging without getting out of breath.",
+        "B. They carried the heaviest equipment in the group.",
+        "C. They helped the writer set up the tents.",
+        "D. They were the first to arrive at the gathering point."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>My Trip to Merbabu Mountain</b><br><br>I remember the most memorable holiday I had was when I went hiking at Mt. Merbabu. In the beginning, I was not sure whether I could climb all the way to the top, but my friends encouraged me, so I decided to give it a try. The journey started on a sand truck from my high school to the first post for hikers located in Boyolali. It was the gathering point for all the climbers, not just students from my school. There, I got to meet new people. Some students were like me, but there were also professional mountain hikers.<br><br>At around 8 P.M., it was time to start the hike, so we prayed together for a safe journey and finally set off. We marched in a single column through a rainforest with flashlights for lighting. I brought a good flashlight with me, so I walked behind the leader of our team and lit the way. We kept on going until a little past midnight when we arrived at the second post, also known as the resting point. It was a windy and rainy night, so setting up camp was a little tricky. We worked together and managed to get some rest.<br><br>The next morning, it was a race against time, as we wanted to get a clear view of Mt. Merapi from the top of Merbabu before it was covered by the clouds. At dawn, we woke up, prayed Subuh, ate some instant noodles, and started the climb to the top. We walked even though we were a little tired from the march last night. Thankfully, the terrain was not too steep, so we could maintain a pace. It was here where the experienced climbers really stood out. They were not out of breath and could climb while jogging.<br><br>One of the most unforgettable moments for me was before reaching the top. We were exhausted and cold; luckily, a nice person gave us a warm drink. With the energy from that nice warm drink, we finally reached the top and got a beautiful view of Merapi mountain. After that, we took some pictures, and as our adrenaline rush came to a stop, we slept soundly—the important rest we needed before descending the mountain.<br><br><b>Why did the group need a sound sleep before descending the mountain?</b>",
+      "pilihan_jawaban": [
+        "A. To wait for the rain to stop.",
+        "B. To recover their energy after the climb.",
+        "C. To avoid meeting other hikers.",
+        "D. To prepare their equipment for the next hike."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br><b>My Trip to Merbabu Mountain</b><br><br>I remember the most memorable holiday I had was when I went hiking at Mt. Merbabu. In the beginning, I was not sure whether I could climb all the way to the top, but my friends encouraged me, so I decided to give it a try. The journey started on a sand truck from my high school to the first post for hikers located in Boyolali. It was the gathering point for all the climbers, not just students from my school. There, I got to meet new people. Some students were like me, but there were also professional mountain hikers.<br><br>At around 8 P.M., it was time to start the hike, so we prayed together for a safe journey and finally set off. We marched in a single column through a rainforest with flashlights for lighting. I brought a good flashlight with me, so I walked behind the leader of our team and lit the way. We kept on going until a little past midnight when we arrived at the second post, also known as the resting point. It was a windy and rainy night, so setting up camp was a little tricky. We worked together and managed to get some rest.<br><br>The next morning, it was a race against time, as we wanted to get a clear view of Mt. Merapi from the top of Merbabu before it was covered by the clouds. At dawn, we woke up, prayed Subuh, ate some instant noodles, and started the climb to the top. We walked even though we were a little tired from the march last night. Thankfully, the terrain was not too steep, so we could maintain a pace. It was here where the experienced climbers really stood out. They were not out of breath and could climb while jogging.<br><br>One of the most unforgettable moments for me was before reaching the top. We were exhausted and cold; luckily, a nice person gave us a warm drink. With the energy from that nice warm drink, we finally reached the top and got a beautiful view of Merapi mountain. After that, we took some pictures, and as our adrenaline rush came to a stop, we slept soundly—the important rest we needed before descending the mountain.<br><br><b>What is the main purpose of the text?</b>",
+      "pilihan_jawaban": [
+        "A. To describe the natural beauty of Mt. Merbabu in detail.",
+        "B. To explain how to prepare for a mountain climbing competition.",
+        "C. To retell the writer's memorable experience of hiking at Mt. Merbabu.",
+        "D. To persuade readers to become professional mountain hikers."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Change the following sentence into a <u>negative (-)</u> sentence.<br><br>(+) The students climbed Mount Merbabu last holiday.<br><br><b>Choose the correct negative sentence!</b>",
+      "pilihan_jawaban": [
+        "A. The students do not climb Mount Merbabu last holiday.",
+        "B. The students did not climbed Mount Merbabu last holiday.",
+        "C. The students did not climb Mount Merbabu last holiday.",
+        "D. The students were not climb Mount Merbabu last holiday."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "tipe_soal": "PGK",
+      "teks_pertanyaan": "(+) They prayed together before starting the journey.<br><br><b>Which of the following are grammatically correct <u>negative (-)</u> forms of the sentence above?</b> <i>(Choose more than one answer)</i>",
+      "pilihan_jawaban": [
+        "A. They did not pray together before starting the journey.",
+        "B. They didn’t pray together before starting the journey.",
+        "C. They didn’t prayed together before starting the journey.",
+        "D. They do not pray together before starting the journey."
+      ],
+      "kunci_jawaban": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id_soal": 27,
+      "tipe_soal": "PGK",
+      "teks_pertanyaan": "(-) The experienced climbers did not feel tired after the hike.<br><br><b>Which of the following statements are correct when changing the sentence above into a <u>positive (+)</u> Simple Past Tense sentence?</b> <i>(Choose more than one answer)</i>",
+      "pilihan_jawaban": [
+        "A. The auxiliary verb \"did not\" is removed.",
+        "B. The verb \"feel\" changes into its past form \"felt\".",
+        "C. The positive sentence becomes \"The experienced climbers feeled tired after the hike.\"",
+        "D. The positive sentence becomes \"The experienced climbers felt tired after the hike.\""
+      ],
+      "kunci_jawaban": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id_soal": 28,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "<b>Determine whether each <u>negative (-)</u> transformation of the sentence <i>\"(+) The group reached the summit before sunrise.\"</i> is True (B) or False (S)!</b>",
+      "pernyataan": [
+        "1. The group did not reach the summit before sunrise.",
+        "2. The group didn’t reached the summit before sunrise.",
+        "3. The group does not reach the summit before sunrise."
+      ],
+      "kunci_jawaban": {
+        "1": "B",
+        "2": "S",
+        "3": "S"
+      }
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>I prefer studying with friends ______ studying alone.</b>",
+      "pilihan_jawaban": [
+        "A. than",
+        "B. to",
+        "C. from",
+        "D. with"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Andi would rather play football ______ play basketball.</b>",
+      "pilihan_jawaban": [
+        "A. than",
+        "B. to",
+        "C. from",
+        "D. with"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>I like science ______ sports.</b>",
+      "pilihan_jawaban": [
+        "A. better than",
+        "B. than",
+        "C. to",
+        "D. rather than"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Siti prefers ______ English songs to ______ Indonesian songs.</b>",
+      "pilihan_jawaban": [
+        "A. sing – listen",
+        "B. singing – listening",
+        "C. sing – listening",
+        "D. singing – listen"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Rudi would rather ______ at home than ______ to the mall.</b>",
+      "pilihan_jawaban": [
+        "A. staying – going",
+        "B. stay – go",
+        "C. stay – going",
+        "D. staying – go"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Direct: \"I study English every night,\" Rina said.<br><br><b>Indirect: Rina said that she ______ English every night.</b>",
+      "pilihan_jawaban": [
+        "A. study",
+        "B. studies",
+        "C. studied",
+        "D. is studying"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Direct: \"We will visit our grandparents tomorrow,\" said Dimas.<br><br><b>Indirect: Dimas said that they ______ their grandparents ______.</b>",
+      "pilihan_jawaban": [
+        "A. will visit – tomorrow",
+        "B. would visit – the next day",
+        "C. would visit – yesterday",
+        "D. visited – the following day"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Direct: \"My father is repairing his car now,\" Budi told me.<br><br><b>Indirect: Budi told me that his father ______ his car then.</b>",
+      "pilihan_jawaban": [
+        "A. was repairing",
+        "B. is repairing",
+        "C. repaired",
+        "D. repairs"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Direct: \"Clean the whiteboard before the class starts!\" the teacher said to Andi.<br><br><b>Indirect: The teacher told Andi ______ the whiteboard before the class started.</b>",
+      "pilihan_jawaban": [
+        "A. clean",
+        "B. cleans",
+        "C. cleaning",
+        "D. to clean"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Direct: \"Please help me carry these heavy boxes,\" Mrs. Sari asked Bima.<br><br><b>Indirect: Mrs. Sari asked Bima ______ carry those heavy boxes.</b>",
+      "pilihan_jawaban": [
+        "A. to help her",
+        "B. help me",
+        "C. to help me",
+        "D. helped her"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Direct: \"Don't make any noise in the library!\" the librarian warned the students.<br><br><b>Indirect: The librarian warned the students ______ any noise in the library.</b>",
+      "pilihan_jawaban": [
+        "A. don't make",
+        "B. not make",
+        "C. not to make",
+        "D. to not making"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Direct: \"Where do you buy this dictionary?\" Sinta asked me.<br><br><b>Indirect: Sinta asked me where ______.</b>",
+      "pilihan_jawaban": [
+        "A. did I buy that dictionary",
+        "B. I bought that dictionary",
+        "C. do I buy this dictionary",
+        "D. I buy this dictionary"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
