@@ -1,14 +1,14 @@
 {
   "metadata": {
     "mata_pelajaran": "Bahasa Inggris",
-    "jenis_ujian": "STS_1",
-    "jumlah_soal": 25,
-    "durasi_menit": 60
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
   },
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "Jamal: Where do you live?<br>Akmal: I live in Bandar Ratu Village.<br><br>What does Jamal ask about?",
+      "teks_pertanyaan": "Jamal: Where do you live?<br>Akmal: I live in Bandar Ratu Village.<br><br><b>What does Jamal ask about?</b>",
       "pilihan_jawaban": [
         "A. Asking age",
         "B. Asking school",
@@ -19,7 +19,7 @@
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "Jamal: Where are you from?<br>Akmal: I am from Bengkulu.<br><br>What does Jamal ask about?",
+      "teks_pertanyaan": "Jamal: Where are you from?<br>Akmal: I am from Bengkulu.<br><br><b>What does Jamal ask about?</b>",
       "pilihan_jawaban": [
         "A. Asking address",
         "B. Asking origin",
@@ -30,7 +30,7 @@
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "Hinata: Hi, I am Hinata. What’s your name?<br>Sakura: Hello, I am Sakura. Nice to meet you, Hinata!<br>Hinata: ...",
+      "teks_pertanyaan": "Hinata: Hi, I am Hinata. What’s your name?<br>Sakura: Hello, I am Sakura. Nice to meet you, Hinata!<br><b>Hinata: ______</b>",
       "pilihan_jawaban": [
         "A. Good bye",
         "B. Nice to see you too",
@@ -41,7 +41,7 @@
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "Teks untuk soal nomor 4 dan 5!<br><br>\"Hello class!<br>How are you doing today? I hope all of you feel great today.<br>Allow me to introduce myself. My name is Nurul Hayati. You can call me Ms. Hayati. I'm 37 years old, and English is my subject.<br>I live in Bukit Cendana no. 15, Semarang with my husband and daughter. I grew up here.<br>My hobby is baking cake and pastry. I also love cycling. I go to school by bicycle every day.<br>That's all about me. Nice to meet you, class!\"<br><br><b>What does Ms. Hayati teach?</b>",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>\"Hello class!<br>How are you doing today? I hope all of you feel great today.<br>Allow me to introduce myself. My name is Nurul Hayati. You can call me Ms. Hayati. I'm 37 years old, and English is my subject.<br>I live in Bukit Cendana no. 15, Semarang with my husband and daughter. I grew up here.<br>My hobby is baking cake and pastry. I also love cycling. I go to school by bicycle every day.<br>That's all about me. Nice to meet you, class!\"<br><br><b>What does Ms. Hayati teach?</b>",
       "pilihan_jawaban": [
         "A. Mathematics",
         "B. English",
@@ -52,20 +52,19 @@
     },
     {
       "id_soal": 5,
-      "tipe_soal": "PGK",
-      "teks_pertanyaan": "Which statements are CORRECT based on the text?",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>\"Hello class!<br>How are you doing today? I hope all of you feel great today.<br>Allow me to introduce myself. My name is Nurul Hayati. You can call me Ms. Hayati. I'm 37 years old, and English is my subject.<br>I live in Bukit Cendana no. 15, Semarang with my husband and daughter. I grew up here.<br>My hobby is baking cake and pastry. I also love cycling. I go to school by bicycle every day.<br>That's all about me. Nice to meet you, class!\"<br><br><b>Which statements are CORRECT based on the text?</b><br><br>(1) Ms. Hayati is 37 years old.<br>(2) Her hobbies are baking cake, pastry, and cycling.<br>(3) She lives in Jakarta.<br>(4) She goes to school by car every day.",
       "pilihan_jawaban": [
-        "A. Ms. Hayati is 37 years old.",
-        "B. Her hobbies are baking cake, pastry, and cycling.",
-        "C. She lives in Jakarta.",
-        "D. She goes to school by car every day."
+        "A. If (1), (2), and (3) are correct",
+        "B. If (1) and (2) are correct",
+        "C. If (2) and (4) are correct",
+        "D. If (1) and (4) are correct"
       ],
-      "kunci_jawaban": ["A", "B"]
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 6,
       "tipe_soal": "BS",
-      "teks_pertanyaan": "Put a check mark in the correct column.",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>\"Hello class!<br>How are you doing today? I hope all of you feel great today.<br>Allow me to introduce myself. My name is Nurul Hayati. You can call me Ms. Hayati. I'm 37 years old, and English is my subject.<br>I live in Bukit Cendana no. 15, Semarang with my husband and daughter. I grew up here.<br>My hobby is baking cake and pastry. I also love cycling. I go to school by bicycle every day.<br>That's all about me. Nice to meet you, class!\"<br><br><b>Determine whether each statement is True (B) or False (S) based on the text!</b>",
       "pernyataan": [
         "1. Ms. Hayati is 37 years old and teaches English.",
         "2. Ms. Hayati goes to school by motorcycle every day.",
@@ -79,36 +78,7 @@
     },
     {
       "id_soal": 7,
-      "tipe_soal": "PGK",
-      "gambar": "Images/STS_1/images_ING_7/7.png",
-      "teks_pertanyaan": "Look at the picture carefully. Which statements are CORRECT?",
-      "pilihan_jawaban": [
-        "A. Two boys are playing chess on the floor.",
-        "B. There is a girl wearing a hijab in the classroom.",
-        "C. All students are sitting at their desks.",
-        "D. A boy is standing while reading a book."
-      ],
-      "kunci_jawaban": ["A", "B", "D"]
-    },
-    {
-      "id_soal": 8,
-      "tipe_soal": "BS",
-      "gambar": "Images/STS_1/images_ING_7/8.png",
-      "teks_pertanyaan": "Put a check mark in the correct column.",
-      "pernyataan": [
-        "1. There are two green chalkboards on the wall.",
-        "2. The boy with glasses is playing a musical instrument.",
-        "3. A blue water bottle is on one of the desks."
-      ],
-      "kunci_jawaban": {
-        "1": "B",
-        "2": "S",
-        "3": "B"
-      }
-    },
-    {
-      "id_soal": 9,
-      "teks_pertanyaan": "Read the story below!<br><br>Diva really loves singing. She can sing any genre of music; she can even do rap. Her hobby is just like Mr. Lukman, her father.<br><br>Diva has a favorite singer, Selena Gomez. She listens to her music songs every weekend. After a while, she memorized the songs. Her parents gave her many Selena Gomez albums on every birthday. They even bought her a good microphone to sing.<br><br>To channel her hobby, Diva joined a singing course with a famous vocal trainer in Bandung. She met her best friend, Dewi, there.<br><br>Diva has often participated in singing competitions since she was 5 years old. Her parents and coach are very supportive of her because of her beautiful voice.<br><br><b>What did Diva get from her parents for her hobby?</b>",
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Diva really loves singing. She can sing any genre of music; she can even do rap. Her hobby is just like Mr. Lukman, her father.<br><br>Diva has a favorite singer, Selena Gomez. She listens to her music songs every weekend. After a while, she memorized the songs. Her parents gave her many Selena Gomez albums on every birthday. They even bought her a good microphone to sing.<br><br>To channel her hobby, Diva joined a singing course with a famous vocal trainer in Bandung. She met her best friend, Dewi, there.<br><br>Diva has often participated in singing competitions since she was 5 years old. Her parents and coach are very supportive of her because of her beautiful voice.<br><br><b>What did Diva get from her parents for her hobby?</b>",
       "pilihan_jawaban": [
         "A. A piano.",
         "B. Albums and microphone.",
@@ -118,8 +88,8 @@
       "kunci_jawaban": "B"
     },
     {
-      "id_soal": 10,
-      "teks_pertanyaan": "What does Diva like to do as her hobby?",
+      "id_soal": 8,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Diva really loves singing. She can sing any genre of music; she can even do rap. Her hobby is just like Mr. Lukman, her father.<br><br>Diva has a favorite singer, Selena Gomez. She listens to her music songs every weekend. After a while, she memorized the songs. Her parents gave her many Selena Gomez albums on every birthday. They even bought her a good microphone to sing.<br><br>To channel her hobby, Diva joined a singing course with a famous vocal trainer in Bandung. She met her best friend, Dewi, there.<br><br>Diva has often participated in singing competitions since she was 5 years old. Her parents and coach are very supportive of her because of her beautiful voice.<br><br><b>What does Diva like to do as her hobby?</b>",
       "pilihan_jawaban": [
         "A. She writes her own songs.",
         "B. She joins Selena's tours.",
@@ -129,8 +99,8 @@
       "kunci_jawaban": "C"
     },
     {
-      "id_soal": 11,
-      "teks_pertanyaan": "Where did Diva meet Dewi?",
+      "id_soal": 9,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Diva really loves singing. She can sing any genre of music; she can even do rap. Her hobby is just like Mr. Lukman, her father.<br><br>Diva has a favorite singer, Selena Gomez. She listens to her music songs every weekend. After a while, she memorized the songs. Her parents gave her many Selena Gomez albums on every birthday. They even bought her a good microphone to sing.<br><br>To channel her hobby, Diva joined a singing course with a famous vocal trainer in Bandung. She met her best friend, Dewi, there.<br><br>Diva has often participated in singing competitions since she was 5 years old. Her parents and coach are very supportive of her because of her beautiful voice.<br><br><b>Where did Diva meet Dewi?</b>",
       "pilihan_jawaban": [
         "A. In a vocal course.",
         "B. In her school.",
@@ -140,9 +110,9 @@
       "kunci_jawaban": "A"
     },
     {
-      "id_soal": 12,
+      "id_soal": 10,
       "tipe_soal": "BS",
-      "teks_pertanyaan": "Determine whether each statement below is True (B) or False (S) based on the story!",
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Diva really loves singing. She can sing any genre of music; she can even do rap. Her hobby is just like Mr. Lukman, her father.<br><br>Diva has a favorite singer, Selena Gomez. She listens to her music songs every weekend. After a while, she memorized the songs. Her parents gave her many Selena Gomez albums on every birthday. They even bought her a good microphone to sing.<br><br>To channel her hobby, Diva joined a singing course with a famous vocal trainer in Bandung. She met her best friend, Dewi, there.<br><br>Diva has often participated in singing competitions since she was 5 years old. Her parents and coach are very supportive of her because of her beautiful voice.<br><br><b>Determine whether each statement is True (B) or False (S) based on the story!</b>",
       "pernyataan": [
         "1. Diva can only sing pop songs.",
         "2. Diva listens to Selena Gomez's songs every weekend.",
@@ -155,23 +125,8 @@
       }
     },
     {
-      "id_soal": 13,
-      "tipe_soal": "BS",
-      "teks_pertanyaan": "Determine whether each statement below is True (B) or False (S) based on the story!",
-      "pernyataan": [
-        "1. Diva has participated in singing competitions since she was 10 years old.",
-        "2. Dewi is Diva's best friend.",
-        "3. Diva's parents and coach support her hobby."
-      ],
-      "kunci_jawaban": {
-        "1": "S",
-        "2": "B",
-        "3": "B"
-      }
-    },
-    {
-      "id_soal": 14,
-      "teks_pertanyaan": "Dewi takes …… cats to the veterinarian.",
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Dewi takes ______ cats to the veterinarian.</b>",
       "pilihan_jawaban": [
         "A. She",
         "B. Her",
@@ -181,19 +136,8 @@
       "kunci_jawaban": "B"
     },
     {
-      "id_soal": 15,
-      "teks_pertanyaan": "Diva and Dafa are teaching …… younger sister to sing.",
-      "pilihan_jawaban": [
-        "A. their",
-        "B. them",
-        "C. us",
-        "D. we"
-      ],
-      "kunci_jawaban": "A"
-    },
-    {
-      "id_soal": 16,
-      "teks_pertanyaan": "Bintang writes his own song by ……",
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Bintang writes his own song by ______.</b>",
       "pilihan_jawaban": [
         "A. himself",
         "B. hiself",
@@ -203,8 +147,8 @@
       "kunci_jawaban": "A"
     },
     {
-      "id_soal": 17,
-      "teks_pertanyaan": "Dewa is my brother. …… likes playing football.",
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Dewa is my brother. ______ likes playing football.</b>",
       "pilihan_jawaban": [
         "A. his",
         "B. him",
@@ -214,9 +158,9 @@
       "kunci_jawaban": "D"
     },
     {
-      "id_soal": 18,
-      "gambar": "Images/STS_1/images_ING_7/18.png",
-      "teks_pertanyaan": "Look at the picture and answer the question.",
+      "id_soal": 14,
+      "gambar": "Images/SAS_1/images_ING_7/14.png",
+      "teks_pertanyaan": "<b>Look at the picture and answer the question!</b>",
       "pilihan_jawaban": [
         "A. he has short curly black hair",
         "B. he has long straight black hair",
@@ -226,9 +170,9 @@
       "kunci_jawaban": "C"
     },
     {
-      "id_soal": 19,
-      "gambar": "Images/STS_1/images_ING_7/19.png",
-      "teks_pertanyaan": "Look at the picture and answer the question.",
+      "id_soal": 15,
+      "gambar": "Images/SAS_1/images_ING_7/15.png",
+      "teks_pertanyaan": "<b>Look at the picture and answer the question!</b>",
       "pilihan_jawaban": [
         "A. she has big round brown eyes",
         "B. she has long straight brown eyes",
@@ -238,8 +182,8 @@
       "kunci_jawaban": "A"
     },
     {
-      "id_soal": 20,
-      "teks_pertanyaan": "My sister ...... a student in Senior High School",
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>My sister ______ a student in Senior High School.</b>",
       "pilihan_jawaban": [
         "A. am",
         "B. is",
@@ -249,30 +193,19 @@
       "kunci_jawaban": "B"
     },
     {
-      "id_soal": 21,
-      "teks_pertanyaan": "Diana and I ...... in the classroom",
+      "id_soal": 17,
+      "teks_pertanyaan": "<b><u>Negative (-)</u> form of this sentence is <i>“My rose flower grows bigger everyday”</i>.</b>",
       "pilihan_jawaban": [
-        "A. am",
-        "B. is",
-        "C. are",
-        "D. she"
+        "A. my rose flower don’t grow bigger everyday",
+        "B. my rose flower doesn’t grows bigger everyday",
+        "C. my rose flower doesn’t grow bigger everyday",
+        "D. my rose flower don’t grows bigger everyday"
       ],
       "kunci_jawaban": "C"
     },
     {
-      "id_soal": 22,
-      "teks_pertanyaan": "Negative (-) form of this sentence is \"My rose flower grows bigger everyday\"",
-      "pilihan_jawaban": [
-        "A. my rose flower don't grow bigger everyday",
-        "B. my rose flower doesn't grows bigger everyday",
-        "C. my rose flower doesn't grow bigger everyday",
-        "D. my rose flower don't grows bigger everyday"
-      ],
-      "kunci_jawaban": "C"
-    },
-    {
-      "id_soal": 23,
-      "teks_pertanyaan": "Anna and I ...... our assignment after school.",
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Anna and I ______ our assignment after school.</b>",
       "pilihan_jawaban": [
         "A. do",
         "B. does",
@@ -282,9 +215,9 @@
       "kunci_jawaban": "A"
     },
     {
-      "id_soal": 24,
+      "id_soal": 19,
       "tipe_soal": "BS",
-      "teks_pertanyaan": "Determine whether each sentence below is True (B) or False (S)!",
+      "teks_pertanyaan": "<b>Determine whether each sentence is True (B) or False (S)!</b>",
       "pernyataan": [
         "1. She plays badminton every Sunday.",
         "2. He go to school by bicycle.",
@@ -297,13 +230,240 @@
       }
     },
     {
-      "id_soal": 25,
-      "teks_pertanyaan": "Interrogative (?) form of this sentence is \"My rose flower grows bigger everyday\"",
+      "id_soal": 20,
+      "teks_pertanyaan": "Read the following text and answer the question!<br><br>Rendang has an interesting history. People say it comes from the Minangkabau people in the 16th century. At first, rendang was made to save meat without needing a fridge, as it was cooked slowly and used coconut milk to keep the meat fresh. Travelling through Sumatra’s rivers took a long time, so rendang was good for long journeys.<br><br>Nowadays, rendang is popular in many Southeast Asian countries like Malaysia, Singapore, Brunei, and the Philippines. It’s a traditional dish in Minangkabau culture. They serve it at special events like weddings and Eid al-Fitr celebrations. Many communities in Indonesia, Malaysia, Singapore, Brunei, as well as the Maranao people in the Philippines enjoy this dish too.<br><br>In Indonesia, rendang is even recognised as a national dish. The Indonesian Ministry of Education and Culture has named six types of rendang as part of the country’s cultural heritage.<br><br><b>Where is the origin of Rendang?</b>",
       "pilihan_jawaban": [
-        "A. do my flower grows bigger everyday?",
-        "B. does my flower grow bigger everyday?",
-        "C. does my flower grows bigger everyday?",
-        "D. do my flower grow bigger everyday?"
+        "A. Sumatera",
+        "B. West Java",
+        "C. Minangkabau",
+        "D. North Sumatera"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Read the following text and answer the question!<br><br>Rendang has an interesting history. People say it comes from the Minangkabau people in the 16th century. At first, rendang was made to save meat without needing a fridge, as it was cooked slowly and used coconut milk to keep the meat fresh. Travelling through Sumatra’s rivers took a long time, so rendang was good for long journeys.<br><br>Nowadays, rendang is popular in many Southeast Asian countries like Malaysia, Singapore, Brunei, and the Philippines. It’s a traditional dish in Minangkabau culture. They serve it at special events like weddings and Eid al-Fitr celebrations. Many communities in Indonesia, Malaysia, Singapore, Brunei, as well as the Maranao people in the Philippines enjoy this dish too.<br><br>In Indonesia, rendang is even recognised as a national dish. The Indonesian Ministry of Education and Culture has named six types of rendang as part of the country’s cultural heritage.<br><br><b>Why was rendang made at first?</b>",
+      "pilihan_jawaban": [
+        "A. To sell to other countries",
+        "B. To keep meat fresh without a fridge",
+        "C. To make food taste sweet",
+        "D. To show cooking skills"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Read the following text and answer the question!<br><br>Rendang has an interesting history. People say it comes from the Minangkabau people in the 16th century. At first, rendang was made to save meat without needing a fridge, as it was cooked slowly and used coconut milk to keep the meat fresh. Travelling through Sumatra’s rivers took a long time, so rendang was good for long journeys.<br><br>Nowadays, rendang is popular in many Southeast Asian countries like Malaysia, Singapore, Brunei, and the Philippines. It’s a traditional dish in Minangkabau culture. They serve it at special events like weddings and Eid al-Fitr celebrations. Many communities in Indonesia, Malaysia, Singapore, Brunei, as well as the Maranao people in the Philippines enjoy this dish too.<br><br>In Indonesia, rendang is even recognised as a national dish. The Indonesian Ministry of Education and Culture has named six types of rendang as part of the country’s cultural heritage.<br><br><b>Why was rendang good for long trips in Sumatra?</b>",
+      "pilihan_jawaban": [
+        "A. It could last a long time and not spoil",
+        "B. It became lighter to carry",
+        "C. It tasted better after many days",
+        "D. It could grow again if it ran out"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Read the following text and answer the question!<br><br>Rendang has an interesting history. People say it comes from the Minangkabau people in the 16th century. At first, rendang was made to save meat without needing a fridge, as it was cooked slowly and used coconut milk to keep the meat fresh. Travelling through Sumatra’s rivers took a long time, so rendang was good for long journeys.<br><br>Nowadays, rendang is popular in many Southeast Asian countries like Malaysia, Singapore, Brunei, and the Philippines. It’s a traditional dish in Minangkabau culture. They serve it at special events like weddings and Eid al-Fitr celebrations. Many communities in Indonesia, Malaysia, Singapore, Brunei, as well as the Maranao people in the Philippines enjoy this dish too.<br><br>In Indonesia, rendang is even recognised as a national dish. The Indonesian Ministry of Education and Culture has named six types of rendang as part of the country’s cultural heritage.<br><br><b>What is rendang's role in Minangkabau culture?</b>",
+      "pilihan_jawaban": [
+        "A. Only served to foreign guests",
+        "B. A traditional dish served at special events like weddings and Eid",
+        "C. Eaten every day for all meals",
+        "D. Given as a gift to the government"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "gambar": "Images/SAS_1/images_ING_7/24-27.png",
+      "teks_pertanyaan": "Look at the picture and answer the question!<br><br><b>The library is ______ pet shop.</b>",
+      "pilihan_jawaban": [
+        "A. behind",
+        "B. beside",
+        "C. across from",
+        "D. on"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "gambar": "Images/SAS_1/images_ING_7/24-27.png",
+      "teks_pertanyaan": "Look at the picture and answer the question!<br><br><b>The school is ______ the park.</b>",
+      "pilihan_jawaban": [
+        "A. on",
+        "B. behind",
+        "C. beside",
+        "D. across from"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "gambar": "Images/SAS_1/images_ING_7/24-27.png",
+      "teks_pertanyaan": "Look at the picture and answer the question!<br><br><b>The pet shop is ______ gas station and bus station.</b>",
+      "pilihan_jawaban": [
+        "A. behind",
+        "B. across from",
+        "C. on",
+        "D. between"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "gambar": "Images/SAS_1/images_ING_7/24-27.png",
+      "teks_pertanyaan": "Look at the picture and answer the question!<br><br><b>The park is ______ bus station.</b>",
+      "pilihan_jawaban": [
+        "A. beside",
+        "B. between",
+        "C. behind",
+        "D. across from"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Carrots, cabbage, and potatoes are ______.</b>",
+      "pilihan_jawaban": [
+        "A. Vegetables",
+        "B. Fruits",
+        "C. Meat",
+        "D. Spices"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Which group of the options are spices?</b>",
+      "pilihan_jawaban": [
+        "A. curry powder, chicken, cucumber",
+        "B. shallots, garlic, curry powder",
+        "C. potatoes, tomatoes, coconut milk",
+        "D. sweet soy sauce, goat meat, fish"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<i>“A thick, dark brown sauce. It tastes sweet and a little salty. People use it in many Indonesian foods like fried rice and satay.”</i><br><br><b>It is a description of ______.</b>",
+      "pilihan_jawaban": [
+        "A. sugar",
+        "B. curry powder",
+        "C. coconut milk",
+        "D. sweet soy sauce"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>It is used for measuring ingredients accurately.</b>",
+      "pilihan_jawaban": [
+        "A. Colander",
+        "B. Measuring cups",
+        "C. Spatula",
+        "D. Whisk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "gambar": "Images/SAS_1/images_ING_7/32.png",
+      "teks_pertanyaan": "Look at the picture!<br><br><b>What is this?</b>",
+      "pilihan_jawaban": [
+        "A. spatula",
+        "B. peeler",
+        "C. grater",
+        "D. knife"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "gambar": "Images/SAS_1/images_ING_7/33.png",
+      "teks_pertanyaan": "Look at the picture!<br><br><b>What is the function of this thing?</b>",
+      "pilihan_jawaban": [
+        "A. combining ingredients",
+        "B. frying food",
+        "C. cutting ingredients",
+        "D. draining liquid from the food"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "gambar": "Images/SAS_1/images_ING_7/34.png",
+      "teks_pertanyaan": "Look at the picture!<br><br><b>What is the function of this thing?</b>",
+      "pilihan_jawaban": [
+        "A. to cut the ingredients",
+        "B. to flip the food",
+        "C. to combine food",
+        "D. to boil the ingredients"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Where does your mother usually cook delicious food for the family?</b>",
+      "pilihan_jawaban": [
+        "A. In the bedroom",
+        "B. In the kitchen",
+        "C. In the bathroom",
+        "D. In the garage"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Every evening, my family gathers in the living room to ______ together.</b>",
+      "pilihan_jawaban": [
+        "A. take a bath and wash hands",
+        "B. cook soup and fry some fish",
+        "C. watch television and talk",
+        "D. park the car and bicycle"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Rina feels very sleepy after studying. She wants to go to sleep in her ______.</b>",
+      "pilihan_jawaban": [
+        "A. bedroom",
+        "B. dining room",
+        "C. kitchen",
+        "D. terrace"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Where does Andi usually take a shower and brush his teeth every morning?</b>",
+      "pilihan_jawaban": [
+        "A. In the garden",
+        "B. In the living room",
+        "C. In the bathroom",
+        "D. In the garage"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>It is 7:00 PM. Mr. Hendra and his family are having dinner together in the ______.</b>",
+      "pilihan_jawaban": [
+        "A. bathroom",
+        "B. dining room",
+        "C. garage",
+        "D. laundry room"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Read the dialogue below!<br><br>Siti: \"Where is your sister, Ayu?\"<br>Ayu: \"She is in the study room.\"<br>Siti: \"What is she doing there?\"<br><b>Ayu: \"She is ______.\"</b>",
+      "pilihan_jawaban": [
+        "A. taking a shower",
+        "B. doing her homework",
+        "C. parking her bicycle",
+        "D. washing the dishes"
       ],
       "kunci_jawaban": "B"
     }
