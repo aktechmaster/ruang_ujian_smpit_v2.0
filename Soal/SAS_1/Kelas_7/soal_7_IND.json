@@ -1,0 +1,452 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Indonesia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Bacalah teks deskripsi berikut untuk menjawab soal!<br><br><b>Pagi yang Memikat di Kebun Teh Kayu Aro</b><br><br>Kebun Teh Kayu Aro terletak di kaki Gunung Kerinci dengan ketinggian sekitar 1.600 meter di atas permukaan laut. Tempat ini merupakan salah satu perkebunan teh tertua dan terluas di Indonesia yang menawarkan panorama alam memukau.<br><br>Saat mentari mulai menampakkan sinarnya, kabut tipis perlahan-lahan beranjak pergi. Angin pegunungan menyapa lembut pipi para pengunjung dengan hawa dingin yang menusuk kulit. Sejauh mata memandang, hamparan tanaman teh membentang hijau bagaikan permadani raksasa yang digelar di lereng gunung. Dedaunan teh yang basah oleh embun pagi tampak berkilau tertimpa cahaya matahari dan menari-nari kecil mengikuti irama angin.<br><br><b>Tujuan utama penulisan teks deskripsi di atas adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Menjelaskan sejarah berdirinya Perkebunan Teh Kayu Aro secara kronologis.",
+        "B. Mengajak pembaca untuk membeli produk teh asli dari lereng Gunung Kerinci.",
+        "C. Menggambarkan keindahan suasana pagi di Kebun Teh Kayu Aro agar pembaca seolah-olah merasakannya.",
+        "D. Menceritakan pengalaman pribadi penulis saat berlibur bersama keluarga ke Gunung Kerinci."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Bacalah teks deskripsi berikut untuk menjawab soal!<br><br><b>Pagi yang Memikat di Kebun Teh Kayu Aro</b><br><br>Kebun Teh Kayu Aro terletak di kaki Gunung Kerinci dengan ketinggian sekitar 1.600 meter di atas permukaan laut. Tempat ini merupakan salah satu perkebunan teh tertua dan terluas di Indonesia yang menawarkan panorama alam memukau.<br><br>Saat mentari mulai menampakkan sinarnya, kabut tipis perlahan-lahan beranjak pergi. Angin pegunungan menyapa lembut pipi para pengunjung dengan hawa dingin yang menusuk kulit. Sejauh mata memandang, hamparan tanaman teh membentang hijau bagaikan permadani raksasa yang digelar di lereng gunung. Dedaunan teh yang basah oleh embun pagi tampak berkilau tertimpa cahaya matahari dan menari-nari kecil mengikuti irama angin.<br><br><b>Citraan (pancaindra) yang dominan digunakan penulis pada <u>paragraf kedua</u> adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Perabaan dan penglihatan",
+        "B. Pendengaran dan penciuman",
+        "C. Pengecapan dan perabaan",
+        "D. Penciuman dan penglihatan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Bacalah teks deskripsi berikut untuk menjawab soal!<br><br><b>Pagi yang Memikat di Kebun Teh Kayu Aro</b><br><br>Kebun Teh Kayu Aro terletak di kaki Gunung Kerinci dengan ketinggian sekitar 1.600 meter di atas permukaan laut. Tempat ini merupakan salah satu perkebunan teh tertua dan terluas di Indonesia yang menawarkan panorama alam memukau.<br><br>Saat mentari mulai menampakkan sinarnya, kabut tipis perlahan-lahan beranjak pergi. Angin pegunungan menyapa lembut pipi para pengunjung dengan hawa dingin yang menusuk kulit. Sejauh mata memandang, hamparan tanaman teh membentang hijau bagaikan permadani raksasa yang digelar di lereng gunung. Dedaunan teh yang basah oleh embun pagi tampak berkilau tertimpa cahaya matahari dan menari-nari kecil mengikuti irama angin.<br><br><b>Kalimat bermajas <u>personifikasi</u> yang terdapat dalam teks tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Kebun Teh Kayu Aro terletak di kaki Gunung Kerinci.",
+        "B. Tempat ini merupakan salah satu perkebunan teh tertua dan terluas.",
+        "C. Sejauh mata memandang, hamparan tanaman teh membentang hijau.",
+        "D. Angin pegunungan menyapa lembut pipi para pengunjung."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Bacalah teks deskripsi berikut untuk menjawab soal!<br><br><b>Pagi yang Memikat di Kebun Teh Kayu Aro</b><br><br>Kebun Teh Kayu Aro terletak di kaki Gunung Kerinci dengan ketinggian sekitar 1.600 meter di atas permukaan laut. Tempat ini merupakan salah satu perkebunan teh tertua dan terluas di Indonesia yang menawarkan panorama alam memukau.<br><br>Saat mentari mulai menampakkan sinarnya, kabut tipis perlahan-lahan beranjak pergi. Angin pegunungan menyapa lembut pipi para pengunjung dengan hawa dingin yang menusuk kulit. Sejauh mata memandang, hamparan tanaman teh membentang hijau bagaikan permadani raksasa yang digelar di lereng gunung. Dedaunan teh yang basah oleh embun pagi tampak berkilau tertimpa cahaya matahari dan menari-nari kecil mengikuti irama angin.<br><br><b>Pada kalimat <i>\"hamparan tanaman teh membentang hijau bagaikan permadani raksasa yang digelar di lereng gunung\"</i>, majas yang digunakan adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Metafora, karena membandingkan tanaman teh dengan gunung secara langsung.",
+        "B. Simile, karena menggunakan kata penghubung bagaikan untuk membandingkan kebun teh dengan permadani.",
+        "C. Hiperbola, karena melebih-lebihkan luas perkebunan teh di lereng gunung.",
+        "D. Litotes, karena merendahkan keindahan alam perkebunan teh tersebut."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Bacalah kutipan teks deskripsi berikut untuk menjawab soal!<br><br>Pantai Tanjung Tinggi di Belitung menyimpan pesona alam yang sulit dilupakan. Pantai ini ibarat mutiara tersembunyi di ujung pulau yang memanjakan setiap pasang mata. Air lautnya berwarna biru jernih berpadu gradasi hijau toska di bagian tepi. Batu-batu granit raksasa berdiri kokoh mengelilingi bibir pantai dengan bentuk yang unik. Saat gelombang pasang tiba, deburan ombaknya menggelegar membelah angkasa. Menjelang petang, sang raja siang perlahan tenggelam di ufuk barat, meninggalkan semburat jingga keemasan di permukaan laut.<br><br><b>Dilihat dari isinya, kutipan teks di atas termasuk bagian <u>struktur</u> teks deskripsi, yaitu …</b>",
+      "pilihan_jawaban": [
+        "A. Deskripsi bagian",
+        "B. Identifikasi umum",
+        "C. Simpulan atau kesan",
+        "D. Orientasi latar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Bacalah kutipan teks deskripsi berikut untuk menjawab soal!<br><br>Pantai Tanjung Tinggi di Belitung menyimpan pesona alam yang sulit dilupakan. Pantai ini ibarat mutiara tersembunyi di ujung pulau yang memanjakan setiap pasang mata. Air lautnya berwarna biru jernih berpadu gradasi hijau toska di bagian tepi. Batu-batu granit raksasa berdiri kokoh mengelilingi bibir pantai dengan bentuk yang unik. Saat gelombang pasang tiba, deburan ombaknya menggelegar membelah angkasa. Menjelang petang, sang raja siang perlahan tenggelam di ufuk barat, meninggalkan semburat jingga keemasan di permukaan laut.<br><br><b>Majas <u>hiperbola</u> dalam kutipan teks di atas ditunjukkan oleh kalimat …</b>",
+      "pilihan_jawaban": [
+        "A. Pantai Tanjung Tinggi di Belitung menyimpan pesona alam yang sulit dilupakan.",
+        "B. Air lautnya berwarna biru jernih berpadu gradasi hijau toska di bagian tepi.",
+        "C. Batu-batu granit raksasa berdiri kokoh mengelilingi bibir pantai.",
+        "D. Saat gelombang pasang tiba, deburan ombaknya menggelegar membelah angkasa."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Bacalah kutipan teks deskripsi berikut untuk menjawab soal!<br><br>Pantai Tanjung Tinggi di Belitung menyimpan pesona alam yang sulit dilupakan. Pantai ini ibarat mutiara tersembunyi di ujung pulau yang memanjakan setiap pasang mata. Air lautnya berwarna biru jernih berpadu gradasi hijau toska di bagian tepi. Batu-batu granit raksasa berdiri kokoh mengelilingi bibir pantai dengan bentuk yang unik. Saat gelombang pasang tiba, deburan ombaknya menggelegar membelah angkasa. Menjelang petang, sang raja siang perlahan tenggelam di ufuk barat, meninggalkan semburat jingga keemasan di permukaan laut.<br><br><b>Kalimat <u>perincian</u> yang digunakan penulis untuk menggambarkan keindahan fisik Pantai Tanjung Tinggi adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Pantai Tanjung Tinggi di Belitung menyimpan pesona alam yang sulit dilupakan.",
+        "B. Air lautnya berwarna biru jernih berpadu gradasi hijau toska di bagian tepi.",
+        "C. Pantai ini ibarat mutiara tersembunyi di ujung pulau.",
+        "D. Menjelang petang, suasana pantai terasa sangat syahdu."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Maksud penggunaan majas pada kalimat <i>\"Sungguh harum aroma air sungai ini hingga membuat siapa pun yang melintas langsung menutup hidung rapat-rapat\"</i> adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Menyindir kondisi sungai yang berbau sangat busuk akibat pencemaran sampah.",
+        "B. Memuji warga sekitar yang rajin membersihkan aliran sungai setiap pagi.",
+        "C. Menggambarkan aroma bunga liar yang tumbuh subur di pinggir sungai.",
+        "D. Menjelaskan bahwa bau air sungai tidak terlalu mengganggu warga sekitar."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Kalimat deskripsi tentang lingkungan alam yang mengandung majas <u>personifikasi</u> adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Gunung Merapi menjulang tinggi di sebelah utara Kota Yogyakarta.",
+        "B. Air danau itu sangat jernih sehingga ikan-ikan kecil terlihat jelas.",
+        "C. Suhu udara di dataran tinggi Dieng mencapai sepuluh derajat Celsius.",
+        "D. Pohon-pohon pinus berbisik lirih saat tertiup angin sore."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Cermati paragraf deskripsi rumpang berikut!<br><br>Hutan Mangrove Wonorejo menjadi oase hijau di pesisir timur Surabaya. Akar-akar pohon bakau saling bertautan kokoh menahan abrasi air laut. <b><u>[ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</u></b> Suasana teduh ini menjadi rumah yang nyaman bagi berbagai jenis burung air dan kepiting bakau.<br><br><b>Kalimat deskripsi yang tepat untuk melengkapi bagian rumpang tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Pemerintah kota membangun jalan tol tidak jauh dari kawasan pesisir.",
+        "B. Pengunjung dilarang membawa makanan ringan ke dalam area konservasi.",
+        "C. Harga tiket masuk wisata hutan bakau sangat terjangkau bagi pelajar.",
+        "D. Rimbunnya dedaunan bakau memayungi jalan kayu dari terik matahari siang."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Arka menemukan sebuah cermin perunggu berukir naga di sudut loteng rumah kakeknya. Saat jemarinya menyentuh permukaan cermin yang dingin itu, tiba-tiba pusaran cahaya biru menyilaukan mata dan menarik tubuhnya masuk ke dalam cermin. Dalam sekejap, Arka terhempas di tengah alun-alun megah bertahun 1450 pada masa Kerajaan Majapahit. Jantungnya berdegup kencang dan matanya terbelalak menatap orang-orang berpakaian adat kuno yang berlalu-lalang di hadapannya.<br><br><b>Unsur <u>keajaiban atau kemisteriusan</u> yang menonjol dalam kutipan cerita tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Seorang anak yang berani membersihkan loteng tua milik kakeknya sendirian.",
+        "B. Suasana alun-alun Kerajaan Majapahit yang sangat ramai pada masa lampau.",
+        "C. Cermin perunggu yang dapat memindahkan manusia ke masa lampau melalui pusaran cahaya.",
+        "D. Ukiran naga pada cermin kuno yang terlihat berkilau saat terkena cahaya lampu."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Arka menemukan sebuah cermin perunggu berukir naga di sudut loteng rumah kakeknya. Saat jemarinya menyentuh permukaan cermin yang dingin itu, tiba-tiba pusaran cahaya biru menyilaukan mata dan menarik tubuhnya masuk ke dalam cermin. Dalam sekejap, Arka terhempas di tengah alun-alun megah bertahun 1450 pada masa Kerajaan Majapahit. Jantungnya berdegup kencang dan matanya terbelalak menatap orang-orang berpakaian adat kuno yang berlalu-lalang di hadapannya.<br><br><b><u>Latar suasana</u> yang tergambar ketika tokoh utama terlempar ke tempat baru adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Sedih dan penuh penyesalan",
+        "B. Tegang dan penuh keheranan",
+        "C. Sunyi dan mencekam",
+        "D. Gembira dan penuh semangat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Di Negeri Lumina yang seluruh pepohonannya terbuat dari kristal bening, hiduplah peri angin bernama Lyra. Ia memiliki sayap transparan yang dapat menyembuhkan tanaman layu hanya dengan satu kibasan lembut.<br><br>Suatu senja, Naga Asap Hitam datang menyemburkan kabut beracun sehingga kristal-kristal hutan mulai retak dan meredup. Lyra pun harus berpacu dengan waktu mencari Mata Air Cahaya sebelum seluruh hutan hancur.<br><br><b><u>Keunikan</u> tokoh Lyra dalam kutipan dongeng fantasi tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Mampu berubah wujud menjadi naga raksasa saat hutan dalam bahaya.",
+        "B. Dapat mengendalikan awan hujan untuk memadamkan semburan api.",
+        "C. Memiliki tongkat sihir yang terbuat dari kristal bening Negeri Lumina.",
+        "D. Memiliki sayap transparan yang dapat menyembuhkan tanaman dengan kibasannya."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Di Negeri Lumina yang seluruh pepohonannya terbuat dari kristal bening, hiduplah peri angin bernama Lyra. Ia memiliki sayap transparan yang dapat menyembuhkan tanaman layu hanya dengan satu kibasan lembut.<br><br>Suatu senja, Naga Asap Hitam datang menyemburkan kabut beracun sehingga kristal-kristal hutan mulai retak dan meredup. Lyra pun harus berpacu dengan waktu mencari Mata Air Cahaya sebelum seluruh hutan hancur.<br><br><b><u>Paragraf kedua</u> pada kutipan teks tersebut merupakan bagian <u>struktur</u> …</b>",
+      "pilihan_jawaban": [
+        "A. Komplikasi, karena mulai muncul masalah hingga konflik memuncak.",
+        "B. Orientasi, karena mengenalkan latar tempat dan watak tokoh utama.",
+        "C. Resolusi, karena masalah hutan kristal sudah berhasil diselesaikan.",
+        "D. Koda, karena berisi pesan moral yang disampaikan pengarang kepada pembaca."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Akhirnya, Raka berhasil mengendalikan sepatu bersayap pemberian kakeknya. Ia menukik tajam menyambar anak kucing yang terjebak di puncak menara jam, lalu mendaratkannya dengan selamat di pangkuan pemiliknya. Sorak-sorai warga alun-alun menggema memecah keheningan sore itu. Sejak hari itu, Raka berjanji hanya menggunakan kekuatan sepatunya untuk menolong sesama, bukan untuk menyombongkan diri.<br><br><b>Kutipan teks tersebut merupakan bagian <u>struktur</u> cerita fantasi, yaitu …</b>",
+      "pilihan_jawaban": [
+        "A. Orientasi",
+        "B. Komplikasi",
+        "C. Klimaks",
+        "D. Resolusi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Akhirnya, Raka berhasil mengendalikan sepatu bersayap pemberian kakeknya. Ia menukik tajam menyambar anak kucing yang terjebak di puncak menara jam, lalu mendaratkannya dengan selamat di pangkuan pemiliknya. Sorak-sorai warga alun-alun menggema memecah keheningan sore itu. Sejak hari itu, Raka berjanji hanya menggunakan kekuatan sepatunya untuk menolong sesama, bukan untuk menyombongkan diri.<br><br><b><u>Amanat</u> yang dapat dipetik dari kutipan dongeng fantasi tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Kelebihan atau kekuatan yang dimiliki hendaknya digunakan untuk membantu orang lain.",
+        "B. Sepatu pemberian kakek harus dirawat dengan baik agar tidak mudah rusak.",
+        "C. Anak-anak sebaiknya tidak bermain di sekitar menara jam yang tinggi.",
+        "D. Kita harus berlatih terbang setiap hari agar mahir mengendalikan kekuatan."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Akhirnya, Raka berhasil mengendalikan sepatu bersayap pemberian kakeknya. Ia menukik tajam menyambar anak kucing yang terjebak di puncak menara jam, lalu mendaratkannya dengan selamat di pangkuan pemiliknya. Sorak-sorai warga alun-alun menggema memecah keheningan sore itu. Sejak hari itu, Raka berjanji hanya menggunakan kekuatan sepatunya untuk menolong sesama, bukan untuk menyombongkan diri.<br><br><b>Konjungsi penanda <u>urutan waktu</u> yang terdapat pada <u>kalimat pertama</u> kutipan tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Lalu",
+        "B. Sejak",
+        "C. Akhirnya",
+        "D. Untuk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Bacalah kutipan teks dongeng fantasi berikut untuk menjawab soal!<br><br>Akhirnya, Raka berhasil mengendalikan sepatu bersayap pemberian kakeknya. Ia menukik tajam menyambar anak kucing yang terjebak di puncak menara jam, lalu mendaratkannya dengan selamat di pangkuan pemiliknya. Sorak-sorai warga alun-alun menggema memecah keheningan sore itu. Sejak hari itu, Raka berjanji hanya menggunakan kekuatan sepatunya untuk menolong sesama, bukan untuk menyombongkan diri.<br><br><b>Kalimat yang menggunakan cerapan pancaindra <u>pendengaran</u> dalam kutipan teks tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Akhirnya, Raka berhasil mengendalikan sepatu bersayap pemberian kakeknya.",
+        "B. Sorak-sorai warga alun-alun menggema memecah keheningan sore itu.",
+        "C. Ia menukik tajam menyambar anak kucing yang terjebak di puncak menara jam.",
+        "D. Sejak hari itu, Raka berjanji hanya menggunakan kekuatan sepatunya untuk menolong sesama."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Kalimat berikut yang paling tepat digunakan untuk mengawali bagian <u>orientasi</u> dalam dongeng fantasi adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Di balik air terjun Pelangi, berdirilah Kerajaan Awan yang dihuni para penunggang burung raksasa.",
+        "B. Tanpa diduga, jembatan kristal itu retak dan menjatuhkan mereka ke jurang kabut.",
+        "C. Akhirnya, mahkota cahaya berhasil dikembalikan ke atas altar suci kerajaan.",
+        "D. Pertempuran sengit antara pasukan peri dan monster batu berlangsung selama tiga hari."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Cermati kalimat rumpang berikut!<br><br>Dira berusaha menahan pintu gerbang istana agar tidak didobrak pasukan raksasa. <b><u>[ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</u></b>, sahabatnya mencari kunci rahasia di ruang bawah tanah.<br><br><b>Kata sambung penanda <u>urutan waktu</u> yang tepat untuk melengkapi bagian rumpang tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Setelah itu",
+        "B. Sebelumnya",
+        "C. Sementara itu",
+        "D. Pada akhirnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Bacalah pantun berikut untuk menjawab soal!<br><br><i>Pergi ke Solo membeli batik,<br>Batik tulis indah menawan.<br>Warisan budaya sungguh menarik,<br>Mari kita jaga penuh kebanggaan.</i><br><br><b>Bagian <u>isi</u> pada pantun di atas ditunjukkan oleh larik ke-…</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (3) dan (4)",
+        "D. (2) dan (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Bacalah pantun berikut untuk menjawab soal!<br><br><i>Pergi ke Solo membeli batik,<br>Batik tulis indah menawan.<br>Warisan budaya sungguh menarik,<br>Mari kita jaga penuh kebanggaan.</i><br><br><b><u>Pesan utama</u> yang terkandung dalam pantun bertema budaya tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Kita harus melestarikan warisan budaya bangsa dengan penuh rasa bangga.",
+        "B. Membeli batik tulis di Kota Solo sangat menyenangkan hati.",
+        "C. Setiap daerah di Indonesia memiliki motif batik yang berbeda-beda.",
+        "D. Batik tulis merupakan satu-satunya warisan budaya yang perlu dijaga."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Bacalah gurindam berikut untuk menjawab soal!<br><br><i>Barang siapa melupakan budaya sendiri,<br>Niscaya jati diri bangsa akan mati.</i><br><br><b>Puisi rakyat di atas termasuk jenis <u>gurindam</u> karena memiliki ciri …</b>",
+      "pilihan_jawaban": [
+        "A. Terdiri atas empat larik dalam satu bait dengan pola rima a-b-a-b.",
+        "B. Terdiri atas dua larik dalam satu bait yang memiliki hubungan sebab akibat dan berima a-a.",
+        "C. Seluruh lariknya merupakan sampiran yang berisi keindahan alam Nusantara.",
+        "D. Setiap lariknya terdiri atas lima belas suku kata dan tidak terikat aturan rima."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Bacalah gurindam berikut untuk menjawab soal!<br><br><i>Barang siapa melupakan budaya sendiri,<br>Niscaya jati diri bangsa akan mati.</i><br><br><b>Pada kutipan gurindam di atas, larik kedua (<i>Niscaya jati diri bangsa akan mati</i>) berfungsi sebagai …</b>",
+      "pilihan_jawaban": [
+        "A. Sampiran",
+        "B. Syarat",
+        "C. Penyebab",
+        "D. Akibat atau jawaban"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Bacalah syair berikut untuk menjawab soal!<br><br><i>Dengarlah wahai generasi muda,<br>Lestarikan seni budaya bangsa,<br>Jangan biarkan punah begitu saja,<br>Agar terjaga sepanjang masa.</i><br><br><b><u>Pola rima akhir</u> yang digunakan pada bait syair di atas adalah …</b>",
+      "pilihan_jawaban": [
+        "A. a-b-a-b",
+        "B. a-a-b-b",
+        "C. a-a-a-a",
+        "D. a-b-b-a"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Bacalah syair berikut untuk menjawab soal!<br><br><i>Dengarlah wahai generasi muda,<br>Lestarikan seni budaya bangsa,<br>Jangan biarkan punah begitu saja,<br>Agar terjaga sepanjang masa.</i><br><br><b>Perbedaan mendasar antara <u>syair</u> di atas dengan <u>pantun</u> terletak pada …</b>",
+      "pilihan_jawaban": [
+        "A. Syair tidak memiliki sampiran karena keempat lariknya merupakan isi.",
+        "B. Syair selalu bertema jenaka, sedangkan pantun bertema nasihat.",
+        "C. Pantun memiliki jumlah suku kata lebih banyak daripada syair.",
+        "D. Pantun berasal dari luar negeri, sedangkan syair asli dari Pulau Jawa."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Perhatikan ciri-ciri puisi rakyat berikut!<br><br>(1) Satu bait terdiri atas dua larik.<br>(2) Bersajak a-b-a-b.<br>(3) Semua larik merupakan isi.<br>(4) Larik pertama berupa sampiran, larik kedua berupa isi.<br>(5) Bersajak a-a-a-a.<br><br><b>Ciri-ciri yang dimiliki oleh <u>syair</u> ditunjukkan oleh nomor …</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (4)",
+        "B. (3) dan (5)",
+        "C. (2) dan (3)",
+        "D. (4) dan (5)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Bacalah pantun berikut!<br><br><i>Angklung bambu dari tanah Sunda,<br>Dimainkan riang penuh irama.<br>Budaya bangsa milik kita semua,<br>Mari rawat bersama-sama.</i><br><br><b>Jumlah <u>suku kata</u> pada <u>larik pertama</u> pantun di atas adalah …</b>",
+      "pilihan_jawaban": [
+        "A. 8 suku kata",
+        "B. 9 suku kata",
+        "C. 10 suku kata",
+        "D. 12 suku kata"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Bacalah pantun berikut!<br><br><i>Jalan-jalan ke Kota Bukittinggi,<br>Singgah sebentar melihat Jam Gadang.<br>Ilmu budaya harus digali tinggi,<br>Agar wawasan makin berkembang.</i><br><br><b>Berdasarkan isinya, pantun di atas termasuk jenis …</b>",
+      "pilihan_jawaban": [
+        "A. Pantun nasihat",
+        "B. Pantun jenaka",
+        "C. Pantun teka-teki",
+        "D. Pantun kepahlawanan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Perhatikan larik-larik pantun acak berikut!<br><br>(1) Warisan leluhur wajib dikenang,<br>(2) Ke pasar baru membeli kendang,<br>(3) Agar lestari sepanjang waktu.<br>(4) Kendang ditabuh mengiringi lagu.<br><br><b>Urutan larik yang tepat agar menjadi pantun yang padu adalah …</b>",
+      "pilihan_jawaban": [
+        "A. (2) – (1) – (4) – (3)",
+        "B. (4) – (2) – (1) – (3)",
+        "C. (2) – (4) – (1) – (3)",
+        "D. (1) – (3) – (2) – (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Perhatikan penggalan teks prosedur berikut!<br><br>Basahi sikat gigi dengan sedikit air. Oleskan pasta gigi secukupnya. <b><u>[ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</u></b> Setelah selesai menyikat gigi, nyalakan kembali keran untuk berkumur.<br><br><b>Kalimat yang paling tepat untuk melengkapi bagian rumpang tersebut agar sesuai dengan tema <u>penghematan air</u> adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Matikan keran air selama proses menyikat gigi berlangsung.",
+        "B. Biarkan air keran mengalir deras agar busa pasta gigi cepat hilang.",
+        "C. Cucilah wajah terlebih dahulu sebelum melanjutkan menyikat gigi.",
+        "D. Siapkan dua gelas air mineral untuk berkumur setelah selesai."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Konjungsi (kata penghubung) yang menyatakan <u>urutan waktu (temporal)</u> pada kalimat <i>\"Endapkan air sungai selama semalam, kemudian pindahkan bagian air yang jernih ke wadah lain\"</i> adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Selama",
+        "B. Kemudian",
+        "C. Yang",
+        "D. Ke"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Perhatikan kutipan teks prosedur berikut!<br><br>Air bersih merupakan sumber kehidupan utama bagi manusia. Tanpa pengelolaan yang bijak, krisis air bersih dapat mengancam masa depan kita. Oleh karena itu, ikutilah langkah-langkah memanen air hujan berikut ini agar ketersediaan air di rumah tetap aman.<br><br><b>Kutipan paragraf tersebut merupakan bagian <u>struktur</u> teks prosedur, yaitu …</b>",
+      "pilihan_jawaban": [
+        "A. Penutup",
+        "B. Alat dan bahan",
+        "C. Langkah-langkah",
+        "D. Tujuan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Cermati kalimat berikut!<br><br><i>Cucilah buah dan sayur di dalam wadah berisi air, jangan mencucinya di bawah air keran yang terus mengalir.</i><br><br><b>Alasan logis di balik prosedur <u>penghematan air</u> tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Buah dan sayur menjadi lebih bersih jika direndam selama berjam-jam.",
+        "B. Mencuci di dalam wadah dapat menghemat puluhan liter air dibandingkan membiarkan keran terbuka.",
+        "C. Air keran yang mengalir deras dapat merusak kulit buah dan daun sayuran.",
+        "D. Air bekas merendam sayuran tidak dapat digunakan kembali untuk keperluan lain."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Perhatikan langkah prosedur berikut!<br><br><i>Taburkan bubuk tawas secukupnya ke dalam bak air keruh, aduk merata selama satu menit, lalu diamkan hingga kotoran mengendap di dasar bak.</i><br><br><b><u>Kata kerja aktif (verba material)</u> yang terdapat dalam kalimat tersebut adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Taburkan, aduk, diamkan",
+        "B. Secukupnya, merata, hingga",
+        "C. Bubuk tawas, bak air, kotoran",
+        "D. Ke dalam, selama, di dasar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Teks yang berisi tahapan atau langkah-langkah sistematis untuk melakukan suatu kegiatan maupun membuat sesuatu hingga mencapai tujuan tertentu disebut …</b>",
+      "pilihan_jawaban": [
+        "A. Teks deskripsi",
+        "B. Teks prosedur",
+        "C. Teks laporan hasil observasi",
+        "D. Teks narasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Ciri kebahasaan yang paling menonjol dalam teks prosedur adalah penggunaan <u>kalimat imperatif (perintah)</u>. Berikut ini yang merupakan contoh kalimat imperatif dalam teks prosedur adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Mengapa adonan kue harus didiamkan selama tiga puluh menit?",
+        "B. Adonan yang sudah kalis akan mengembang dua kali lipat dari ukuran semula.",
+        "C. Aduklah adonan tepung dan air hingga tercampur rata dan tidak menggumpal!",
+        "D. Sebaiknya gunakan api kecil agar bagian bawah kue tidak mudah gosong."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Cermati penggalan langkah teks prosedur berikut!<br><br>Rebus air hingga mendidih, <b><u>kemudian</u></b> masukkan mi instan dan masak selama tiga menit.<br><br><b>Kata yang dicetak tebal pada kalimat di atas berfungsi sebagai …</b>",
+      "pilihan_jawaban": [
+        "A. Kata penghubung yang menyatakan urutan waktu (konjungsi temporal).",
+        "B. Kata kerja pasif yang menjelaskan proses perebusan bahan makanan.",
+        "C. Kata benda yang menunjukkan takaran bahan dalam resep masakan.",
+        "D. Kata keterangan tempat yang menunjukkan lokasi kegiatan memasak."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Perhatikan kalimat-kalimat berikut!<br><br>(1) Potong kertas karton membentuk pola persegi panjang.<br>(2) Jangan menyentuh kabel listrik dalam keadaan tangan basah.<br>(3) Sebaiknya gunakan sarung tangan karet saat mencampur cairan pembersih.<br>(4) Tempelkan kedua sisi karton menggunakan lem kayu.<br><br><b>Kalimat yang menggunakan kata <u>larangan</u> dan <u>saran</u> secara berturut-turut ditunjukkan oleh nomor …</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (2) dan (3)",
+        "C. (3) dan (4)",
+        "D. (1) dan (4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Salah satu ciri kebahasaan teks prosedur adalah penggunaan <u>ukuran atau batasan yang akurat</u> agar pembaca tidak keliru saat mempraktikkannya. Kalimat berikut yang memiliki ukuran paling akurat adalah …</b>",
+      "pilihan_jawaban": [
+        "A. Tuangkan santan kental secukupnya ke dalam wajan yang sudah panas.",
+        "B. Diamkan adonan roti beberapa saat hingga mengembang sempurna.",
+        "C. Tambahkan 250 mililiter air hangat dan 2 sendok makan gula pasir ke dalam gelas.",
+        "D. Taburkan garam sedikit saja agar rasa masakan menjadi lebih gurih."
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
+
+Silakan kirimkan file dokumen mata pelajaran berikutnya jika masih ada yang perlu dikonversi.
