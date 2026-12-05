@@ -174,6 +174,7 @@
     },
     {
       "id_soal": 15,
+      "gambar": "Images/SAS_1/images_ING_9/15.png",
       "teks_pertanyaan": "<b>The classroom ______ by the students every morning before the lesson starts.</b>",
       "pilihan_jawaban": [
         "A. cleans",
@@ -396,6 +397,7 @@
     },
     {
       "id_soal": 34,
+      "gambar": "Images/SAS_1/images_ING_9/34.png",
       "teks_pertanyaan": "Direct: \"I study English every night,\" Rina said.<br><br><b>Indirect: Rina said that she ______ English every night.</b>",
       "pilihan_jawaban": [
         "A. study",
