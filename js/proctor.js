@@ -22,6 +22,9 @@ const Proctor = {
     },
 
     init() {
+        // Daftarkan reset admin PALING AWAL agar tetap aktif meski halaman di-refresh saat terblokir
+        this.initAdminReset();
+
         // Load status terblokir & hitungan lama dari sessionStorage
         this.isBlocked = sessionStorage.getItem('cbt_is_blocked') === 'true';
         this.tabSwitchCount = parseInt(sessionStorage.getItem('cbt_tab_switches'), 10) || 0;
@@ -39,8 +42,6 @@ const Proctor = {
         if (config.enableDevTools) this.disableDevToolsKeys();
         if (config.enableCopyPaste) this.disableCopyPaste();
         if (config.enableAntiTab) this.initTabSwitchMonitoring();
-        
-        this.initAdminReset();
     },
 
     // Memperbarui teks dan warna status pelanggaran di layar tanpa merusak DOM
@@ -195,13 +196,16 @@ const Proctor = {
 
     // Reset Ujian Rahasia (Desktop & Mobile)
     initAdminReset() {
-        // Shortcut Desktop: Ctrl + Shift + 9
+        // Shortcut Desktop: Ctrl + Shift + 9 (mendukung baris angka atas maupun Numpad)
         document.addEventListener('keydown', (e) => {
-            if (e.ctrlKey && e.shiftKey && (e.keyCode === 57 || e.key === '(')) {
+            const isNine = e.code === 'Digit9' || e.code === 'Numpad9' || e.keyCode === 57 || e.key === '(';
+            
+            if (e.ctrlKey && e.shiftKey && isNine) {
                 e.preventDefault();
+                e.stopPropagation();
                 this.verifikasiReset();
             }
-        });
+        }, true);
 
         // Trigger Long Press Mobile (Tahan 5 Detik di BlockScreen / Logo)
         const setupLongPress = (elem) => {
