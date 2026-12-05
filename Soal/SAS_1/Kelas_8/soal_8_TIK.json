@@ -1,1 +1,439 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "TIK",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 39,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Dalam konteks berfikir komputasional, langka pertama dalam memecahkan masalah adalah</b>",
+      "pilihan_jawaban": [
+        "A. merancang algoritma",
+        "B. melakukan perhitungan langsung",
+        "C. memahami dan mengidentifikasi masalah",
+        "D. membuat program komputer"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>jika skala peta adalah 1: 20.000, maka setiap 1 cm pada peta mewakili jarak sebenarnya sebesar....</b>",
+      "pilihan_jawaban": [
+        "A. 2 km",
+        "B. 0,2 km",
+        "C. 20 km",
+        "D. 200 km"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Dalam kesehatan, MHR adalah singkatan dari....</b>",
+      "pilihan_jawaban": [
+        "A. Minimal Heart Rate",
+        "B. Maximum Heart Rata",
+        "C. Modarate Heart Rate",
+        "D. Main Heart Rate"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Zona latihan yang dihitung berdasarkan 60%-70% dari MHR disebut sebagai zona....</b>",
+      "pilihan_jawaban": [
+        "A. pemulihan",
+        "B. latihan ringan",
+        "C. latihan moderat",
+        "D. latihan intens"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Dalam normalisasi teks, langkah yang dilakukan untuk menghindari perbedaan hasil karena kapitalisasi adalah....</b>",
+      "pilihan_jawaban": [
+        "A. menambah huruf besar pada setiap kata",
+        "B. mengubah semua huruf menjadi huruf kecil",
+        "C. menghapus huruf vokal pada setiap kata",
+        "D. menggunakan huruf kapital pada setiap awal kata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>program yang menghitung frekuensi kata dalam teks berguna untuk....</b>",
+      "pilihan_jawaban": [
+        "A. menghitung jumlah kalimat",
+        "B. melihat kata yang sering muncul",
+        "C. memeriksa kesalahan ejaan",
+        "D. mengonversi teks ke bentuk lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Program yang menghitung MHR menampilkan hasil dalam satuan....</b>",
+      "pilihan_jawaban": [
+        "A. Kg (Kilogram)",
+        "B. Cm (Centimeter)",
+        "C. Bpm( beat per minute)",
+        "D. Km (Kilometer)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>pernyataan yang paling tepat tentang konten digital adalah....</b>",
+      "pilihan_jawaban": [
+        "A. hanya dapat berbentuk video edukasi",
+        "B. informasi yang hanya dapat diakses media sosial",
+        "C. teks dan gambar yang digunakan di internet tanpa aturan",
+        "D. informasi yang di produksi, disimpan, dan disebarluaskan dalam format digital"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Warna hijau sering digunakan dalam konten digital untuk mengambarkan....</b>",
+      "pilihan_jawaban": [
+        "A. keseimbangan dan kesehatan",
+        "B. semangat dan energi",
+        "C. optimisme dan keceriaan",
+        "D. ketenangan dan profesional"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>konten digital yang bertujuan memberikan wawasan baru disebut....</b>",
+      "pilihan_jawaban": [
+        "A. konten edukasi",
+        "B. konten promasi",
+        "C. konten ispirasi",
+        "D. konten hiburan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>dalam menggunakan rule of thirds, elemen utama pada desain ditempatkan....</b>",
+      "pilihan_jawaban": [
+        "A. Pusat layar",
+        "B. Tepi kanan atas",
+        "C. Titik-titik perpotongan garis vertikal dan horizontal",
+        "D. Bagian bawah layar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Menghindari plagiarisme berarti....</b>",
+      "pilihan_jawaban": [
+        "A. menggunakan font yang menarik",
+        "B. menggunakan warna yang mencolok",
+        "C. mengedit eleven visual secara detail",
+        "D. tidak menyalin karya orang lain tanpa izin"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Pengertian dari ruang negatif dalam visual adalah....</b>",
+      "pilihan_jawaban": [
+        "A. area yang penuh dengan eleven visual",
+        "B. area yang tidak digunakan dalam desain",
+        "C. area dengan warna gelap untuk memberikan kontras",
+        "D. area kosong di sekitar elemen utama untuk mencipatakan keseimbangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Platform yang cocok video pendek dengan rasio 9:16 adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Instagram stories",
+        "B. Youtube Video",
+        "C. Facebook Feed post",
+        "D. Tiktok Video"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Tujuan penggunaan warna dalam desain konten digital adalah....</b>",
+      "pilihan_jawaban": [
+        "A. untuk menarik perhatian tanpa memikirkan makna warna",
+        "B. untuk menciptakan suasana dan emosi yang sesuai dengan pesan",
+        "C. untuk menonjolkan elemen yang tidak relevan",
+        "D. untuk mengurangi keterbacaan teks"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Konten inspirasi sering kali bertujuan untuk....</b>",
+      "pilihan_jawaban": [
+        "A. memberikan hiburan kepada audiens",
+        "B. memasarkan produk atau jasa tertentu",
+        "C. membantu audiens belajar sesuatu yang baru",
+        "D. memotivasi audiens melalui kisah sukses atau pesan positif"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Keunggulan utama Instagram Reels dibandingkan Instagram Feed Posts adalah....</b>",
+      "pilihan_jawaban": [
+        "A. durasi yang lebih panjang",
+        "B. hanya mendukung video vertikal",
+        "C. lebih mudah ditemukan di Explore",
+        "D. jangkauan lebih luas dan fitur interaktif"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Pemilihan warna yang sesuai dengan audiens bertujuan untuk....</b>",
+      "pilihan_jawaban": [
+        "A. membuat konten menjadi viral",
+        "B. memenuhi standar estetika desain",
+        "C. mendukung pesan yang disampaikan",
+        "D. mengurangi proses editing yang rumit"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Prinsip etika dalam pembuatan konten meliputi....</b>",
+      "pilihan_jawaban": [
+        "A. membuat konten yang bersifat positif dan menghormati audiens",
+        "B. menggunakan konten berlisensi tanpa mencantumkan sumber",
+        "C. mengandalkan platform media sosial untuk penyuntingan otomatis",
+        "D. mencampur konten pribadi dengan konten profesional"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Publikasi konten di platform media sosial harus memperhatikan....</b>",
+      "pilihan_jawaban": [
+        "A. popularitas unggahan sebelumnya",
+        "B. jumlah elemen visual dalam satu unggahan",
+        "C. warna dominan yang digunakan kreator lain",
+        "D. rasio dan ukuran file yang sesuai dengan platform"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Ketika sebuah program memproses teks dan menemukan tanda baca, maka langkah yang dilakukan dalam normalisasi teks adalah....</b>",
+      "pilihan_jawaban": [
+        "A. menyimpan tanda baca tersebut",
+        "B. menghapus tanda baca dari teks",
+        "C. mengubah tanda baca menjadi huruf kecil",
+        "D. menambahkan tanda baca ke setiap kata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Program yang menghitung frekuensi kata dalam teks berguna untuk....</b>",
+      "pilihan_jawaban": [
+        "A. menghitung jumlah kalimat",
+        "B. melihat kata yang paling sering muncul",
+        "C. memeriksa kesalahan ejaan",
+        "D. mengonversi teks ke bentuk lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Jika program menghitung jarak pada peta berskala 1 : 50.000 dan jarak di peta adalah 8 cm, maka jarak sebenarnya adalah....</b>",
+      "pilihan_jawaban": [
+        "A. 400 km",
+        "B. 4 km",
+        "C. 40 km",
+        "D. 0,8 km"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Pada algoritma penghitungan kata, ketika menemukan kata yang sudah ada dalam dictionary frekuensi_kata, langkah yang dilakukan adalah....</b>",
+      "pilihan_jawaban": [
+        "A. mengabaikan kata tersebut",
+        "B. menambah nilai frekuensi_kata tersebut",
+        "C. menghapus kata tersebut dari teks",
+        "D. mengganti kata tersebut dengan kata lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Proses yang dilakukan program saat menghitung umur dalam hari mencakup....</b>",
+      "pilihan_jawaban": [
+        "A. mengonversi usia dalam satuan sekon",
+        "B. mengurangi jumlah tahun dan bulan",
+        "C. menghitung selisih antara tanggal lahir dan tanggal saat ini",
+        "D. menambahkan jumlah bulan dan tahun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Dalam pemrosesan teks, istilah normalisasi mengacu pada....</b>",
+      "pilihan_jawaban": [
+        "A. menggabungkan semua kalimat dalam satu baris",
+        "B. menghapus spasi pada setiap kata",
+        "C. mengubah teks menjadi format seragam",
+        "D. menambahkan tanda baca pada setiap kata"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>komposisi yang menggunakan ruang negative memberikan Kesan....</b>",
+      "pilihan_jawaban": [
+        "A. simple dan seimbang",
+        "B. kompleks dan formal",
+        "C. ramai dan dinamis",
+        "D. statis dan kaku"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>warna hijau sering digunakan dalam konten digital untuk menggambarkan</b>",
+      "pilihan_jawaban": [
+        "A. semangat dan energi",
+        "B. optimisme dan kecerian",
+        "C. keseimbangan dan Kesehatan",
+        "D. ketenangan dan profesionalisme"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>media sosial menjadi platfom utama untuk konten digital karena</b>",
+      "pilihan_jawaban": [
+        "A. semua orang wajib memilikinya",
+        "B. memungkinkan konten menyebar cepat tanpa batasan waktu dan tempat",
+        "C. hanya digunakan untuk hiburan semata",
+        "D. tidak memerlukan proses penyuntingan konten"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Dalam menggunakan rule of thirds, elemen utama pada desain ditempatkan di....</b>",
+      "pilihan_jawaban": [
+        "A. pusat layar",
+        "B. tepi kanan atas",
+        "C. titik-titik perpotongan garis vertikal dan horizontal",
+        "D. bagian bawah layar untuk keseimbangan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Untuk menarik perhatian audiens dengan cepat, warna yang sering digunakan adalah....</b>",
+      "pilihan_jawaban": [
+        "A. putih atau hitam",
+        "B. biru atau abu-abu",
+        "C. hijau atau cokelat",
+        "D. merah atau kuning"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Elemen visual yang dirancang untuk menyajikan data secara ringkas disebut....</b>",
+      "pilihan_jawaban": [
+        "A. infografis",
+        "B. video tutorial",
+        "C. teks pendukung",
+        "D. ilustrasi sederhana"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Penggunaan elemen visual dengan resolusi rendah dapat menyebabkan....</b>",
+      "pilihan_jawaban": [
+        "A. kesan tidak profesional dan kehilangan minat audiens",
+        "B. konten menjadi lebih mudah diakses oleh perangkat apa pun",
+        "C. pesan lebih cepat tersampaikan tanpa kendala teknis",
+        "D. audiens lebih tertarik dengan konten tersebut"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Pemilihan warna yang sesuai dengan audiens bertujuan untuk....</b>",
+      "pilihan_jawaban": [
+        "A. membuat konten menjadi viral",
+        "B. memenuhi standar estetika desain",
+        "C. mendukung pesan yang disampaikan",
+        "D. mengurangi proses editing yang rumit"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Sistem bilangan yang sering digunakan sehari-hari adalah</b>",
+      "pilihan_jawaban": [
+        "A. Biner",
+        "B. Oktal",
+        "C. Desimal",
+        "D. Heksadesimal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Bilangan oktal dari 1101001 ke biner Adalah....</b>",
+      "pilihan_jawaban": [
+        "A. 151",
+        "B. 123",
+        "C. 152",
+        "D. 164"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Bilangan biner dari 45 adalah....</b>",
+      "pilihan_jawaban": [
+        "A. 101101",
+        "B. 111011",
+        "C. 1100001",
+        "D. 1010111"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Bilangan heksadesimal menggunakan symbol-simbol....</b>",
+      "pilihan_jawaban": [
+        "A. 0-7",
+        "B. 0-9 dan A-F",
+        "C. 1-10 dan A-Z",
+        "D. 1-16 dan X-Y"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Konversi bilangan heksadesimal F56 menjadi decimal menghasilkan....</b>",
+      "pilihan_jawaban": [
+        "A. 3.926",
+        "B. 3.962",
+        "C. 3.562",
+        "D. 3.526"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
