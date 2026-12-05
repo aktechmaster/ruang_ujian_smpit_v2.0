@@ -1,0 +1,465 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Inggris",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>My parents just moved to a new place called Klaten. It’s a city near Solo, Central Java. So, this year’s Independence Day Celebration was so special for me.<br>There were many kinds of activities in my new school. I was so excited because some of them were new to me. I challenged myself to join a game called ‘The Stilt Walking Race (Balapan Egrang).<br>I learned to walk on the stilts for days. At first, I climbed on the chair to help me reach the footrest. Gradually, I didn’t need the chair any longer. My neighbors were so kind and taught me how to use my hands to hold the bamboo with both hands, and then step on the bamboo footing like an ordinary leg. I fell over several times, but that’s OK. I enjoyed it.<br>When the time to do the game at school came, I felt a bit nervous. My classmates cheered me to give support. I walked step by step on the stilts. I had to be careful. Some Participants fell over. At the end of the game, I was at the third place. I was so proud of myself.<br><br><b>What game did the writer participate in during the Independence Day celebration?</b>",
+      "pilihan_jawaban": [
+        "A. Tug of War",
+        "B. Kerupuk Eating Race",
+        "C. The Stilt Walking Race",
+        "D. Marble in Spoon Race"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>My parents just moved to a new place called Klaten. It’s a city near Solo, Central Java. So, this year’s Independence Day Celebration was so special for me.<br>There were many kinds of activities in my new school. I was so excited because some of them were new to me. I challenged myself to join a game called ‘The Stilt Walking Race (Balapan Egrang).<br>I learned to walk on the stilts for days. At first, I climbed on the chair to help me reach the footrest. Gradually, I didn’t need the chair any longer. My neighbors were so kind and taught me how to use my hands to hold the bamboo with both hands, and then step on the bamboo footing like an ordinary leg. I fell over several times, but that’s OK. I enjoyed it.<br>When the time to do the game at school came, I felt a bit nervous. My classmates cheered me to give support. I walked step by step on the stilts. I had to be careful. Some Participants fell over. At the end of the game, I was at the third place. I was so proud of myself.<br><br><b>How did the writer initially manage to reach the footrest of the stilts?",
+      "pilihan_jawaban": [
+        "A. By using a ladder",
+        "B. By jumping high",
+        "C. By climbing on a chair",
+        "D. By getting help from a teacher"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>My parents just moved to a new place called Klaten. It’s a city near Solo, Central Java. So, this year’s Independence Day Celebration was so special for me.<br>There were many kinds of activities in my new school. I was so excited because some of them were new to me. I challenged myself to join a game called ‘The Stilt Walking Race (Balapan Egrang).<br>I learned to walk on the stilts for days. At first, I climbed on the chair to help me reach the footrest. Gradually, I didn’t need the chair any longer. My neighbors were so kind and taught me how to use my hands to hold the bamboo with both hands, and then step on the bamboo footing like an ordinary leg. I fell over several times, but that’s OK. I enjoyed it.<br>When the time to do the game at school came, I felt a bit nervous. My classmates cheered me to give support. I walked step by step on the stilts. I had to be careful. Some Participants fell over. At the end of the game, I was at the third place. I was so proud of myself.<br><br><b>Why did the writer feel proud at the end of the game?",
+      "pilihan_jawaban": [
+        "A. The writer managed to finish the race in third place despite falling during practice.",
+        "B. The writer's classmates gave up and cheered for him from the start.",
+        "C. The writer won first place without falling down at all.",
+        "D. The writer was the only participant who did not fall during the race."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "tipe_soal": "PGK",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>My parents just moved to a new place called Klaten. It’s a city near Solo, Central Java. So, this year’s Independence Day Celebration was so special for me.<br>There were many kinds of activities in my new school. I was so excited because some of them were new to me. I challenged myself to join a game called ‘The Stilt Walking Race (Balapan Egrang).<br>I learned to walk on the stilts for days. At first, I climbed on the chair to help me reach the footrest. Gradually, I didn’t need the chair any longer. My neighbors were so kind and taught me how to use my hands to hold the bamboo with both hands, and then step on the bamboo footing like an ordinary leg. I fell over several times, but that’s OK. I enjoyed it.<br>When the time to do the game at school came, I felt a bit nervous. My classmates cheered me to give support. I walked step by step on the stilts. I had to be careful. Some Participants fell over. At the end of the game, I was at the third place. I was so proud of myself.<br><br><b>Which of the following statements are correct based on the text? (Choose more than one answer)",
+      "pilihan_jawaban": [
+        "A. The writer's parents moved to Klaten, a city near Solo.",
+        "B. The writer learned to walk on stilts entirely on their own without any help.",
+        "C. The writer fell several times while learning, but still enjoyed the process.",
+        "D. The writer's classmates cheered to support the writer during the game."
+      ],
+      "kunci_jawaban": ["A", "C", "D"]
+    },
+    {
+      "id_soal": 5,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>My parents just moved to a new place called Klaten. It’s a city near Solo, Central Java. So, this year’s Independence Day Celebration was so special for me.<br>There were many kinds of activities in my new school. I was so excited because some of them were new to me. I challenged myself to join a game called ‘The Stilt Walking Race (Balapan Egrang).<br>I learned to walk on the stilts for days. At first, I climbed on the chair to help me reach the footrest. Gradually, I didn’t need the chair any longer. My neighbors were so kind and taught me how to use my hands to hold the bamboo with both hands, and then step on the bamboo footing like an ordinary leg. I fell over several times, but that’s OK. I enjoyed it.<br>When the time to do the game at school came, I felt a bit nervous. My classmates cheered me to give support. I walked step by step on the stilts. I had to be careful. Some Participants fell over. At the end of the game, I was at the third place. I was so proud of myself.<br><br><b>State whether each statement is True or False based on the text.",
+      "pernyataan": [
+        "1. The writer needed to use a chair every time they practiced walking on stilts.",
+        "2. The writer had to hold the bamboo with both hands and step on the footing to walk.",
+        "3. All participants completed the race without falling down."
+      ],
+      "kunci_jawaban": {
+        "1": "S",
+        "2": "B",
+        "3": "S"
+      }
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>Last Sunday, my class visited a retirement home in my city. There were twenty five of us, including Mr. Stewart, my teacher. We brought with us a keyboard and a guitar. We also brought some snacks specially made for the elderly, and we had little gifts for them too. We arrived at about seven in the morning. Mrs. Anna, the chief of this Home, led us to the hall.<br>We blew up some balloons to decorate the hall. We also cut out chart papers, wrote quotes, and stuck pictures on the wall. We arranged the seats and the tables. We put the snacks and drinks on the tables. Then we told Mrs. Anisa that we were ready.<br>Then in came all the grey haired sweethearts, some alone, some in pairs, some in groups. They sat in the seats. Mrs. Anisa opened the session by giving a short speech introducing us. Then Firman made a speech on our behalf. He told them that we came to have fun with them and to make that day a little more special.<br>After the speeches were over, Mr. Stewart started to play the keyboard and Lia sang an old song. Some of us sang other old songs after that. Some grannies stood up and sang their favorite songs. Some even danced! Then it was time for the gifts and more fun activities. We came to the grannies and handed them our gifts. After that we talked and did activities that they liked. Some of us played chess with the grandpas. Hendrik, who was good at drawing, tried to draw two grandmas. Others were playing guitars and sang songs. I talked to a grandma. She told me that I resembled her grandchild.<br>We finished our visit at 12 and went home with a sweet memory in our hearts.<br><br><b>What time did the class finish their visit to the retirement home?</b>",
+      "pilihan_jawaban": [
+        "A. At 7:00 AM",
+        "B. At 10:00 AM",
+        "C. At 12:00 PM",
+        "D. At 2:00 PM"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>Last Sunday, my class visited a retirement home in my city. There were twenty five of us, including Mr. Stewart, my teacher. We brought with us a keyboard and a guitar. We also brought some snacks specially made for the elderly, and we had little gifts for them too. We arrived at about seven in the morning. Mrs. Anna, the chief of this Home, led us to the hall.<br>We blew up some balloons to decorate the hall. We also cut out chart papers, wrote quotes, and stuck pictures on the wall. We arranged the seats and the tables. We put the snacks and drinks on the tables. Then we told Mrs. Anisa that we were ready.<br>Then in came all the grey haired sweethearts, some alone, some in pairs, some in groups. They sat in the seats. Mrs. Anisa opened the session by giving a short speech introducing us. Then Firman made a speech on our behalf. He told them that we came to have fun with them and to make that day a little more special.<br>After the speeches were over, Mr. Stewart started to play the keyboard and Lia sang an old song. Some of us sang other old songs after that. Some grannies stood up and sang their favorite songs. Some even danced! Then it was time for the gifts and more fun activities. We came to the grannies and handed them our gifts. After that we talked and did activities that they liked. Some of us played chess with the grandpas. Hendrik, who was good at drawing, tried to draw two grandmas. Others were playing guitars and sang songs. I talked to a grandma. She told me that I resembled her grandchild.<br>We finished our visit at 12 and went home with a sweet memory in our hearts.<br><br><b>Who played the keyboard during the performance session?",
+      "pilihan_jawaban": [
+        "A. Firman",
+        "B. Mr. Stewart",
+        "C. Lia",
+        "D. Hendrik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>Last Sunday, my class visited a retirement home in my city. There were twenty five of us, including Mr. Stewart, my teacher. We brought with us a keyboard and a guitar. We also brought some snacks specially made for the elderly, and we had little gifts for them too. We arrived at about seven in the morning. Mrs. Anna, the chief of this Home, led us to the hall.<br>We blew up some balloons to decorate the hall. We also cut out chart papers, wrote quotes, and stuck pictures on the wall. We arranged the seats and the tables. We put the snacks and drinks on the tables. Then we told Mrs. Anisa that we were ready.<br>Then in came all the grey haired sweethearts, some alone, some in pairs, some in groups. They sat in the seats. Mrs. Anisa opened the session by giving a short speech introducing us. Then Firman made a speech on our behalf. He told them that we came to have fun with them and to make that day a little more special.<br>After the speeches were over, Mr. Stewart started to play the keyboard and Lia sang an old song. Some of us sang other old songs after that. Some grannies stood up and sang their favorite songs. Some even danced! Then it was time for the gifts and more fun activities. We came to the grannies and handed them our gifts. After that we talked and did activities that they liked. Some of us played chess with the grandpas. Hendrik, who was good at drawing, tried to draw two grandmas. Others were playing guitars and sang songs. I talked to a grandma. She told me that I resembled her grandchild.<br>We finished our visit at 12 and went home with a sweet memory in our hearts.<br><br><b>Why can the visit be considered a meaningful and engaging experience for both the students and the elderly?",
+      "pilihan_jawaban": [
+        "A. The students only decorated the hall while the elderly performed all the activities by themselves.",
+        "B. The activity involved mutual interaction where students and elderly shared moments through music, games, and personal conversations.",
+        "C. The students forced all the grandpas and grandmas to dance and sing old songs throughout the event.",
+        "D. The elderly were given expensive gifts and left immediately after the speeches ended."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "tipe_soal": "PGK",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>Last Sunday, my class visited a retirement home in my city. There were twenty five of us, including Mr. Stewart, my teacher. We brought with us a keyboard and a guitar. We also brought some snacks specially made for the elderly, and we had little gifts for them too. We arrived at about seven in the morning. Mrs. Anna, the chief of this Home, led us to the hall.<br>We blew up some balloons to decorate the hall. We also cut out chart papers, wrote quotes, and stuck pictures on the wall. We arranged the seats and the tables. We put the snacks and drinks on the tables. Then we told Mrs. Anisa that we were ready.<br>Then in came all the grey haired sweethearts, some alone, some in pairs, some in groups. They sat in the seats. Mrs. Anisa opened the session by giving a short speech introducing us. Then Firman made a speech on our behalf. He told them that we came to have fun with them and to make that day a little more special.<br>After the speeches were over, Mr. Stewart started to play the keyboard and Lia sang an old song. Some of us sang other old songs after that. Some grannies stood up and sang their favorite songs. Some even danced! Then it was time for the gifts and more fun activities. We came to the grannies and handed them our gifts. After that we talked and did activities that they liked. Some of us played chess with the grandpas. Hendrik, who was good at drawing, tried to draw two grandmas. Others were playing guitars and sang songs. I talked to a grandma. She told me that I resembled her grandchild.<br>We finished our visit at 12 and went home with a sweet memory in our hearts.<br><br><b>Which of the following activities were done by the students during the visit? (Choose more than one answer)",
+      "pilihan_jawaban": [
+        "A. Playing chess with some of the grandpas.",
+        "B. Drawing portraits of two grandmas.",
+        "C. Selling snacks and drinks to the elderly.",
+        "D. Handing out gifts and talking with the elderly."
+      ],
+      "kunci_jawaban": ["A", "B", "D"]
+    },
+    {
+      "id_soal": 10,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "Read the text carefully then answer the question!<br><br>Last Sunday, my class visited a retirement home in my city. There were twenty five of us, including Mr. Stewart, my teacher. We brought with us a keyboard and a guitar. We also brought some snacks specially made for the elderly, and we had little gifts for them too. We arrived at about seven in the morning. Mrs. Anna, the chief of this Home, led us to the hall.<br>We blew up some balloons to decorate the hall. We also cut out chart papers, wrote quotes, and stuck pictures on the wall. We arranged the seats and the tables. We put the snacks and drinks on the tables. Then we told Mrs. Anisa that we were ready.<br>Then in came all the grey haired sweethearts, some alone, some in pairs, some in groups. They sat in the seats. Mrs. Anisa opened the session by giving a short speech introducing us. Then Firman made a speech on our behalf. He told them that we came to have fun with them and to make that day a little more special.<br>After the speeches were over, Mr. Stewart started to play the keyboard and Lia sang an old song. Some of us sang other old songs after that. Some grannies stood up and sang their favorite songs. Some even danced! Then it was time for the gifts and more fun activities. We came to the grannies and handed them our gifts. After that we talked and did activities that they liked. Some of us played chess with the grandpas. Hendrik, who was good at drawing, tried to draw two grandmas. Others were playing guitars and sang songs. I talked to a grandma. She told me that I resembled her grandchild.<br>We finished our visit at 12 and went home with a sweet memory in our hearts.<br><br><b>State whether each statement is True or False based on the text.",
+      "pernyataan": [
+        "1. There were twenty-five people in total, including the teacher Mr. Stewart.",
+        "2. Mrs. Anna (or Mrs. Anisa) gave a speech to introduce the students to the elderly.",
+        "3. None of the elderly participated in singing or dancing during the event."
+      ],
+      "kunci_jawaban": {
+        "1": "B",
+        "2": "B",
+        "3": "S"
+      }
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "The room …… clean now, but it …… very dirty yesterday.",
+      "pilihan_jawaban": [
+        "A. is/is",
+        "B. was/is",
+        "C. was/was",
+        "D. is/was"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "The show …… at 6.00 and …… at 9.00 yesterday.",
+      "pilihan_jawaban": [
+        "A. starts/ends",
+        "B. started/ended",
+        "C. starting/ending",
+        "D. start/end"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "The positive (+) form of this sentence “I didn’t play football last week”",
+      "pilihan_jawaban": [
+        "A. I played football last week",
+        "B. I play football last week",
+        "C. I playing football last week",
+        "D. I play football last week"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "The negative (-) form of this sentence “she arrived at very nice hotel last night”",
+      "pilihan_jawaban": [
+        "A. she doesn’t arrive at very nice hotel last night",
+        "B. she didn’t arrive at very nice hotel last night",
+        "C. she isn’t arriving at very nice hotel last night",
+        "D. she haven’t arrived at very nice hotel last night"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "The question (?) form of this sentence “I submitted the project two days ago”",
+      "pilihan_jawaban": [
+        "A. do you submit the project two days ago?",
+        "B. did you submit the project two days ago?",
+        "C. are you submitting the project two days ago?",
+        "D. will you submit the project two days ago?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "The little girl …… the candles on her birthday cake.",
+      "pilihan_jawaban": [
+        "A. brought",
+        "B. hung",
+        "C. drew",
+        "D. blew out"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "When we ……, the grannies were having breakfast in the garden.",
+      "pilihan_jawaban": [
+        "A. drew",
+        "B. spoke",
+        "C. talked",
+        "D. arrived"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "tipe_soal": "BS",
+      "teks_pertanyaan": "Determine whether each sentence correctly uses the Simple Past Tense! Choose True (T) if the sentence is grammatically correct or False (F) if it is incorrect.",
+      "pernyataan": [
+        "1. She didn't played football with her friends yesterday.",
+        "2. They bought a new car last week.",
+        "3. He goes to Jakarta two days ago."
+      ],
+      "kunci_jawaban": {
+        "1": "S",
+        "2": "B",
+        "3": "S"
+      }
+    },
+    {
+      "id_soal": 19,
+      "tipe_soal": "PGK",
+      "teks_pertanyaan": "Which of the following sentences correctly use the Simple Past Tense? (Choose more than one answer)",
+      "pilihan_jawaban": [
+        "A. We visited a retirement home in our city last Sunday.",
+        "B. Mr. Stewart played the keyboard while Lia sings an old song.",
+        "C. Hendrik drawn a picture of two grandmas in the hall.",
+        "D. The students brought gifts and snacks for the elderly."
+      ],
+      "kunci_jawaban": ["A", "D"]
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Reorder the scrambled words into a grammatically correct Simple Past Tense sentence:<br>[ grandmas ] [ Hendrik ] [ two ] [ drew ] [ skillfully ]<br><br><b>The correct sentence is:</b>",
+      "pilihan_jawaban": [
+        "A. Hendrik drew two grandmas skillfully.",
+        "B. Two grandmas drew Hendrik skillfully.",
+        "C. Hendrik two grandmas drew skillfully.",
+        "D. Skillfully two grandmas Hendrik drew."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "When I …… an elementary students I …… to be a soldier.",
+      "pilihan_jawaban": [
+        "A. was/wanted",
+        "B. am/want",
+        "C. were/wanted",
+        "D. is/wants"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Where …… you last night? I went to your house but you ….. at home.",
+      "pilihan_jawaban": [
+        "A. were/were",
+        "B. was/was",
+        "C. were/weren’t",
+        "D. was/wasn’t"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Read the text and complete the bold blank!<br><br>Last Sunday, our class went to a retirement home. When we arrived, we <b>________</b> the hall with colorful balloons. After the opening speech, Mr. Stewart ( ... ) the keyboard gracefully. Some grannies even stood up and ( ... ) to the old songs. Everyone had a great time!<br><br><b>Choose the correct word to fill in the blank!</b>",
+      "pilihan_jawaban": [
+        "A. decorate",
+        "B. decorates",
+        "C. decorated",
+        "D. decorating"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Read the text and complete the bold blank!<br><br>Last Sunday, our class went to a retirement home. When we arrived, we ( ... ) the hall with colorful balloons. After the opening speech, Mr. Stewart <b>________</b> the keyboard gracefully. Some grannies even stood up and ( ... ) to the old songs. Everyone had a great time!<br><br><b>Choose the correct word to fill in the blank!</b>",
+      "pilihan_jawaban": [
+        "A. played",
+        "B. plays",
+        "C. play",
+        "D. playing"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Read the text and complete the bold blank!<br><br>Last Sunday, our class went to a retirement home. When we arrived, we ( ... ) the hall with colorful balloons. After the opening speech, Mr. Stewart ( ... ) the keyboard gracefully. Some grannies even stood up and <b>________</b> to the old songs. Everyone had a great time!<br><br><b>Choose the correct word to fill in the blank!</b>",
+      "pilihan_jawaban": [
+        "A. dances",
+        "B. danced",
+        "C. dancing",
+        "D. dance"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Poor Mr. Lebai (Pak Lebai Malang) - a Folktale from West Sumatra<br><br>A long time ago, a man called Mr. Lebai lived on a river bank in a village in West Sumatra. One day, he received two party invitations — one from a villager upstream and another one downstream. The two party locations were far from each other. However, the parties were to take place exactly at the same time.<br>Not wanting to miss either party, he started rowing his boat downstream, for he knew that the food there was very delicious. In the middle of his journey, he stopped. Mr. Lebai remembered that the host from upstream usually gave more food to the guests, so he turned his boat back and started to row upstream.<br>After rowing for several minutes, he stopped again. He remembered that the downstream host was a generous man. Mr. Lebai thought that if he got there early, he would get a delicious buffalo head. He turned back to go to the downstream village.<br>However, when he got there, the party in the downstream village was over. He saw people walking home, bringing bags of food. Mr. Lebai was disappointed. He quickly turned his boat again, heading for the upstream village. He rowed as fast as he could. However, in the middle of the journey, he saw people walking home bringing their bags of food, too. It meant the party in the upstream was over as well.<br>In the end, Mr. Lebai went home empty-handed, disappointed, and exhausted. He was so unfortunate. Thereafter, he was nicknamed \"Pak Lebai Malang\" or \"Poor Mr. Lebai\".<br><br><b>Where did Mr. Lebai live?</b>",
+      "pilihan_jawaban": [
+        "A. Near a big lake",
+        "B. On a river bank in West Sumatra",
+        "C. In the middle of a forest",
+        "D. In a big city far from the village"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Poor Mr. Lebai (Pak Lebai Malang) - a Folktale from West Sumatra<br><br>A long time ago, a man called Mr. Lebai lived on a river bank in a village in West Sumatra. One day, he received two party invitations — one from a villager upstream and another one downstream. The two party locations were far from each other. However, the parties were to take place exactly at the same time.<br>Not wanting to miss either party, he started rowing his boat downstream, for he knew that the food there was very delicious. In the middle of his journey, he stopped. Mr. Lebai remembered that the host from upstream usually gave more food to the guests, so he turned his boat back and started to row upstream.<br>After rowing for several minutes, he stopped again. He remembered that the downstream host was a generous man. Mr. Lebai thought that if he got there early, he would get a delicious buffalo head. He turned back to go to the downstream village.<br>However, when he got there, the party in the downstream village was over. He saw people walking home, bringing bags of food. Mr. Lebai was disappointed. He quickly turned his boat again, heading for the upstream village. He rowed as fast as he could. However, in the middle of the journey, he saw people walking home bringing their bags of food, too. It meant the party in the upstream was over as well.<br>In the end, Mr. Lebai went home empty-handed, disappointed, and exhausted. He was so unfortunate. Thereafter, he was nicknamed \"Pak Lebai Malang\" or \"Poor Mr. Lebai\".<br><br><b>Why did Mr. Lebai change his direction while rowing downstream for the first time?",
+      "pilihan_jawaban": [
+        "A. He was afraid of the strong river current",
+        "B. He remembered the upstream host usually gave more food",
+        "C. His boat was broken in the middle of the journey",
+        "D. He met someone who told him to go back"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Poor Mr. Lebai (Pak Lebai Malang) - a Folktale from West Sumatra<br><br>A long time ago, a man called Mr. Lebai lived on a river bank in a village in West Sumatra. One day, he received two party invitations — one from a villager upstream and another one downstream. The two party locations were far from each other. However, the parties were to take place exactly at the same time.<br>Not wanting to miss either party, he started rowing his boat downstream, for he knew that the food there was very delicious. In the middle of his journey, he stopped. Mr. Lebai remembered that the host from upstream usually gave more food to the guests, so he turned his boat back and started to row upstream.<br>After rowing for several minutes, he stopped again. He remembered that the downstream host was a generous man. Mr. Lebai thought that if he got there early, he would get a delicious buffalo head. He turned back to go to the downstream village.<br>However, when he got there, the party in the downstream village was over. He saw people walking home, bringing bags of food. Mr. Lebai was disappointed. He quickly turned his boat again, heading for the upstream village. He rowed as fast as he could. However, in the middle of the journey, he saw people walking home bringing their bags of food, too. It meant the party in the upstream was over as well.<br>In the end, Mr. Lebai went home empty-handed, disappointed, and exhausted. He was so unfortunate. Thereafter, he was nicknamed \"Pak Lebai Malang\" or \"Poor Mr. Lebai\".<br><br><b>What made Mr. Lebai decide to turn his boat back to the downstream village again?",
+      "pilihan_jawaban": [
+        "A. He heard there was a buffalo race there",
+        "B. He remembered the downstream host was generous and he could get a buffalo head",
+        "C. The upstream village was too far to reach",
+        "D. He forgot to bring his gift to the upstream host"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Poor Mr. Lebai (Pak Lebai Malang) - a Folktale from West Sumatra<br><br>A long time ago, a man called Mr. Lebai lived on a river bank in a village in West Sumatra. One day, he received two party invitations — one from a villager upstream and another one downstream. The two party locations were far from each other. However, the parties were to take place exactly at the same time.<br>Not wanting to miss either party, he started rowing his boat downstream, for he knew that the food there was very delicious. In the middle of his journey, he stopped. Mr. Lebai remembered that the host from upstream usually gave more food to the guests, so he turned his boat back and started to row upstream.<br>After rowing for several minutes, he stopped again. He remembered that the downstream host was a generous man. Mr. Lebai thought that if he got there early, he would get a delicious buffalo head. He turned back to go to the downstream village.<br>However, when he got there, the party in the downstream village was over. He saw people walking home, bringing bags of food. Mr. Lebai was disappointed. He quickly turned his boat again, heading for the upstream village. He rowed as fast as he could. However, in the middle of the journey, he saw people walking home bringing their bags of food, too. It meant the party in the upstream was over as well.<br>In the end, Mr. Lebai went home empty-handed, disappointed, and exhausted. He was so unfortunate. Thereafter, he was nicknamed \"Pak Lebai Malang\" or \"Poor Mr. Lebai\".<br><br><b>What happened when Mr. Lebai finally arrived at the downstream village?",
+      "pilihan_jawaban": [
+        "A. The party had finished and people were going home",
+        "B. He arrived just when the food was being served",
+        "C. The host welcomed him warmly",
+        "D. He found out the party was canceled"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Poor Mr. Lebai (Pak Lebai Malang) - a Folktale from West Sumatra<br><br>A long time ago, a man called Mr. Lebai lived on a river bank in a village in West Sumatra. One day, he received two party invitations — one from a villager upstream and another one downstream. The two party locations were far from each other. However, the parties were to take place exactly at the same time.<br>Not wanting to miss either party, he started rowing his boat downstream, for he knew that the food there was very delicious. In the middle of his journey, he stopped. Mr. Lebai remembered that the host from upstream usually gave more food to the guests, so he turned his boat back and started to row upstream.<br>After rowing for several minutes, he stopped again. He remembered that the downstream host was a generous man. Mr. Lebai thought that if he got there early, he would get a delicious buffalo head. He turned back to go to the downstream village.<br>However, when he got there, the party in the downstream village was over. He saw people walking home, bringing bags of food. Mr. Lebai was disappointed. He quickly turned his boat again, heading for the upstream village. He rowed as fast as he could. However, in the middle of the journey, he saw people walking home bringing their bags of food, too. It meant the party in the upstream was over as well.<br>In the end, Mr. Lebai went home empty-handed, disappointed, and exhausted. He was so unfortunate. Thereafter, he was nicknamed \"Pak Lebai Malang\" or \"Poor Mr. Lebai\".<br><br><b>What is the moral lesson we can learn from the story?",
+      "pilihan_jawaban": [
+        "A. Always go to the downstream village first",
+        "B. Do not travel by boat alone",
+        "C. Being indecisive and greedy will bring you nothing",
+        "D. It is better to stay at home than attend a party"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Once upon a time, in a lovely village, there lived a kind girl named Bawang Putih and her father. Bawang Putih was not only beautiful but also had the biggest heart.<br>One day, her father married a new wife who had a daughter named Bawang Merah. Bawang Merah was quite the opposite—she was often rude and unkind to Bawang Putih. Her stepmother also seemed to favour Bawang Merah more. But, Bawang Putih was special. She never let their unkindness make her angry. Instead, she always helped around the house and listened to them.<br>One day, while washing clothes by the river, Bawang Putih accidentally lost one of her stepmother's favourite outfits. She panicked and searched everywhere to find it. Just then, she met a kind old woman who had rescued the clothes from floating away!<br>The old woman asked Bawang Putih to help with some chores in return for saving the dress. Bawang Putih happily agreed. After finishing her work, the old woman offered her a choice between a large pumpkin and a small one. Remembering to be kind and not greedy, Bawang Putih chose the small pumpkin.<br>When she got home and opened the pumpkin, she was surprised to find it filled with sparkling gold and jewels! Bawang Putih's stepmother and Bawang Merah were amazed and wanted to know how she had obtained such a magical pumpkin.<br>The next day, Bawang Merah thought she could do the same thing, so she went to the old woman and chose the large pumpkin, thinking it would have even more treasures. On her way home, she couldn't wait to see what was inside! But when she opened it, there were a swarm of poisonous snakes!<br>Bawang Merah and her mother screamed in fright. But brave Bawang Putih rushed in to help them chase the snakes away. Once everything was under control, Bawang Putih generously shared her gold and jewels with them.<br>Seeing how kind Bawang Putih was, her stepmother and Bawang Merah felt sorry for how they had treated her. They realised their mistakes and promised to be kind to Bawang Putih from then on.<br><br><b>What kind of girl was Bawang Putih?</b>",
+      "pilihan_jawaban": [
+        "A. Rude and unkind",
+        "B. Beautiful and kind-hearted",
+        "C. Greedy and selfish",
+        "D. Lazy and angry"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Once upon a time, in a lovely village, there lived a kind girl named Bawang Putih and her father. Bawang Putih was not only beautiful but also had the biggest heart.<br>One day, her father married a new wife who had a daughter named Bawang Merah. Bawang Merah was quite the opposite—she was often rude and unkind to Bawang Putih. Her stepmother also seemed to favour Bawang Merah more. But, Bawang Putih was special. She never let their unkindness make her angry. Instead, she always helped around the house and listened to them.<br>One day, while washing clothes by the river, Bawang Putih accidentally lost one of her stepmother's favourite outfits. She panicked and searched everywhere to find it. Just then, she met a kind old woman who had rescued the clothes from floating away!<br>The old woman asked Bawang Putih to help with some chores in return for saving the dress. Bawang Putih happily agreed. After finishing her work, the old woman offered her a choice between a large pumpkin and a small one. Remembering to be kind and not greedy, Bawang Putih chose the small pumpkin.<br>When she got home and opened the pumpkin, she was surprised to find it filled with sparkling gold and jewels! Bawang Putih's stepmother and Bawang Merah were amazed and wanted to know how she had obtained such a magical pumpkin.<br>The next day, Bawang Merah thought she could do the same thing, so she went to the old woman and chose the large pumpkin, thinking it would have even more treasures. On her way home, she couldn't wait to see what was inside! But when she opened it, there were a swarm of poisonous snakes!<br>Bawang Merah and her mother screamed in fright. But brave Bawang Putih rushed in to help them chase the snakes away. Once everything was under control, Bawang Putih generously shared her gold and jewels with them.<br>Seeing how kind Bawang Putih was, her stepmother and Bawang Merah felt sorry for how they had treated her. They realised their mistakes and promised to be kind to Bawang Putih from then on.<br><br><b>What happened when Bawang Putih was washing clothes by the river?",
+      "pilihan_jawaban": [
+        "A. She fell into the river",
+        "B. She met her best friend",
+        "C. She accidentally lost one of her stepmother's favourite outfits",
+        "D. She found a big pumpkin"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Once upon a time, in a lovely village, there lived a kind girl named Bawang Putih and her father. Bawang Putih was not only beautiful but also had the biggest heart.<br>One day, her father married a new wife who had a daughter named Bawang Merah. Bawang Merah was quite the opposite—she was often rude and unkind to Bawang Putih. Her stepmother also seemed to favour Bawang Merah more. But, Bawang Putih was special. She never let their unkindness make her angry. Instead, she always helped around the house and listened to them.<br>One day, while washing clothes by the river, Bawang Putih accidentally lost one of her stepmother's favourite outfits. She panicked and searched everywhere to find it. Just then, she met a kind old woman who had rescued the clothes from floating away!<br>The old woman asked Bawang Putih to help with some chores in return for saving the dress. Bawang Putih happily agreed. After finishing her work, the old woman offered her a choice between a large pumpkin and a small one. Remembering to be kind and not greedy, Bawang Putih chose the small pumpkin.<br>When she got home and opened the pumpkin, she was surprised to find it filled with sparkling gold and jewels! Bawang Putih's stepmother and Bawang Merah were amazed and wanted to know how she had obtained such a magical pumpkin.<br>The next day, Bawang Merah thought she could do the same thing, so she went to the old woman and chose the large pumpkin, thinking it would have even more treasures. On her way home, she couldn't wait to see what was inside! But when she opened it, there were a swarm of poisonous snakes!<br>Bawang Merah and her mother screamed in fright. But brave Bawang Putih rushed in to help them chase the snakes away. Once everything was under control, Bawang Putih generously shared her gold and jewels with them.<br>Seeing how kind Bawang Putih was, her stepmother and Bawang Merah felt sorry for how they had treated her. They realised their mistakes and promised to be kind to Bawang Putih from then on.<br><br><b>What did the old woman offer Bawang Putih in return for her help?",
+      "pilihan_jawaban": [
+        "A. Gold and jewels directly",
+        "B. A choice between a large pumpkin and a small one",
+        "C. Beautiful clothes",
+        "D. A new house"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Once upon a time, in a lovely village, there lived a kind girl named Bawang Putih and her father. Bawang Putih was not only beautiful but also had the biggest heart.<br>One day, her father married a new wife who had a daughter named Bawang Merah. Bawang Merah was quite the opposite—she was often rude and unkind to Bawang Putih. Her stepmother also seemed to favour Bawang Merah more. But, Bawang Putih was special. She never let their unkindness make her angry. Instead, she always helped around the house and listened to them.<br>One day, while washing clothes by the river, Bawang Putih accidentally lost one of her stepmother's favourite outfits. She panicked and searched everywhere to find it. Just then, she met a kind old woman who had rescued the clothes from floating away!<br>The old woman asked Bawang Putih to help with some chores in return for saving the dress. Bawang Putih happily agreed. After finishing her work, the old woman offered her a choice between a large pumpkin and a small one. Remembering to be kind and not greedy, Bawang Putih chose the small pumpkin.<br>When she got home and opened the pumpkin, she was surprised to find it filled with sparkling gold and jewels! Bawang Putih's stepmother and Bawang Merah were amazed and wanted to know how she had obtained such a magical pumpkin.<br>The next day, Bawang Merah thought she could do the same thing, so she went to the old woman and chose the large pumpkin, thinking it would have even more treasures. On her way home, she couldn't wait to see what was inside! But when she opened it, there were a swarm of poisonous snakes!<br>Bawang Merah and her mother screamed in fright. But brave Bawang Putih rushed in to help them chase the snakes away. Once everything was under control, Bawang Putih generously shared her gold and jewels with them.<br>Seeing how kind Bawang Putih was, her stepmother and Bawang Merah felt sorry for how they had treated her. They realised their mistakes and promised to be kind to Bawang Putih from then on.<br><br><b>Why did Bawang Putih choose the small pumpkin?",
+      "pilihan_jawaban": [
+        "A. Because she was not greedy",
+        "B. Because the large one looked ugly",
+        "C. Because the old woman told her to",
+        "D. Because she could not carry the large one"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Read the story and answer the question!<br><br>Once upon a time, in a lovely village, there lived a kind girl named Bawang Putih and her father. Bawang Putih was not only beautiful but also had the biggest heart.<br>One day, her father married a new wife who had a daughter named Bawang Merah. Bawang Merah was quite the opposite—she was often rude and unkind to Bawang Putih. Her stepmother also seemed to favour Bawang Merah more. But, Bawang Putih was special. She never let their unkindness make her angry. Instead, she always helped around the house and listened to them.<br>One day, while washing clothes by the river, Bawang Putih accidentally lost one of her stepmother's favourite outfits. She panicked and searched everywhere to find it. Just then, she met a kind old woman who had rescued the clothes from floating away!<br>The old woman asked Bawang Putih to help with some chores in return for saving the dress. Bawang Putih happily agreed. After finishing her work, the old woman offered her a choice between a large pumpkin and a small one. Remembering to be kind and not greedy, Bawang Putih chose the small pumpkin.<br>When she got home and opened the pumpkin, she was surprised to find it filled with sparkling gold and jewels! Bawang Putih's stepmother and Bawang Merah were amazed and wanted to know how she had obtained such a magical pumpkin.<br>The next day, Bawang Merah thought she could do the same thing, so she went to the old woman and chose the large pumpkin, thinking it would have even more treasures. On her way home, she couldn't wait to see what was inside! But when she opened it, there were a swarm of poisonous snakes!<br>Bawang Merah and her mother screamed in fright. But brave Bawang Putih rushed in to help them chase the snakes away. Once everything was under control, Bawang Putih generously shared her gold and jewels with them.<br>Seeing how kind Bawang Putih was, her stepmother and Bawang Merah felt sorry for how they had treated her. They realised their mistakes and promised to be kind to Bawang Putih from then on.<br><br><b>What did Bawang Merah find inside the large pumpkin?",
+      "pilihan_jawaban": [
+        "A. Sparkling gold and jewels",
+        "B. Delicious food",
+        "C. A swarm of poisonous snakes",
+        "D. Beautiful clothes"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "What is the social function of Narrative Text?",
+      "pilihan_jawaban": [
+        "A. To describe a particular person, place, or thing in detail",
+        "B. To amuse or entertain the readers with an actual or imaginary story",
+        "C. To explain how to make or operate something step by step",
+        "D. To retell past events in chronological order for information"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "What is the correct generic structure of Narrative Text?",
+      "pilihan_jawaban": [
+        "A. Identification – Description",
+        "B. Goal – Materials – Steps",
+        "C. Orientation – Events – Re-orientation",
+        "D. Orientation – Complication – Resolution"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Which part of Narrative Text introduces the characters and setting?",
+      "pilihan_jawaban": [
+        "A. Orientation",
+        "B. Complication",
+        "C. Resolution",
+        "D. Coda"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "What is Complication in Narrative Text?",
+      "pilihan_jawaban": [
+        "A. The opening part that introduces the background of the story",
+        "B. The part where problems or conflicts begin to arise and develop",
+        "C. The final part where the main character solves the conflict",
+        "D. The moral lesson that can be learned from the story"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "What kind of Narrative Text usually uses animals as characters?",
+      "pilihan_jawaban": [
+        "A. Legend",
+        "B. Myth",
+        "C. Fable",
+        "D. Fairy tale"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
