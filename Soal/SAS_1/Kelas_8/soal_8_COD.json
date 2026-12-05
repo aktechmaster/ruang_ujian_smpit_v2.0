@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Coding",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Saat membersihkan rumah yang berantakan, Rina membaginya menjadi tugas kecil: menyapu lantai, merapikan meja, dan mencuci piring. Cara memecah masalah besar menjadi bagian kecil agar mudah diselesaikan disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. abstraksi",
+        "B. dekomposisi",
+        "C. pengenalan pola",
+        "D. algoritma"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Ketika mencari jalan tercepat ke sekolah lewat aplikasi peta di HP, kita hanya melihat jalur jalan raya dan mengabaikan warna cat rumah di pinggir jalan. Cara fokus pada hal penting saja disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. dekomposisi",
+        "B. algoritma",
+        "C. abstraksi",
+        "D. pengenalan pola"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Perhatikan nama fungsi di aplikasi Microsoft Excel berikut:</b><br>(1) SUM (2) MIN (3) IF (4) MAX<br><b>Jika guru ingin mencari nilai ulangan paling rendah dan menentukan keterangan \"Lulus\" atau \"Remedial\", fungsi yang dipakai adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (4)",
+        "C. (2) dan (3)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Fungsi SUM pada aplikasi pengolahan angka (Excel) berguna untuk ....</b>",
+      "pilihan_jawaban": [
+        "A. menghitung nilai rata-rata",
+        "B. menjumlahkan seluruh angka pada sel yang dipilih",
+        "C. mencari angka paling besar",
+        "D. menghitung banyaknya kotak yang berisi huruf"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Pengertian yang paling tepat untuk pseudocode adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. bahasa mesin yang hanya dimengerti oleh komputer",
+        "B. gambar diagram alur yang memakai simbol kotak dan panah",
+        "C. cara menulis langkah-langkah algoritma memakai bahasa sehari-hari yang mudah dibaca manusia",
+        "D. kata sandi rahasia untuk mengunci layar komputer"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Di dalam pseudocode, tempat yang digunakan untuk menyimpan data sementara seperti skor, umur, atau nama_siswa disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. variabel",
+        "B. percabangan",
+        "C. terminator",
+        "D. pengulangan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Perhatikan langkah pseudocode berikut:</b><pre><code>Mulai\nMasukkan suhu_tubuh\nJika suhu_tubuh &gt; 37.5\n    Tampilkan \"Demam\"\nJika tidak\n    Tampilkan \"Suhu Normal\"\nSelesai</code></pre><b>Potongan langkah di bawah ini menggunakan struktur urutan dan struktur ....</b>",
+      "pilihan_jawaban": [
+        "A. pengulangan (loop)",
+        "B. percabangan (conditional)",
+        "C. penghapusan (delete)",
+        "D. penyimpanan (save)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Kata kunci yang sering dipakai untuk perintah pengulangan (loop) dalam pseudocode adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. jika ... jika tidak",
+        "B. ulangi atau selama",
+        "C. mulai ... selesai",
+        "D. masukkan ... tampilkan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Pada gambar diagram alir (flowchart), simbol berbentuk oval (lonjong) digunakan untuk menandai bagian ....</b>",
+      "pilihan_jawaban": [
+        "A. proses menghitung rumus",
+        "B. memasukkan data angka",
+        "C. pertanyaan Ya atau Tidak",
+        "D. awal (Mulai) dan akhir (Selesai) program"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Simbol flowchart berbentuk persegi panjang digunakan untuk menunjukkan langkah ....</b>",
+      "pilihan_jawaban": [
+        "A. memasukkan data dari keyboard",
+        "B. pilihan keputusan Ya/Tidak",
+        "C. proses pengolahan data atau menghitung rumus (contoh: Luas = panjang * lebar)",
+        "D. mengakhiri program"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Perhatikan langkah berikut: Masukkan nilai_ulangan. Jika langkah tersebut digambar ke dalam flowchart, simbol yang tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. belah ketupat",
+        "B. jajar genjang",
+        "C. persegi panjang",
+        "D. lingkaran"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Agar gambar flowchart rapi dan mudah dibaca oleh orang lain, aturan yang sebaiknya diikuti adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. menggambar alur dari bawah ke atas secara acak",
+        "B. memakai bentuk simbol sesuka hati",
+        "C. menyusun alur dari atas ke bawah dan mencegah garis panah saling bertabrakan",
+        "D. memasukkan semua tulisan ke dalam satu lingkaran besar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Perhatikan aturan diskon toko berikut:</b><pre><code>Mulai\nMasukkan total_belanja\nJika total_belanja &gt;= 100000\n    bayar = total_belanja - 15000\nJika tidak\n    bayar = total_belanja\nTampilkan bayar\nSelesai</code></pre><b>Jika Budi belanja sebesar 85000, berapa uang yang harus dibayar Budi?</b>",
+      "pilihan_jawaban": [
+        "A. 70000",
+        "B. 85000",
+        "C. 100000",
+        "D. 15000"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Aplikasi belajar coding untuk pemula yang cara kerjanya menyusun blok-blok perintah berwarna seperti puzzle adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Python",
+        "B. Google Colab",
+        "C. Scratch",
+        "D. Microsoft Word"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Dalam bahasa pemrograman Python, tipe data yang dipakai untuk menyimpan angka desimal atau pecahan (seperti 3.14 atau 75.5) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. integer",
+        "B. string",
+        "C. float",
+        "D. list"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Perhatikan pernyataan tentang tipe data Python berikut:</b><br>(1) integer menyimpan bilangan bulat<br>(2) string menyimpan teks atau huruf<br>(3) list hanya bisa menyimpan satu data saja<br>(4) float digunakan untuk menyimpan kalimat panjang<br><b>Pernyataan yang benar ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (4)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Perintah di Python yang digunakan untuk menghitung banyaknya huruf dalam sebuah kata atau jumlah isi di dalam sebuah list adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. sum()",
+        "B. max()",
+        "C. len()",
+        "D. int()"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Perhatikan kode Python berikut:</b><pre><code>angka = \"25\"\nhasil = int(angka) + 5\nprint(hasil)</code></pre><b>Kegunaan perintah int(angka) pada kode di bawah ini adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. mengubah teks \"25\" menjadi bilangan bulat agar bisa ditambah dengan angka 5",
+        "B. mengubah angka 25 menjadi angka berkoma",
+        "C. memunculkan tulisan \"25\" di layar",
+        "D. menghapus angka 5 dari hasil hitungan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Perhatikan kode Python berikut:</b><pre><code>nilai = [65, 92, 78, 84]\nprint(max(nilai))</code></pre><b>Angka yang akan muncul di layar saat program dijalankan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 4",
+        "B. 65",
+        "C. 92",
+        "D. 319"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Dalam pemrograman Python, tanda % (modulo) adalah operator matematika untuk mencari ....</b>",
+      "pilihan_jawaban": [
+        "A. nilai persen diskon",
+        "B. sisa hasil pembagian",
+        "C. hasil perkalian",
+        "D. pangkat dua suatu bilangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Perhatikan kode Python berikut:</b><pre><code>umur = 14\nif umur &gt;= 17:\n    print(\"Boleh membuat SIM\")\nelse:\n    print(\"Belum cukup umur\")</code></pre><b>Tulisan yang akan muncul di layar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Boleh membuat SIM",
+        "B. Belum cukup umur",
+        "C. 14",
+        "D. Error"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Perbedaan tanda = dan == pada bahasa pemrograman Python adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. = untuk membandingkan dua angka, sedangkan == untuk menyimpan data",
+        "B. = untuk menyimpan nilai ke variabel, sedangkan == untuk membandingkan apakah dua nilai sama",
+        "C. = khusus untuk huruf, sedangkan == khusus untuk angka",
+        "D. keduanya punya arti yang sama persis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Perhatikan kode Python berikut:</b><pre><code>harga = 15000\njumlah = 3\ntotal = harga * jumlah\nprint(\"Total:\", total)</code></pre><b>Hasil yang tampil di layar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Total: 15000",
+        "B. Total: 45000",
+        "C. Total: harga * jumlah",
+        "D. 45000"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Layanan berbasis web yang bisa digunakan untuk menulis dan menjalankan kode Python lewat browser internet tanpa perlu menginstal aplikasi di laptop adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Microsoft Excel",
+        "B. Scratch Offline",
+        "C. Google Colab",
+        "D. File Explorer"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Di aplikasi Scratch, kelompok blok perintah berwarna kuning yang berfungsi untuk memulai jalannya program (seperti blok when green flag clicked) disebut kategori ....</b>",
+      "pilihan_jawaban": [
+        "A. Motion",
+        "B. Looks",
+        "C. Events",
+        "D. Sound"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Perhatikan kode Python berikut:</b><pre><code>buah = [\"apel\", \"jeruk\", \"mangga\"]</code></pre><b>Manfaat utama memakai list (kurung siku) seperti contoh di bawah ini adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. membuat komputer bekerja lebih lambat",
+        "B. bisa menyimpan banyak data sekaligus di dalam satu nama variabel",
+        "C. mengubah nama buah menjadi angka otomatis",
+        "D. membatasi isi data maksimal hanya tiga kata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Jika pengguna mengetikkan angka desimal \"12.5\" lewat perintah input(), fungsi Python yang tepat untuk mengubah teks tersebut menjadi bilangan desimal adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. str()",
+        "B. int()",
+        "C. float()",
+        "D. len()"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Perbedaan antara disinformasi dan misinformasi adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. disinformasi disebarkan tanpa sengaja, sedangkan misinformasi dibuat untuk menipu",
+        "B. disinformasi adalah berita salah yang disebarkan dengan sengaja untuk menipu, sedangkan misinformasi disebarkan tanpa sengaja",
+        "C. disinformasi hanya ada di koran, sedangkan misinformasi hanya ada di HP",
+        "D. disinformasi berisi fakta benar, sedangkan misinformasi selalu salah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Berita bohong atau informasi palsu yang sengaja dibuat untuk menipu dan membuat panik pembaca disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. literasi digital",
+        "B. hoaks",
+        "C. etika digital",
+        "D. autentikasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Metode SIFT dipakai untuk mengecek kebenaran berita di internet. Kepanjangan huruf S dan I pada SIFT adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Share dan Information",
+        "B. Stop (Berhenti) dan Investigate the Source (Periksa Sumbernya)",
+        "C. Search dan Identify",
+        "D. Save dan Internet"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Langkah Trace Claims dalam metode SIFT saat menemukan berita viral artinya kita harus ....</b>",
+      "pilihan_jawaban": [
+        "A. langsung membagikan berita tersebut ke grup WhatsApp kelas",
+        "B. menelusuri kutipan atau klaim berita sampai menemukan sumber aslinya",
+        "C. menutup mata dan mengabaikan semua berita",
+        "D. mengubah judul berita agar lebih seru"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Perhatikan contoh sikap saat bermain media sosial berikut:</b><br>(1) Menuliskan nama pembuat asli saat memakai gambar dari internet<br>(2) Mengunggah foto teman tanpa meminta izin terlebih dahulu<br>(3) Menulis komentar dengan bahasa yang sopan<br>(4) Menyebarkan tangkapan layar (screenshot) obrolan pribadi teman ke publik<br><b>Sikap yang mencerminkan etika digital yang baik ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (4)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Setiap pengguna internet memiliki hak dan kewajiban. Contoh kewajiban digital kita sebagai pelajar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. mendapatkan perlindungan data pribadi",
+        "B. bebas mencari materi pelajaran di internet",
+        "C. menghormati orang lain dan tidak menyebarkan konten berbahaya",
+        "D. memiliki keamanan pada ponsel pribadi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Kejahatan penipuan online yang menyamar sebagai pihak resmi (seperti bank atau aplikasi belanja) untuk mencuri password atau data pribadi korban disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. phishing",
+        "B. coding",
+        "C. looping",
+        "D. abstraksi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Ciri-ciri kata sandi (password) yang kuat agar akun media sosial tidak mudah dibobol adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. memakai tanggal lahir sendiri",
+        "B. memakai angka urut 12345678",
+        "C. gabungan huruf besar, huruf kecil, angka, dan simbol yang unik",
+        "D. memakai nama panggilan sendiri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Dini mendapat pesan WA dari nomor tidak dikenal berisi link hadiah undian dan diminta mengisi NIK serta password email. Tindakan paling aman yang harus dilakukan Dini adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. cepat-cepat mengisi formulir agar hadiah tidak hilang",
+        "B. membagikan pesan tersebut ke teman-teman sekelas",
+        "C. tidak mengeklik link, mengabaikan pesan, dan memblokir nomor pengirim",
+        "D. membalas pesan untuk menanyakan siapa pengirimnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Tujuan mengaktifkan fitur autentikasi dua faktor (2FA) pada akun email atau media sosial adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. membuat sinyal internet menjadi lebih kencang",
+        "B. memberi pengaman tambahan selain password saat masuk (login) ke akun",
+        "C. menghapus riwayat pencarian secara otomatis",
+        "D. membuat akun bisa dibuka siapa saja tanpa password"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Perhatikan daftar data berikut:</b><br>(1) Nama panggilan (2) Alamat lengkap rumah (3) Nomor Induk Kependudukan (NIK) (4) Warna kesukaan<br><b>Data rahasia yang wajib dijaga dan tidak boleh disebar sembarangan di media sosial adalah nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (4)",
+        "C. (2) dan (3)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Salah satu dampak buruk bermain gim di HP atau komputer terlalu lama tanpa batas waktu adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. langsung menjadi pintar matematika",
+        "B. mengganggu jam tidur, menunda tugas sekolah, dan memicu kecanduan layar",
+        "C. membuat data pribadi di HP semakin aman",
+        "D. memperbanyak waktu mengobrol langsung bersama keluarga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Memiliki literasi digital yang baik berarti kita mampu ....</b>",
+      "pilihan_jawaban": [
+        "A. merakit mesin komputer sendiri dari nol",
+        "B. mencari, menilai, menggunakan, dan membuat informasi secara bijak, kritis, dan sopan di dunia digital",
+        "C. menghafal semua bahasa pemrograman di dunia",
+        "D. menyebarkan setiap berita baru secepat mungkin tanpa dicek dulu"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
