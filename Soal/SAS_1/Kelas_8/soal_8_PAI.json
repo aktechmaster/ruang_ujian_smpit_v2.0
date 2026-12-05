@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Agama Islam",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Pintu surga khusus bagi orang yang berpuasa bernama....</b>",
+      "pilihan_jawaban": [
+        "A. Ar-Rayyan",
+        "B. Al-Kautsar",
+        "C. As-Salam",
+        "D. Al-Firdaus"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Keutamaan puasa enam hari Syawal adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Di hapus dosa setahun",
+        "B. Seperti puasa setahun penuh",
+        "C. Masuk surga tanpa hisab",
+        "D. Di jauhkan dari neraka"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Cara menentukan awal Ramadan dengan melihat hilal di sebut....</b>",
+      "pilihan_jawaban": [
+        "A. Istikmal",
+        "B. Hisab",
+        "C. Rukyat",
+        "D. Ijmak"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Puasa di mulai dari waktu....</b>",
+      "pilihan_jawaban": [
+        "A. Terbit matahari",
+        "B. Terbit fajar shadiq",
+        "C. Terbit fajar kadzib",
+        "D. Imsak"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Niat puasa Ramadan harus di tetapkan pada....</b>",
+      "pilihan_jawaban": [
+        "A. Pagi hari",
+        "B. Malam hari sebelum fajar",
+        "C. Siang hari",
+        "D. Kapan saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Berikut termasuk puasa wajib kecuali....</b>",
+      "pilihan_jawaban": [
+        "A. Puasa Ramadan",
+        "B. Puasa Nazar",
+        "C. Puasa Syawal",
+        "D. Puasa Kafarat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Puasa yang menghapus dosa setahun lalu dan setahun mendatang adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Puasa senin dan kamis",
+        "B. Puasa Arafah",
+        "C. Puasa Asyura",
+        "D. Puasa ayyamul bidh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Tujuan utama puasa menurut QS. Al-Baqarah ayat 183 adalah agar....</b>",
+      "pilihan_jawaban": [
+        "A. Sehat",
+        "B. Hemat",
+        "C. Bertakwa",
+        "D. Kuat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Sikap yang diajarkan Nabi Saw. Bila di ajak bertengkar saat puasa adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Membalas",
+        "B. Diam dan pergi",
+        "C. Berkata aku sedang berpuasa",
+        "D. Melaporkannya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Nama kota Madinah sebelum islam adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Hijaz",
+        "B. Thaif",
+        "C. Yatsrib",
+        "D. Quba"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Jumlah umat islam saat fathu Makkah adalah....</b>",
+      "pilihan_jawaban": [
+        "A. 1.400",
+        "B. 10.000",
+        "C. 3.000",
+        "D. 30.000"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Masjid pertama yang di bangun Nabi adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Masjidilharam",
+        "B. Masjid Quba",
+        "C. Masjid Nabawi",
+        "D. Masjidilaqsa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Peperangan yang diikuti langsung oleh Nabi disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Sariyyah",
+        "B. Ghazwah",
+        "C. Khandaq",
+        "D. Hijrah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Salah satu isi piagam Madinah adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Mewajibkan semua memeluk islam",
+        "B. Kebebasan beragama dan pertahanan bersama",
+        "C. Mengusir seluruh yahudi",
+        "D. Menghapus perdagangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Perang yang mengajarkan pentingnya kedisiplinan adalah perang....</b>",
+      "pilihan_jawaban": [
+        "A. Badar",
+        "B. Uhud",
+        "C. Ahzab",
+        "D. Tabuk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Sahabat yang menginfakkan seluruh hartanya untuk tabuk adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Umar bin Khattab",
+        "B. Abu Bakar Shiddiq",
+        "C. Utsman bin Affan",
+        "D. Ali bin Abi Thalib"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Pengusul strategi parit pada perang khadaq adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Khalid bin walid",
+        "B. Salman Al-farisi",
+        "C. Mu’adz bin jabal",
+        "D. Mush’ab bin umair"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Perjanjian Hudaibiyyah oleh Al-Qur`an di sebut....</b>",
+      "pilihan_jawaban": [
+        "A. Amul huzn",
+        "B. Fathan mubinan",
+        "C. Ummah wahidah",
+        "D. Baiat aqabah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Sikap Nabi terhadap penduduk Makkah saat fathu Makkah adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Membalas dendam",
+        "B. Memaafkan dan membebaskan",
+        "C. Mengusir semuanya",
+        "D. Menahan sebagai tawanan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Taubat fir’aun di tolak karena dilakukan....</b>",
+      "pilihan_jawaban": [
+        "A. Secara diam-diam",
+        "B. Saat menjelang tenggelam",
+        "C. Tanpa Istighfar",
+        "D. Di depan Umum"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Keutamaan istimewa taubat nasuha adalah dosa....</b>",
+      "pilihan_jawaban": [
+        "A. di sembunyikan",
+        "B. di ubah menjadi kebaikan",
+        "C. dilupakan",
+        "D. di kurangi separuh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Makna taubat secara bahasa adalah....</b>",
+      "pilihan_jawaban": [
+        "A. pergi",
+        "B. menuju",
+        "C. menyesal",
+        "D. kembali"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Taubat yang murni karena mengharap rida Allah di sebut....</b>",
+      "pilihan_jawaban": [
+        "A. taubat nasuha",
+        "B. taubat palsu",
+        "C. taubat terpaksa",
+        "D. taubat sementara"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Pintu taubat tertutup setelah matahari....</b>",
+      "pilihan_jawaban": [
+        "A. tenggelam",
+        "B. terbit dari timur",
+        "C. terbit dari barat",
+        "D. gerhana"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Hukum taubat bagi muslim yang berbuat dosa adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Sunah",
+        "B. mubah",
+        "C. wajib",
+        "D. makruh"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Rasulullah saw. Beristifar setiap hari sebanyak....</b>",
+      "pilihan_jawaban": [
+        "A. Sepuluh kali",
+        "B. Tiga puluh kali",
+        "C. Tujuh puluh kali",
+        "D. Seratus kali"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Penyesalan menurut sabda Nabi saw adalah .....</b>",
+      "pilihan_jawaban": [
+        "A. Tanda lemah",
+        "B. Inti Taubat",
+        "C. Perkara sunah",
+        "D. hal yang sia-sia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Gelar Nabi sebelum di utus yang berarti terpercaya adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Ash –shadiq",
+        "B. Al-Amin",
+        "C. Al-Mustafa",
+        "D. Al-Karim"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Yang paling berhak di perlakukan baik di sebut Nabi tiga kali adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Ayah",
+        "B. Ibu",
+        "C. Saudara",
+        "D. Tetangga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Amal yang paling di cintai Allah setelah salat pada waktunya adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Puasa",
+        "B. Birrul walidain",
+        "C. Sedekah",
+        "D. Jihad"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Salah satu ciri orang munafik Menurut hadis adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Suka menolong",
+        "B. Ingkar janji",
+        "C. Rajin ibadah",
+        "D. Banyak sedekah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Surga di sebut berada di bawah ....ibu</b>",
+      "pilihan_jawaban": [
+        "A. Perintah",
+        "B. Telapak kaki",
+        "C. Restu",
+        "D. Doa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Jika orang tua memerintahkan hal yang melanggar syariat sikapmu....</b>",
+      "pilihan_jawaban": [
+        "A. menaati sepenuhnya",
+        "B. menolak dengan kasar",
+        "C. tidak menaati tapi tetap santun",
+        "D. pergi dari rumah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Hadis “ tidak termasuk umatku orang yang tidak menghormati yang lebih tua” berkaitan dengan....</b>",
+      "pilihan_jawaban": [
+        "A. kejujuran",
+        "B. birrul walidain",
+        "C. menghormati guru",
+        "D. silahturahm"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Mengevaluasi diri sebelum tidur sesuai pesan umar di sebut....</b>",
+      "pilihan_jawaban": [
+        "A. muroqabah",
+        "B. muhasabah",
+        "C. mujahadah",
+        "D. musyahadah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Perkataan di sebut jujur apabila sesuai dengan....</b>",
+      "pilihan_jawaban": [
+        "A. yang tertulis di buku",
+        "B. yang ada di dalam hati",
+        "C. pendapat orang lain",
+        "D. keinginan pendengar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Mencampur susu dengan air agar lebih untung adalah pelanggaran jujur dalam....</b>",
+      "pilihan_jawaban": [
+        "A. niat",
+        "B. perkataan",
+        "C. muamalah",
+        "D. penampilan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Seorang mukmin memandang dosa kecil seperti....</b>",
+      "pilihan_jawaban": [
+        "A. Lalat",
+        "B. semut",
+        "C. gunung",
+        "D. debu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Yang termasuk dalil taubat adalah....</b>",
+      "pilihan_jawaban": [
+        "A. QS.An-Nur {24}:31",
+        "B. QS.Al-Qiyyamah {14}:5",
+        "C. QS.Al-Baqarah {35}:43",
+        "D. QS: Ali Imran (25}:55"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Yang termasuk buah dari kejujuran adalah....</b>",
+      "pilihan_jawaban": [
+        "A. ketenangan batin",
+        "B. gelisah",
+        "C. doa tidak di kabulkan",
+        "D. hilangnya semangat"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
