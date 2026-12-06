@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Agama Islam",
+    "jenis_ujian": "PAS",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Dalam sebuah hadits nama ibu diebut……kali</b>",
+      "pilihan_jawaban": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Misi Rasulullah diutus didunia adalah untuk…</b>",
+      "pilihan_jawaban": [
+        "A. Menyebarkan islam keseluruh dunia",
+        "B. Menyempurnakan akhlak yang mulia",
+        "C. Membuat ka’bah",
+        "D. Menaklukkan eropa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Amal yang paling dicintai Alloh setelah Salat adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Puasa",
+        "B. Zakat",
+        "C. Haji",
+        "D. Berbakti kepada orang tua"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Orang yang paling dekat kedudukannya dengan Rasulullah pada hari kiamat adalah yang paling….</b>",
+      "pilihan_jawaban": [
+        "A. Kaya",
+        "B. Dermaan",
+        "C. sholih/hah",
+        "D. Mulia akhlaknya"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Salah 1 akhlak seorang pelajar terhadap gurunya yang baik, Kecuali….</b>",
+      "pilihan_jawaban": [
+        "A. Mendengarkan ketika guru menjelaskan",
+        "B. Mengerjakan PR tepat waktu",
+        "C. Asyik mengobrol bersama teman",
+        "D. Menunduk ketika dinasehati"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Secara bahasa , kata 'sholat' memiliki arti ....</b>",
+      "pilihan_jawaban": [
+        "A. Doa",
+        "B. Puasa",
+        "C. Zikir",
+        "D. Sedekah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Ibadah yang terdiri dari ucapan dan perbuatan tertentu yang diawali dengan takbiratul ihram dan diakhiri dengan salam disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Zakat",
+        "B. Haji",
+        "C. Sholat",
+        "D. Wudu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Berikut ini yang merupakan salah satu syarat wajib sholat fardu adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Suci dari hadas kecil dan besar",
+        "B. Menghadap kiblat",
+        "C. Menutup aurat",
+        "D. Beragama Islam dan berakal sehat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Seseorang yang sedang tidur lelap atau hilang akal (gila) tidak diwajibkan melaksanakan sholat karena tidak memenuhi ....</b>",
+      "pilihan_jawaban": [
+        "A. Rukun sholat",
+        "B. Syarat wajib sholat",
+        "C. Syarat sah sholat",
+        "D. Sunnah sholat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Salah satu tanda seseorang telah memasuki masa baligh sehingga wajib melaksanakan sholat fardu adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Sudah bisa membaca Al-Qur'an dengan lancar",
+        "B. Mengalami mimpi basah (ihtilam) bagi laki-laki atau haid bagi perempuan",
+        "C. Berusia genap 10 tahun",
+        "D. Sudah duduk di bangku sekolah menengah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Apabila seorang anak laki-laki maupun perempuan belum mengalami tanda-tanda biologis baligh, maka ia tetap dihukumi baligh apabila telah mencapai usia ....</b>",
+      "pilihan_jawaban": [
+        "A. 9 tahun",
+        "B. 12 tahun",
+        "C. 15 tahun",
+        "D. 17 tahun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Perhatikan beberapa amalan berikut:<br><br>(1) Membaca doa iftitah<br>(2) Membaca surat Al-Fatihah<br>(3) Rukuk dengan tuma'ninah<br>(4) Mengangkat kedua tangan saat takbiratul ihram<br><br><b>Yang termasuk ke dalam rukun sholat ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (4)",
+        "C. (2) dan (3)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Jika salah satu rukun sholat ditinggalkan dengan sengaja maupun karena lupa dan tidak diganti, maka hukum sholatnya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Tetap sah dan mendapat pahala penuh",
+        "B. Tidak sah (batal)",
+        "C. Makruh",
+        "D. Sah asalkan membaca istigfar setelah salam"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Sunnah sholat yang berupa ucapan atau bacaan tertentu di dalam sholat disebut sunnah ....</b>",
+      "pilihan_jawaban": [
+        "A. Fi'liyah",
+        "B. Qauliyah",
+        "C. Muakkad",
+        "D. Ghairu muakkad"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Di bawah ini yang termasuk contoh sunnah fi'liyah (sunnah berupa perbuatan/gerakan) dalam sholat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Membaca bacaan tasbih ketika rukuk dan sujud",
+        "B. Membaca surat pendek setelah Al-Fatihah",
+        "C. Membaca doa iftitah setelah takbiratul ihram",
+        "D. Meletakkan tangan kanan di atas tangan kiri (bersedekap) saat berdiri"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Secara istilah fiqih, yang dimaksud dengan sholat berjamaah adalah sholat yang dikerjakan secara bersama-sama oleh minimal dua orang atau lebih dengan ketentuan ....</b>",
+      "pilihan_jawaban": [
+        "A. salah seorang menjadi imam dan yang lainnya menjadi makmum mengikuti gerakan imam",
+        "B. dilakukan di dalam masjid jami' dengan suara bacaan yang dikeraskan seluruhnya",
+        "C. seluruh jamaah membaca niat dan bacaan sholat secara serempak bersama-sama",
+        "D. dipimpin oleh seorang muadzin setelah iqamah dikumandangkan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Keutamaan melaksanakan sholat fardu secara berjamaah dibandingkan dengan sholat sendirian (munfarid) menurut hadits Rasulullah SAW adalah dilipatgandakan pahalanya sebanyak ....</b>",
+      "pilihan_jawaban": [
+        "A. 10 derajat",
+        "B. 17 derajat",
+        "C. 27 derajat",
+        "D. 70 derajat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Pelaksanaan sholat fardu lima waktu secara berjamaah di masjid sangat ditekankan (sunnah muakkad/fardu kifayah) terutama bagi ....</b>",
+      "pilihan_jawaban": [
+        "A. perempuan yang sudah menikah dan memiliki anak kecil",
+        "B. laki-laki muslim yang sudah baligh, berakal, dan tidak memiliki uzur syar'i",
+        "C. anak-anak yang belum baligh agar terbiasa pergi ke masjid",
+        "D. musafir yang sedang dalam perjalanan jauh lintas provinsi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Berikut ini merupakan golongan orang yang diberikan keringanan (rukhshah) oleh syariat untuk tidak menghadiri sholat berjamaah di masjid dan boleh sholat di rumah, kecuali ....</b>",
+      "pilihan_jawaban": [
+        "A. orang yang sedang sakit sehingga berat berjalan menuju masjid",
+        "B. kondisi cuaca hujan lebat, angin kencang, atau jalanan sangat becek",
+        "C. sedang menahan rasa lapar atau menahan buang air besar maupun kecil",
+        "D. merasa mengantuk ringan karena begadang menonton acara televisi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Ketika seorang muslim mendengar seruan adzan dan hendak berangkat menuju masjid untuk sholat berjamaah, adab yang diajarkan oleh Rasulullah SAW adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. berlari tergesa-gesa agar tidak tertinggal takbiratul ihram bersama imam",
+        "B. berjalan dengan tenang, penuh wibawa, dan tidak tergesa-gesa",
+        "C. membunyikan jari-jemari tangan selama berjalan menuju saf sholat",
+        "D. langsung duduk di saf terdepan tanpa melaksanakan sholat tahiyatul masjid"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Adab penting terkait kebersihan dan penampilan sebelum berangkat melaksanakan sholat berjamaah di masjid adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. memakai pakaian yang bersih, suci, sopan, serta menghindari makan bawang mentah yang berbau menyengat",
+        "B. memakai pakaian paling mahal dengan perhiasan mencolok agar dihormati jamaah lain",
+        "C. mengenakan pakaian kerja yang terkena debu dan keringat tanpa membersihkannya terlebih dahulu",
+        "D. langsung masuk ke saf tanpa berwudu apabila yakin belum batal sejak waktu sholat sebelumnya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Apabila dalam suatu jamaah terdapat beberapa orang yang memenuhi syarat menjadi imam, maka urutan pertama yang paling berhak dipilih menjadi imam sholat adalah orang yang ....</b>",
+      "pilihan_jawaban": [
+        "A. paling tua usianya dan paling tinggi jabatan sosialnya di masyarakat",
+        "B. paling banyak hafalan serta paling fasih bacaan Al-Qur'annya (aqra'uhum)",
+        "C. paling merdu suaranya meskipun kurang memahami hukum bacaan tajwid",
+        "D. paling awal datang ke masjid meskipun bacaan Al-Fatihahnya kurang tepat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Berikut ini adalah syarat sah seseorang menjadi imam dalam sholat berjamaah, yaitu ....</b>",
+      "pilihan_jawaban": [
+        "A. seorang perempuan menjadi imam bagi makmum laki-laki dewasa",
+        "B. imam dalam keadaan berhadas kecil tetapi sudah berniat memimpin sholat",
+        "C. imam beragama Islam, berakal sehat, baligh, fasih bacaannya, dan tidak sedang menjadi makmum orang lain",
+        "D. imam boleh memiliki jumlah rakaat sholat yang berbeda dengan bacaan rukuk yang ditinggalkan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Salah satu adab utama seorang makmum dalam mengikuti gerakan imam saat sholat berjamaah adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. mendahului gerakan rukuk dan sujud imam agar lebih cepat selesai",
+        "B. bergerak bersamaan secara persis dengan gerakan takbir dan rukuk imam",
+        "C. mengikuti gerakan imam setelah imam selesai berpindah rukun dengan sempurna",
+        "D. tetap berdiri membaca surat pendek meskipun imam sudah bangkit dari rukuk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Ketika imam melakukan kesalahan dalam gerakan sholat (misalnya lupa duduk tasyahud awal lalu langsung berdiri), cara makmum mengingatkan imam sesuai tuntunan syariat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. makmum laki-laki bertepuk tangan dan makmum perempuan membaca tasbih",
+        "B. makmum laki-laki mengucapkan 'Subhanallah' dan makmum perempuan menepuk punggung telapak tangan",
+        "C. seluruh makmum berteriak memanggil nama imam agar segera kembali duduk",
+        "D. makmum langsung membatalkan niat jamaah dan melanjutkan sholat sendiri-sendiri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Apabila sholat berjamaah hanya dilakukan oleh dua orang (satu imam laki-laki dan satu makmum laki-laki), maka posisi berdiri yang tepat sesuai sunnah adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. makmum berdiri tepat di belakang imam dengan jarak dua langkah",
+        "B. makmum berdiri sejajar di sebelah kiri imam",
+        "C. makmum berdiri di sebelah kanan imam agak mundur sedikit dari posisi imam",
+        "D. makmum berdiri di depan imam agar mudah memperhatikan gerakan imam"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Jika jamaah sholat terdiri dari imam laki-laki, makmum laki-laki dewasa, anak-anak laki-laki, dan makmum perempuan, maka urutan susunan saf dari depan ke belakang yang benar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. imam, makmum laki-laki dewasa, anak-anak laki-laki, lalu makmum perempuan paling belakang",
+        "B. imam, makmum perempuan, anak-anak laki-laki, lalu makmum laki-laki dewasa",
+        "C. imam, anak-anak laki-laki, makmum perempuan, lalu makmum laki-laki dewasa",
+        "D. imam sejajar dengan makmum laki-laki dewasa, diikuti makmum perempuan di sampingnya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Dalam sebuah hadits riwayat Bukhari dan Muslim, Rasulullah SAW bersabda: 'Sawwu shufufakum fa inna taswiyatash-shufufi min iqamatish-shalah.' Makna perintah Rasulullah SAW dalam hadits tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. perbanyaklah doa di antara adzan dan iqamah sebelum saf terbentuk",
+        "B. luruskan dan rapatkanlah saf-saf kalian, karena meluruskan saf termasuk bagian dari mendirikan (kesempurnaan) sholat",
+        "C. dahulukan orang-orang tua untuk mengisi saf bagian tengah masjid",
+        "D. berilah jarak satu langkah antar makmum agar gerakan sujud lebih leluasa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Seorang makmum yang datang terlambat (makmum masbuk) mendapati imam sedang dalam posisi rukuk pada rakaat pertama. Langkah yang harus dilakukan oleh makmum masbuk tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. bertakbiratul ihram dalam posisi berdiri tegak, lalu segera bertakbir untuk rukuk bersama imam, dan ia terhitung mendapatkan rakaat tersebut",
+        "B. langsung membungkuk rukuk tanpa melakukan takbiratul ihram dalam posisi berdiri",
+        "C. menunggu imam bangkit dari rukuk (i'tidal) baru memulai takbiratul ihram",
+        "D. bertakbiratul ihram lalu membaca surat Al-Fatihah sampai selesai meskipun imam sudah sujud"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Ahmad datang terlambat mengikuti sholat berjamaah Isya dan mendapati imam sudah berada pada rakaat ketiga (setelah bangkit dari rukuk rakaat ketiga). Setelah imam mengucapkan salam mengakhiri sholat, kewajiban yang harus dilakukan Ahmad adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. ikut mengucapkan salam bersama imam karena sudah berniat berjamaah",
+        "B. berdiri kembali untuk menyempurnakan kekurangan 3 rakaat sholat Isya secara munfarid (sendiri)",
+        "C. berdiri kembali untuk menambah 1 rakaat saja lalu mengucapkan salam",
+        "D. duduk menunggu jamaah lain datang untuk memulai sholat berjamaah baru"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Secara bahasa, kata 'aurat' berasal dari bahasa Arab yang memiliki arti ....</b>",
+      "pilihan_jawaban": [
+        "A. Perhiasan yang wajib dipamerkan kepada khalayak",
+        "B. Sesuatu yang memalukan, aib, atau kekurangan yang membuat seseorang malu jika terlihat",
+        "C. Pakaian kebesaran yang dipakai saat menghadiri acara resmi",
+        "D. Batas suci antara laki-laki dan perempuan di dalam masjid"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Menurut istilah ilmu fiqih, pengertian aurat yang paling tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Seluruh anggota badan manusia dari ujung rambut sampai ujung kaki tanpa terkecuali",
+        "B. Bagian tubuh manusia yang wajib ditutup dan haram dilihat oleh orang lain yang bukan mahramnya",
+        "C. Bagian wajah dan kedua telapak tangan yang sunnah untuk ditutup saat bepergian",
+        "D. Pakaian yang hanya wajib dikenakan ketika hendak melaksanakan sholat fardu saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Hukum menutup aurat bagi setiap muslim laki-laki dan perempuan berubah menjadi wajib 'ain sejak seseorang ....</b>",
+      "pilihan_jawaban": [
+        "A. Mulai masuk sekolah dasar",
+        "B. Sudah menikah dan berkeluarga",
+        "C. Mencapai usia baligh (mukallaf)",
+        "D. Memasuki usia lanjut atau tua"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Menurut jumhur ulama (mayoritas ulama fiqih), batasan aurat laki-laki baik di dalam sholat maupun di hadapan orang yang bukan mahram adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Dari leher sampai mata kaki",
+        "B. Dari dada sampai lutut",
+        "C. Antara pusar hingga lutut",
+        "D. Seluruh tubuh kecuali wajah dan telapak tangan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Batasan aurat perempuan muslimah ketika berada di hadapan laki-laki yang bukan mahramnya menurut mayoritas ulama adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Seluruh tubuh kecuali wajah dan kedua telapak tangan",
+        "B. Antara pusar sampai lutut saja",
+        "C. Bagian kepala, leher, dan lengan saja",
+        "D. Seluruh tubuh dari kepala sampai betis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Meskipun secara umum aurat tidak boleh diperlihatkan kepada orang lain, Islam memberikan pengecualian dalam keadaan darurat atau keperluan tertentu. Berikut ini pihak yang diperbolehkan melihat aurat seseorang sesuai kebutuhan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Teman dekat sesama jenis di tempat pemandian umum tanpa batas",
+        "B. Dokter atau tenaga medis untuk keperluan pemeriksaan dan pengobatan yang mendesak",
+        "C. Tetangga dekat rumah yang sudah dianggap seperti saudara sendiri",
+        "D. Sepupu jauh yang sering berkunjung ke rumah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Dalam istilah syariat Islam, orang-orang yang haram dinikahi selamanya karena sebab keturunan (nasab), persusuan (radha'ah), atau pernikahan (mushaharah) disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Ajnabi",
+        "B. Muallaf",
+        "C. Mahram",
+        "D. Mukallaf"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Perhatikan daftar kerabat berikut:<br><br>(1) Ayah kandung<br>(2) Saudara laki-laki seibu<br>(3) Anak laki-laki paman (sepupu)<br>(4) Suami dari ibu (ayah tiri yang sudah menggauli ibu)<br>(5) Adik ipar laki-laki<br><br><b>Yang termasuk mahram bagi seorang perempuan ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. (1), (2), dan (3)",
+        "B. (1), (2), dan (4)",
+        "C. (2), (3), dan (5)",
+        "D. (3), (4), dan (5)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Perilaku seorang wanita yang menampakkan perhiasan, kecantikan tubuh, atau berdandan secara berlebihan di hadapan laki-laki yang bukan mahram untuk menarik perhatian disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Tawadhu'",
+        "B. Tabarruj",
+        "C. Qana'ah",
+        "D. Istiqamah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Perhatikan potongan ayat Al-Qur'an berikut:<br><br>وَقَرْنَ فِي بُيُوتِكُنَّ وَلَا تَبَرَّجْنَ تَبَرُّجَ الْجَاهِلِيَّةِ الْأُولَىٰ<br><br><b>Dalil yang terdapat dalam Q.S. Al-Ahzab ayat 33 di atas berisi perintah dan larangan Allah Swt. kepada kaum muslimah agar ....</b>",
+      "pilihan_jawaban": [
+        "A. Tetap berada di rumah (jika tidak ada keperluan mendesak) dan tidak berhias secara berlebihan seperti kebiasaan wanita jahiliyah terdahulu",
+        "B. Senantiasa memakai pakaian berwarna putih setiap kali keluar rumah untuk menuntut ilmu",
+        "C. Memperbanyak sedekah kepada fakir miskin dan anak yatim di sekitar tempat tinggalnya",
+        "D. Menjaga pandangan mata dan memelihara kemaluan dari perbuatan yang dilarang agama"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
