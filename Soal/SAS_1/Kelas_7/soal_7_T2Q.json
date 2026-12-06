@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "mata_pelajaran": "Matematika",
+    "mata_pelajaran": "T2Q",
     "jenis_ujian": "SAS_1",
-    "jumlah_soal": 40,
+    "jumlah_soal": 25,
     "durasi_menit": 90
   },
   "bank_soal":[
