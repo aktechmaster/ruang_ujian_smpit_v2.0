@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Indonesia",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Teks deskripsi adalah teks yang bertujuan untuk...</b>",
+      "pilihan_jawaban": [
+        "A. Menceritakan kejadian secara runtut",
+        "B. Menjelaskan suatu proses secara urut",
+        "C. Menggambarkan suatu objek dengan jelas dan rinci",
+        "D. Menyampaikan pendapat terhadap suatu isu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Bagian struktur teks deskripsi yang berisi gambaran detail mengenai objek adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Identifikasi",
+        "B. Deskripsi bagian",
+        "C. Kesimpulan",
+        "D. Orientasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Perhatikan kalimat berikut!<br><br>\"Pantai itu begitu indah, pasirnya putih lembut, air lautnya biru jernih, dan suara ombaknya terdengar menenangkan.\"<br><br><b>Kalimat tersebut termasuk ciri teks deskripsi karena..</b>",
+      "pilihan_jawaban": [
+        "A. Menyampaikan urutan peristiwa",
+        "B. Menggambarkan objek dengan pancaindra",
+        "C. Menyajikan langkah-langkah",
+        "D. Menyampaikan argumen penulis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Ciri kebahasaan teks deskripsi adalah penggunaan..</b>",
+      "pilihan_jawaban": [
+        "A. Kalimat ajakan",
+        "B. Istilah teknis",
+        "C. Kata sifat untuk mendiskripsikan objek",
+        "D. Kalimat perintah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Deskripsi bagian dalam teks deskripsi berfungsi untuk....</b>",
+      "pilihan_jawaban": [
+        "A. Memberikan gambaran rinci objek",
+        "B. Menutup teks dengan kesan penulis",
+        "C. Mengenalkan objek yang akan dideskripsikan",
+        "D. Menyampaikan pendapat pribadi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Kalimat yang tepat digunakan dalam teks deskripsi adalah...</b>",
+      "pilihan_jawaban": [
+        "A. \"Mari kita menjaga kebersihan lingkungan sekolah.\"",
+        "B. \"Sekolahku memiliki taman luas, penuh bunga berwarna-warni, dan pohon rindang yang membuat suasana menjadi sejuk.”",
+        "C. \"Besok saya akan pergi ke sekolah lebih pagi.\"",
+        "D. \"Menurut saya, sekolah yang baik adalah sekolah yang disiplin.\""
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Fungsi teks deskripsi adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Menghibur pembaca dengan cerita lucu",
+        "B. Memberikan informasi langkah-langkah",
+        "C. Menggambarkan objek agar pembaca seolah-olah melihat langsung",
+        "D. Menyampaikan argumen dan ajakan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Kata-kata berikut yang termasuk kosa kata khas deskripsi adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Indah, luas, harum",
+        "B. Pertama, kemudian, akhirnya",
+        "C. Namun, walaupun, sebaliknya",
+        "D. Karena, sehingga, akibatnya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Perhatikan kalimat berikut!<br><br>\"Gunung itu menjulang tinggi dengan puncaknya yang diselimuti kabut putih.”<br><br><b>Kalimat tersebut termasuk teks deskripsi karena…</b>",
+      "pilihan_jawaban": [
+        "A. Mengandung langkah kerja.",
+        "B. Menggambarkan objek dengan detail",
+        "C. Menjelaskan sebab akibat",
+        "D. Mengandung perintah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Kesimpulan yang tepat tentang teks deskripsi adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Teks yang berisi langkah-langkah dalam melakukan sesuatu",
+        "B. Teks yang menyampaikan pendapat penulis terhadap suatu isu",
+        "C. Teks yang berisi cerita berdasarkan urutan waktu",
+        "D. Teks yang menggambarkan suatu objek secara jelas, rinci, dan seolah nyata"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Teks prosedur adalah teks yang berisi</b>",
+      "pilihan_jawaban": [
+        "A. Gambaran tentang suatu objek secara rinci",
+        "B. Urutan langkah-langkah melakukan sesuatu",
+        "C. Cerita pengalaman pribadi",
+        "D. Pendapat penulis mengenai suatu isu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Tujuan teks prosedur adalah….</b>",
+      "pilihan_jawaban": [
+        "A. Menghibur pembaca",
+        "B. Memberikan informasi secara singkat",
+        "C. Memberi petunjuk agar pembaca dapat melakukan sesuatu dengan benar",
+        "D. Menjelaskan perasaan penulis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Struktur teks prosedur terdiri atas…..</b>",
+      "pilihan_jawaban": [
+        "A. Orieritasi, konflik, resolusi",
+        "B. Identifikasi, deskripsi bagian, kesimpulan",
+        "C. Tujuan, material, langkah-langkah",
+        "D. Pernyataan umum, deretan penjelas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Perhatikan kalimat berikut!<br><br>\"Pertama, siapkan dua lembar roti tawar.\"<br><br><b>Kalimat tersebut termasuk bagian teks prosedur....</b>",
+      "pilihan_jawaban": [
+        "A. Tujuan",
+        "B. Alat dan bahan",
+        "C. Langkah-langkah",
+        "D. Penutup"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Ciri kebahasaan teks prosedur adalah penggunaan...</b>",
+      "pilihan_jawaban": [
+        "A. Kata sifat dan frasa deskriptif",
+        "B. Konjungsi urutan waktu dan kata kerja imperatif",
+        "C. Kata hubung sebab-akibat",
+        "D. Kalimat naratif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Kalimat berikut yang sesuai dengan teks prosedur adalah...</b>",
+      "pilihan_jawaban": [
+        "A. \"Saya sangat senang membuat kue bersama ibu.\"",
+        "B. \"Kue itu terasa manis, lembut, dan harum.\"",
+        "C. \"Masukkan adonan ke dalam oven selama 30 menit.\"",
+        "D. \"Menurut saya, membuat kue itu cukup mudah.\""
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Kata berikut yang sering digunakan dalam teks prosedur adalah….</b>",
+      "pilihan_jawaban": [
+        "A. Tetapi, walaupun, meskipun",
+        "B. Pertama, lalu, selanjutnya",
+        "C. Indah, harum, megah",
+        "D. Karena, sehingga, akibatnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Bagian \"Tujuan dalam teks prosedur berisi...</b>",
+      "pilihan_jawaban": [
+        "A. Penjelasan tentang alasan melakukan kegiatan",
+        "B. Nama penulis teks",
+        "C. Hasil akhir yang ingin dicapai",
+        "D. Rangkuman isi teks"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Contoh teks yang termasuk kategori teks prosedur adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Cerita tentang liburan ke Pantai",
+        "B. Cara membuat jus jeruk segar",
+        "C. Deskripsi suasana pasar tradisional",
+        "D. Artikel tentang pentingnya kesehatan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Perhatikan kalimat berikut!<br><br>\"Tuang adonan ke dalam loyang yang sudah diolesi margarin agar tidak lengket.\"<br><br><b>Kalimat tersebut termasuk...</b>",
+      "pilihan_jawaban": [
+        "A. Kalimat perintah",
+        "B. Kalimat larangan",
+        "C. Kalimat tanya",
+        "D. Kalimat perasaan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Karya sastra fiksi berbentuk prosa yang menceritakan sebuah kisah secara pendek dan singkat disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Cerpen",
+        "B. Dongeng",
+        "C. Legenda",
+        "D. Mitos"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Unsur intrinsik berikut ini adalah, kecuali…..</b>",
+      "pilihan_jawaban": [
+        "A. Tema",
+        "B. Alur",
+        "C. Amanat",
+        "D. Konotatif"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Cara pandang pengarang saat menceritakan kisah pada sebuah cerpen disebut...</b>",
+      "pilihan_jawaban": [
+        "A. Gaya bahasa",
+        "B. Sudut pandang",
+        "C. Latar",
+        "D. Penokohan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>Setiap pagi, Lila selalu berangkat sekolah bersama adiknya. Mereka melewati sawah hijau dan sungai kecil di dekat rumahnya. Suasana desa terasa tenang dan damai.<br><br><b>Bagian struktur cerpen pada penggalan cerita di atas adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Komplikasi",
+        "B. Resolusi",
+        "C. Orientasi",
+        "D. Koda"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>Saat pertandingan berlangsung, sepatu Raka tiba-tiba robek. la terjatuh tepat di depan gawang lawan dan timnya hampir kalah.<br><br><b>Penggalan cerita tersebut termasuk bagian...</b>",
+      "pilihan_jawaban": [
+        "A. Orientasi",
+        "B. Komplikasi",
+        "C. Resolusi",
+        "D. Koda"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>Setelah berusaha keras, Raka akhirnya mengganti sepatunya dan kembali bermain. la mencetak gol penentu kemenangan timnya.<br><br><b>Bagian struktur cerpen di atas adalah…..</b>",
+      "pilihan_jawaban": [
+        "A. Orientasi",
+        "B. Komplikasi",
+        "C. Resolusi",
+        "D. Koda"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>\"Aku sadar sekarang, kerja keras dan pantang menyerah adalah kunci kesuksesan,\" batin Raka sambil tersenyum.<br><br><b>Penggalan cerpen tersebut menunjukkan bagian....</b>",
+      "pilihan_jawaban": [
+        "A. Orientasi",
+        "B. Komplikasi",
+        "C. Resolusi",
+        "D. Koda"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>Sinta tinggal bersama neneknya di sebuah desa kecil, la dikenal sebagai anak yang rajin dan suka membaca buku di perpustakaan desa.<br><br><b>Struktur cerpen pada kutipan di atas adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Resolusi",
+        "B. Koda",
+        "C. Komplikasi",
+        "D. Orientasi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>Suatu hari, buku favorit Sinta hilang dari perpustakaan. la merasa sedih dan bingung karena buku itu sangat berarti baginya.<br><br><b>Kutipan cerita tersebut termasuk bagian...</b>",
+      "pilihan_jawaban": [
+        "A. Orientasi",
+        "B. Koda",
+        "C. Komplikasi",
+        "D. Resolusi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Bacalah kutipan teks cerpen berikut ini!<br><br>Akhirnya, penjaga perpustakaan menemukan buku itu terselip di rak lama. Sinta pun merasa lega dan senang.<br><br><b>Bagian struktur cerpen tersebut adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Orientasi",
+        "B. Komplikasi",
+        "C. Resolusi",
+        "D. Koda"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Karya sastra yang berisi pemikiran penulis yang dituangkan melalui kata-kata indah dan imajinatif adalah.....</b>",
+      "pilihan_jawaban": [
+        "A. Puisi Rakyat",
+        "B. Puisi Modern",
+        "C. Puisi",
+        "D. Puitis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Puisi yang tidak terikat oleh aturan-aturan dalam penulisannya disebut….</b>",
+      "pilihan_jawaban": [
+        "A. Puisi Rakyat",
+        "B. Puisi Modern",
+        "C. Puisi",
+        "D. Puitis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Berikut merupakan bagian dari unsur fisik dari puisi modern adalah, kecuali….</b>",
+      "pilihan_jawaban": [
+        "A. Diksi",
+        "B. Gaya Bahasa",
+        "C. Rima",
+        "D. Amanat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Hal yang harus diperhatikan dalam membaca puisi adalah, kecuali.....</b>",
+      "pilihan_jawaban": [
+        "A. Gaya Bahasa",
+        "B. Intonasi",
+        "C. Pelafalan",
+        "D. Gerak Tubuh"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Bacalah puisi berikut ini untuk menjawab soal!<br><br><b>Hujan di Sudut Kota</b><br><br><i>Hujan turun pelan<br>di sudut kota yang lelah<br>lampu-lampu jalan meneteskan cahaya<br>seperti harapan yang hampir padam<br><br>Aku berdiri sendiri<br>menyimpan rindu dan tanya<br>tentang esok yang belum pasti<br>dan mimpi yang terus berjalan</i><br><br><b>Puisi di atas termasuk puisi modern karena....</b>",
+      "pilihan_jawaban": [
+        "A. Memiliki sampiran dan isi",
+        "B. Terikat oleh rima tertentu",
+        "C. Menggunakan bahasa bebas",
+        "D. Berjumlah empat baris setiap bait"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Bacalah puisi berikut ini untuk menjawab soal!<br><br><b>Hujan di Sudut Kota</b><br><br><i>Hujan turun pelan<br>di sudut kota yang lelah<br>lampu-lampu jalan meneteskan cahaya<br>seperti harapan yang hampir padam<br><br>Aku berdiri sendiri<br>menyimpan rindu dan tanya<br>tentang esok yang belum pasti<br>dan mimpi yang terus berjalan</i><br><br><b>Suasana yang tergambar dalam puisi tersebut adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Gembira dan ceria",
+        "B. Tegang dan marah",
+        "C. Sedih dan penuh renungan",
+        "D. Lucu dan menghibur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Bacalah puisi berikut ini untuk menjawab soal!<br><br><b>Hujan di Sudut Kota</b><br><br><i>Hujan turun pelan<br>di sudut kota yang lelah<br>lampu-lampu jalan meneteskan cahaya<br>seperti harapan yang hampir padam<br><br>Aku berdiri sendiri<br>menyimpan rindu dan tanya<br>tentang esok yang belum pasti<br>dan mimpi yang terus berjalan</i><br><br><b>Tokoh \"aku\" dalam puisi merasakan...</b>",
+      "pilihan_jawaban": [
+        "A. Kebahagiaan besar",
+        "B. Kemarahan mendalam",
+        "C. Kerinduan dan kebingungan",
+        "D. Kejenuhan belajar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Bacalah puisi berikut ini untuk menjawab soal!<br><br><b>Hujan di Sudut Kota</b><br><br><i>Hujan turun pelan<br>di sudut kota yang lelah<br>lampu-lampu jalan meneteskan cahaya<br>seperti harapan yang hampir padam<br><br>Aku berdiri sendiri<br>menyimpan rindu dan tanya<br>tentang esok yang belum pasti<br>dan mimpi yang terus berjalan</i><br><br><b>Puisi tersebut tidak terikat oleh rima, hal ini menunjukkan ciri puisi...</b>",
+      "pilihan_jawaban": [
+        "A. Lama",
+        "B. Rakyat",
+        "C. Tradisional",
+        "D. Modern"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Bacalah puisi berikut ini untuk menjawab soal!<br><br><b>Hujan di Sudut Kota</b><br><br><i>Hujan turun pelan<br>di sudut kota yang lelah<br>lampu-lampu jalan meneteskan cahaya<br>seperti harapan yang hampir padam<br><br>Aku berdiri sendiri<br>menyimpan rindu dan tanya<br>tentang esok yang belum pasti<br>dan mimpi yang terus berjalan</i><br><br><b>Amanat yang dapat diambil dari puisi adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Kita harus menghindari hujan",
+        "B. Hidup di kota penuh kesedihan",
+        "C. Tetap berjalan meski masa depan belum pasti",
+        "D. Lampu jalan sangat penting"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Bacalah puisi berikut ini untuk menjawab soal!<br><br><b>Hujan di Sudut Kota</b><br><br><i>Hujan turun pelan<br>di sudut kota yang lelah<br>lampu-lampu jalan meneteskan cahaya<br>seperti harapan yang hampir padam<br><br>Aku berdiri sendiri<br>menyimpan rindu dan tanya<br>tentang esok yang belum pasti<br>dan mimpi yang terus berjalan</i><br><br><b>Puisi tersebut menggambarkan perasaan penyair secara...</b>",
+      "pilihan_jawaban": [
+        "A. Langsung dan bebas",
+        "B. Terikat aturan lama",
+        "C. Berulang-ulang",
+        "D. Bersifat humor"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
