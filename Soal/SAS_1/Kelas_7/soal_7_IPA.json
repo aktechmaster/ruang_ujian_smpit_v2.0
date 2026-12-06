@@ -96,6 +96,7 @@
     },
     {
       "id_soal": 9,
+      "gambar": "Images/SAS_1/images_IPA_7/9.png",
       "teks_pertanyaan": "<b>Pasangan yang sesuai antara besaran pokok dengan satuannya dalam SI adalah ....</b>",
       "pilihan_jawaban": [
         "A. Panjang – centimeter",
@@ -103,8 +104,7 @@
         "C. Kuat arus – Ampere",
         "D. Suhu – Celcius"
       ],
-      "kunci_jawaban": "C",
-      "gambar": "Images/SAS_1/images_IPA_7/9.png"
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 10,
@@ -130,15 +130,15 @@
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Perhatikan gambar di samping!<br><br><b>Tebal benda yang diukur dengan jangka sorong di sampi]ng adalah … cm. ( ketelitian = 0,01 cm)</b>",
+      "gambar": "Images/SAS_1/images_IPA_7/12.png",
+      "teks_pertanyaan": "Perhatikan gambar di atas!<br><br><b>Tebal benda yang diukur dengan jangka sorong di sampi]ng adalah … cm. ( ketelitian = 0,01 cm)</b>",
       "pilihan_jawaban": [
         "A. 3,10",
         "B. 3,14",
         "C. 3,19",
         "D. 3,40"
       ],
-      "kunci_jawaban": "B",
-      "gambar": "Images/SAS_1/images_IPA_7/12.png"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 13,
