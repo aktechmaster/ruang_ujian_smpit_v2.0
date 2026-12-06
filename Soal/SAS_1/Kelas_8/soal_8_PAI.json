@@ -1,9 +1,9 @@
 {
   "metadata": {
     "mata_pelajaran": "Pendidikan Agama Islam",
-    "jenis_ujian": "SAS_1",
+    "jenis_ujian": "SAS",
     "jumlah_soal": 40,
-    "durasi_menit": 90
+    "durasi_menit": 60
   },
   "bank_soal": [
     {
