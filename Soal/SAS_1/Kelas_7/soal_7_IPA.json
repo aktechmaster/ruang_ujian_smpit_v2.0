@@ -1,1 +1,452 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Ilmu Pengetahuan Alam",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Lilin yang dibakar akan meleleh dan menghasilkan asap. Bagian lilin yang meleleh merupakan perubahan …</b>",
+      "pilihan_jawaban": [
+        "A. Kimia",
+        "B. Fisika",
+        "C. Biologi",
+        "D. Energi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Gula dilarutkan dalam air termasuk perubahan …</b>",
+      "pilihan_jawaban": [
+        "A. Kimia, karena sifatnya berubah",
+        "B. Fisika, karena tidak terbentuk zat baru",
+        "C. Biologi, karena dipengaruhi makhluk hidup",
+        "D. Energi, karena menghasilkan panas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Jika sebuah benda bermassa 200 gram dan volumenya 50 cm³, maka massa jenisnya adalah …</b>",
+      "pilihan_jawaban": [
+        "A. 2 g/cm³",
+        "B. 2,5 g/cm³",
+        "C. 4 g/cm³",
+        "D. 5 g/cm³"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Gaya tarik-menarik antara molekul sejenis (misalnya air dengan air) disebut …</b>",
+      "pilihan_jawaban": [
+        "A. Adhesi",
+        "B. Kohesi",
+        "C. Kapilaritas",
+        "D. Tegangan permukaan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Peristiwa menempelnya butiran air pada daun setelah hujan disebabkan oleh gaya …</b>",
+      "pilihan_jawaban": [
+        "A. Adhesi",
+        "B. Kohesi",
+        "C. Kapilaritas",
+        "D. Tegangan permukaan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Sebuah balok kayu massanya 600 gram dan volumenya 200 cm³. Berapakah massa jenis balok tersebut?</b>",
+      "pilihan_jawaban": [
+        "A. 0,5 g/cm³",
+        "B. 0,75 g/cm³",
+        "C. 3 g/cm³",
+        "D. 1,3g/cm³"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>jika sebuah benda memiliki massa jenis 8 g/cm³ dan volumenya 10 cm³, maka massanya adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 40 g",
+        "B. 60 g",
+        "C. 80 g",
+        "D. 100 g"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Yang termasuk besaran pokok adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Luas, volume, kecepatan",
+        "B. Massa, waktu, panjang",
+        "C. Gaya, energi, tekanan",
+        "D. Suhu, kecepatan, usaha"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Pasangan yang sesuai antara besaran pokok dengan satuannya dalam SI adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Panjang – centimeter",
+        "B. Massa – gram",
+        "C. Kuat arus – Ampere",
+        "D. Suhu – Celcius"
+      ],
+      "kunci_jawaban": "C",
+      "gambar": "Images/SAS_1/images_IPA_7/9.png"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Satuan SI dari besaran pokok panjang adalah…</b>",
+      "pilihan_jawaban": [
+        "A. CM",
+        "B. KM",
+        "C. M",
+        "D. MM"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>luas termasuk besaran…</b>",
+      "pilihan_jawaban": [
+        "A. Pokok",
+        "B. Turunan",
+        "C. Vektor",
+        "D. Pokok dan turunan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Perhatikan gambar di samping!<br><br><b>Tebal benda yang diukur dengan jangka sorong di sampi]ng adalah … cm. ( ketelitian = 0,01 cm)</b>",
+      "pilihan_jawaban": [
+        "A. 3,10",
+        "B. 3,14",
+        "C. 3,19",
+        "D. 3,40"
+      ],
+      "kunci_jawaban": "B",
+      "gambar": "Images/SAS_1/images_IPA_7/12.png"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Diameter sekrup kecil diukur dengan mikrometer. Skala utama = 9,5 mm, skala putar = 22. Hasil pengukuran adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 9,72 mm",
+        "B. 9,22 mm",
+        "C. 9,05 mm",
+        "D. 9,50 mm"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Satuan SI untuk intensitas cahaya adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Candela (cd)",
+        "B. Kelvin (K)",
+        "C. Mol (mol)",
+        "D. Watt (W)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Besaran yang termasuk turunan adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Panjang, massa, suhu",
+        "B. Luas, volume, kecepatan",
+        "C. Waktu, arus listrik, jumlah zat",
+        "D. Suhu, intensitas cahaya, panjang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Yang dimaksud dengan besaran  adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Sesuatu yang hanya memiliki arah",
+        "B. Sesuatu yang hanya memiliki besar",
+        "C. Sesuatu yang dapat diukur dan dinyatakan dengan angka serta satuan",
+        "D. Satuan dasar dari pengukuran"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>contoh besaran dalam kehidupan sehari-hari adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Warna baju merah",
+        "B. Panjang pensil 15 cm",
+        "C. Rasa buah mangga manis",
+        "D. Suara terdengar keras"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Manakah di antara pernyataan berikut yang merupakan keuntungan utama dari penggunaan raksa dibandingkan alkohol sebagai cairan pengisi termometer?</b>",
+      "pilihan_jawaban": [
+        "A. Memiliki titik beku yang sangat rendah yaitu (-114<sup>o</sup> C)",
+        "B. Tidak membasahi dinding kaca dan pemuaiannya sangat teratur",
+        "C. Harganya relatif murah dan sangat mudah didapatkan",
+        "D. Tidak beracun dan aman jika termometer pecah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Berapakah rentang skala pengukuran yang umumnya tertera pada termometer klinis (badan) manual?</b>",
+      "pilihan_jawaban": [
+        "A. 0<sup>0</sup>C – 100 <sup>0</sup>C",
+        "B. -10<sup>0</sup>C  – 110<sup>0</sup>C",
+        "C. 35<sup>0</sup>C – 42<sup>0</sup>C",
+        "D. 0<sup>0</sup>C – 50<sup>0</sup>C"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Di antara lingkungan kerja berikut, tempat yang PALING TEPAT menggunakan termometer hambatan adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Ruang UKS sekolah untuk mengukur suhu siswa",
+        "B. Kilang minyak dan pabrik pengolahan bahan kimia",
+        "C. Dapur rumah tangga untuk mengukur suhu adonan kue",
+        "D. Pos ronda untuk mengukur suhu udara malam hari"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Hasil pengukuran suhu minyak goreng di dalam wajan menunjukkan angka 80  <sup>0</sup>R. Nilai suhu tersebut jika dinyatakan dalam skala Celsius adalah...</b>",
+      "pilihan_jawaban": [
+        "A. 58 <sup>0</sup>C",
+        "B. 65 <sup>0</sup>C",
+        "C. 100 <sup>0</sup>C",
+        "D. 80 <sup>0</sup>C"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Termometer Celsius menunjukkan suhu air hangat sebesar 95 <sup>0</sup>C Jika suhu air tersebut diukur menggunakan termometer Fahrenheit, skala yang ditunjukkan adalah...</b>",
+      "pilihan_jawaban": [
+        "A. 203 <sup>0</sup>F",
+        "B. 112 <sup>0</sup>F",
+        "C. 200 <sup>0</sup>F",
+        "D. 155 <sup>0</sup>F"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Sebuah termometer Reamur menunjukkan angka 28 <sup>0</sup>R Angka yang ditunjukkan jika suhu tersebut diukur dengan termometer Fahrenheit adalah...</b>",
+      "pilihan_jawaban": [
+        "A. 63 <sup>0</sup>R",
+        "B. 77 <sup>0</sup>R",
+        "C. 100 <sup>0</sup>R",
+        "D. 85 <sup>0</sup>R"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Perhatikan beberapa peristiwa perpindahan kalor dalam kehidupan sehari-hari berikut:<br><br>(1) Mentega meleleh saat diletakkan di atas wajan logam yang dipanaskan<br>(2) Asap pembakaran membumbung tinggi melalui cerobong pabrik<br>(3) Knalpot sepeda motor menjadi sangat panas setelah mesin dinyalakan<br>(4) Sinar matahari sampai ke permukaan bumi<br><br><b>Contoh peristiwa konduksi ditunjukkan oleh nomor...</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (4)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Contoh hewan ektoterm dan hewan endoterm berturut-turut adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Kadal dan tupai",
+        "B. Paus dan katak",
+        "C. Ayam dan ular",
+        "D. Burung elang dan ikan mas"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Manakah di antara pilihan berikut yang merupakan contoh penerapan pemuaian zat dalam teknologi secara benar dan aman...</b>",
+      "pilihan_jawaban": [
+        "A. Penggunaan keping bimetal sebagai sakelar otomatis pada alat pemanas seperti setrika listrik",
+        "B. Pemasangan kaca jendela yang dibuat sangat rapat tanpa menyisakan ruang celah pada bingkainya",
+        "C. Pengisian gas/udara pada ban kendaraan hingga sangat padat dan keras di siang hari yang terik",
+        "D. Pemasangan kawat listrik antar-tiang yang ditarik sangat kencang dan lurus pada siang hari"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Sebanyak 2 Kg  air bersuhu 30 <sup>0</sup>C dipanaskan hingga suhunya mencapai 80 <sup>0</sup>C Jika kalor jenis air adalah 4.200 J/kg <sup>0</sup>C berapakah banyaknya kalor yang dibutuhkan...</b>",
+      "pilihan_jawaban": [
+        "A. 210.000 J",
+        "B. 336.000 J",
+        "C. 420.000 J",
+        "D. 840.000 J"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>suatu benda dipanaskan dan menyerap kalor sebesar 345.000 J Jika kenaikan suhu yang dialami benda tersebut adalah 20 <sup>0</sup>C berapakah kapasitas kalor benda tersebut...</b>",
+      "pilihan_jawaban": [
+        "A. 450.000 J / <sup>0</sup>C",
+        "B. 360.000 J /<sup>0</sup>C",
+        "C. 17.250 J / <sup>0</sup>C",
+        "D. 720.250 J / <sup>0</sup>C"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Perubahan wujud zat berikut yang semuanya merupakan proses melepaskan kalor adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Mencair, menguap, dan menyublim",
+        "B. Menguap, mengembun, dan menyublim",
+        "C. Mencair, membeku, dan menguap",
+        "D. Membeku, mengembun, dan mengkristal (deposisi)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Suhu udara di dalam ruangan ber-AC tercatat sebesar 140 <sup>0</sup>F Jika diubah ke dalam skala Celsius, suhunya adalah...</b>",
+      "pilihan_jawaban": [
+        "A. 40 <sup>0</sup>C",
+        "B. 30 <sup>0</sup>C",
+        "C. 60 <sup>0</sup>C",
+        "D. 50 <sup>0</sup>C"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Gaya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Kemampuan benda menghasilkan panas",
+        "B. Tarikan atau dorongan yang bekerja pada benda",
+        "C. Perubahan suhu benda",
+        "D. Gerakan benda tanpa sebab"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Contoh gaya pegas adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Ketapel yang ditarik kemudian dilepaskan",
+        "B. Buah jatuh dari pohon",
+        "C. Magnet menarik besi",
+        "D. Bola ditendang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Sebuah benda didorong oleh dua orang dengan gaya 125 N dan 58 N searah. Resultan gaya yang bekerja adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 125 N",
+        "B. 83N",
+        "C. 22 N",
+        "D. 183 N"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Dua gaya bekerja pada sebuah benda dengan arah berlawanan. Gaya pertama 65 N ke kanan dan gaya kedua 15 N ke kiri. Resultan gayanya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 15 N ke kanan",
+        "B. 25 N ke kanan",
+        "C. 40 N ke kiri",
+        "D. 50 N ke kanan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Sebuah benda memiliki massa 75 kg. Berat benda tersebut jika gravitasi 10 m/s² adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 115 N",
+        "B. 150 N",
+        "C. 650 N",
+        "D. 750 N"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Perbedaan utama gerak nyata dan gerak semu terletak pada ....</b>",
+      "pilihan_jawaban": [
+        "A. Warna benda",
+        "B. Bentuk benda",
+        "C. Keadaan gerak benda dan pengamat",
+        "D. Ukuran benda"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Baling-baling kipas angin yang berputar merupakan contoh ....</b>",
+      "pilihan_jawaban": [
+        "A. Gerak lurus",
+        "B. Gerak semu",
+        "C. Gerak melingkar",
+        "D. Gerak jatuh bebas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Sebuah mobil menempuh jarak 900 meter dalam waktu 60 sekon. Kelajuan mobil adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 15 m/s",
+        "B. 20 m/s",
+        "C. 5 m/s",
+        "D. 6 m/s"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Perhatikan beberapa peristiwa berikut:<br><br>(1) Pelari maraton menjaga kecepatan konstan di lintasan lurus.<br>(2) Sepeda motor menambah gas secara teratur saat lampu hijau menyala.<br>(3) Lift melambat saat mendekati lantai tujuan.<br><br><b>Pasangan yang berturut-turut menunjukkan GLB, GLBB dipercepat, dan GLBB diperlambat adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Peristiwa (1), (2), dan (3)",
+        "B. Peristiwa (2), (1), dan (3)",
+        "C. Peristiwa (3), (2), dan (1)",
+        "D. Peristiwa (1), (3), dan (2)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Sebuah mobil mula-mula diam, kemudian bergerak lurus dipercepat beraturan hingga mencapai kecepatan 460 m/s dalam waktu 20 detik. Berapakah percepatan mobil tersebut...</b>",
+      "pilihan_jawaban": [
+        "A. 4 m/s<sup>2</sup>",
+        "B. 120 m/s<sup>2</sup>",
+        "C. 15 m/s<sup>2</sup>",
+        "D. 23 m/s<sup>2</sup>"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
