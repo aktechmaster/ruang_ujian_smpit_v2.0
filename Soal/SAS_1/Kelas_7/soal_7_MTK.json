@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Matematika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Suhu ruangan yang menggunakan Air Conditioner (AC) tercatat 12 derajat C. Suhu di ruangan tempat penyimpanan daging 19  derajat lebih rendah dari suhu diruangan yang menggunakan AC tersebut. Suhu diruangan penyimpanan daging adalah  . . .</b>",
+      "pilihan_jawaban": [
+        "A. -31 derajat",
+        "B. -9 derajat",
+        "C. 9 derajat",
+        "D. 31 derajat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Bentuk paling sederhana dari pecahan  <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">40</span><span style=\"padding:0 2px;\">48</span></span>  adalah….</b>",
+      "pilihan_jawaban": [
+        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">4</span></span>",
+        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">4</span><span style=\"padding:0 2px;\">7</span></span>",
+        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">5</span><span style=\"padding:0 2px;\">6</span></span>",
+        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">8</span><span style=\"padding:0 2px;\">9</span></span>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Urutan bilangan -9, 23, 35, -38 dan -12 dari yang terbesar adalah...</b>",
+      "pilihan_jawaban": [
+        "A. -38, 35, 23, -12, -9",
+        "B. -38, -12, -9, 35, 23,",
+        "C. 35, -38, 23, -9, -12",
+        "D. 35, 23, -9, -12, -38"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Hasil dari –1.792 + 954 =….</b>",
+      "pilihan_jawaban": [
+        "A. – 838",
+        "B. 838",
+        "C. – 2.746",
+        "D. 2.746"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Hasil dari 43 + (–28) – (–10) adalah...</b>",
+      "pilihan_jawaban": [
+        "A. 5",
+        "B. 25",
+        "C. -5",
+        "D. -25"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Nilai n dari  n + 47 = –13</b>",
+      "pilihan_jawaban": [
+        "A. –60",
+        "B. –34",
+        "C. 60",
+        "D. 34"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Hasil perkalian dari – 8 x 17 =…..</b>",
+      "pilihan_jawaban": [
+        "A. 122",
+        "B. 136",
+        "C. – 122",
+        "D. – 136"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Hasil dari -17 + 56 : (– 8) = …</b>",
+      "pilihan_jawaban": [
+        "A. 24",
+        "B. 10",
+        "C. –24",
+        "D. –10"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Hasil dari (- 32) + 8 x 5 – 24 : (-6) adalah….</b>",
+      "pilihan_jawaban": [
+        "A. -12",
+        "B. -76",
+        "C. 76",
+        "D. 12"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Hafidz, Raffa dan ahmad berlatih memanah ditempat yang sama. Hafidz berlatih memanah setiap 12 hari sekali dan Raffa berlatih setiap 9 hari sekali dan Ahmad berlatih setiap 8 hari sekali. Pada tanggal 5 Maret mereka berlatih memanah bersama-sama. Mereka akan berlatih bersama-sama lagi pada tanggal…</b>",
+      "pilihan_jawaban": [
+        "A. 16 Mei",
+        "B. 15 Mei",
+        "C. 14 Mei",
+        "D. 13 Mei"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>FPB dari 48 dan 72 adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 20",
+        "B. 24",
+        "C. 30",
+        "D. 32"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Dibawah ini pecahan yang senilai dengan  <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">8</span></span>  adalah…..</b>",
+      "pilihan_jawaban": [
+        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">6</span><span style=\"padding:0 2px;\">14</span></span>",
+        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">9</span><span style=\"padding:0 2px;\">21</span></span>",
+        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">9</span><span style=\"padding:0 2px;\">24</span></span>",
+        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">3</span></span>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Dibawah ini yang merupakan pernyataan yang benar adalah…</b>",
+      "pilihan_jawaban": [
+        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">8</span><span style=\"padding:0 2px;\">12</span></span>  < <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">4</span><span style=\"padding:0 2px;\">7</span></span>",
+        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">6</span><span style=\"padding:0 2px;\">4</span></span>  < <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">5</span></span>",
+        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">7</span><span style=\"padding:0 2px;\">9</span></span>  > <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">9</span><span style=\"padding:0 2px;\">10</span></span>",
+        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">13</span><span style=\"padding:0 2px;\">14</span></span>  >  <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">4</span><span style=\"padding:0 2px;\">7</span></span>"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Bentuk pecahan campuran dari  <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">34</span><span style=\"padding:0 2px;\">8</span></span>  adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 3<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">4</span></span>",
+        "B. 3<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">8</span></span>",
+        "C. 4<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">4</span></span>",
+        "D. 4<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">8</span></span>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Bentuk pecahan biasa dari 7 <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">4</span><span style=\"padding:0 2px;\">9</span></span>  adalah…</b>",
+      "pilihan_jawaban": [
+        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">57</span><span style=\"padding:0 2px;\">9</span></span>",
+        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">67</span><span style=\"padding:0 2px;\">9</span></span>",
+        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">68</span><span style=\"padding:0 2px;\">9</span></span>",
+        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">70</span><span style=\"padding:0 2px;\">9</span></span>"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Hasil dari 3<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">5</span><span style=\"padding:0 2px;\">9</span></span>   – 1<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">2</span><span style=\"padding:0 2px;\">3</span></span>   +  2<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">6</span></span>   = ....</b>",
+      "pilihan_jawaban": [
+        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">18</span></span>",
+        "B. 5<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">2</span><span style=\"padding:0 2px;\">18</span></span>",
+        "C. 4<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">18</span></span>",
+        "D. 4 <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">18</span></span>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Hasil pembagian pecahan dari <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">7</span><span style=\"padding:0 2px;\">8</span></span>  :2<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">3</span></span>   =...</b>",
+      "pilihan_jawaban": [
+        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">5</span><span style=\"padding:0 2px;\">24</span></span>",
+        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">8</span><span style=\"padding:0 2px;\">24</span></span>",
+        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">8</span></span>",
+        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">35</span></span>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Dibawah ini merupakan bentuk-bentuk aljabar, kecuali….</b>",
+      "pilihan_jawaban": [
+        "A. 3a",
+        "B. 27 – 3",
+        "C. 2x + 5y – 9",
+        "D. 25y – 6"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Tentukan suku sejenis dari 8pq + 7p – 5pq + 2p adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 8pq dan 5pq , 7p dan 2p",
+        "B. 7pq dan – 5p , 2p dan 8pq",
+        "C. 8pq dan – 5pq , 7p dan 2p",
+        "D. 2pq dan 8pq , –5p dan 7p"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Banyaknya suku pada bentuk aljabar 3xy + 15yz – 7z  + 12xz – 4y +11 adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 6"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Pada bentuk aljabar 3x – 7y + 5xy – 10 yang merupakan koofisien dari y adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 5",
+        "B. 3",
+        "C. – 7",
+        "D. – 10"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Jika x = – 7 hasil dari 3x + 10 adalah….</b>",
+      "pilihan_jawaban": [
+        "A. –31",
+        "B. –11",
+        "C. 11",
+        "D. 31"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Jika a = 4, b= -5 dan c= 12 maka nilai dari a<sup>2</sup> + 6b + 2c adalah....</b>",
+      "pilihan_jawaban": [
+        "A. –10",
+        "B. –38",
+        "C. 10",
+        "D. 38"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Bentuk paling sederhana dari 12a – 8b + 7a + 12b adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 19a – 20b",
+        "B. 19a + 4b",
+        "C. 5a + 20b",
+        "D. – 5a + 20b"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Bentuk paling sederhana dari 4(2x – 5y) – 5(x + 3y) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 3x – 2y",
+        "B. 3x – 5y",
+        "C. 3x – 17y",
+        "D. 3x – 35y"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Hasil penjumlahan dari –3a – 6b + 7 dan 13a + 2b + 4 adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 16a – 8b + 11",
+        "B. 10a – 4b + 11",
+        "C. 10a + 4b + 11",
+        "D. -16a – 4b + 11"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Hasil dari 3p<sup>2</sup> x (-7p) adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 10 p<sup>3</sup>",
+        "B. 21 p<sup>3</sup>",
+        "C. –10p<sup>3</sup>",
+        "D. –21p<sup>3</sup>"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Hasil dari 7p x (-3pq) x (2qr) adalah . . .</b>",
+      "pilihan_jawaban": [
+        "A. –42pqr",
+        "B. –42p<sup>2</sup>q<sup>2</sup>r",
+        "C. 42pqr",
+        "D. 42p<sup>2</sup>q<sup>2</sup>r"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Hasil pembagian dari bentuk aljabar  -72 p<sup>9</sup>q<sup>5</sup>r<sup>3</sup>  : 6 p<sup>4</sup>q<sup>4</sup>r  adalah . . .</b>",
+      "pilihan_jawaban": [
+        "A. 12 p<sup>5</sup>q r<sup>3</sup>",
+        "B. 12 p<sup>4</sup>q r<sup>2</sup>",
+        "C. -12 p<sup>5</sup>qr<sup>3</sup>",
+        "D. -12 p<sup>5</sup>qr<sup>2</sup>"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Hasil pembagian bentuk aljabar  <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">24x<sup>5</sup>y<sup>6</sup>z<sup>3</sup></span><span style=\"padding:0 2px;\">6x<sup>2</sup>y<sup>3</sup>z<sup>2</sup></span></span> adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 3x<sup>3</sup>y<sup>3</sup>z",
+        "B. 3x<sup>2</sup>y<sup>3</sup>z<sup>2</sup>",
+        "C. 4x<sup>3</sup>y<sup>3</sup>z",
+        "D. 4x<sup>2</sup>y<sup>3</sup>z<sup>2</sup>"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Bentuk sederhana dari perbandingan 36 : 90 adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. 1 : 4",
+        "B. 1 : 6",
+        "C. 2 : 5",
+        "D. 3 : 8"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Bentuk sederhana dari 25 cm : 2 m adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 3 : 4",
+        "B. 2 : 5",
+        "C. 1 : 4",
+        "D. 1 : 8"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Suatu persegi panjang mempunyai ukuran panjang 40 cm dan lebar 25 cm. dibawah ini perbandingan yang benar antara panjang dan keliling persegi panjang adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 6 : 17",
+        "B. 4 : 13",
+        "C. 3 : 19",
+        "D. 3 : 23"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Jika a : b = 8  : 6 dan b : c = 4 : 5 maka perbandingan a : b : c adalah …</b>",
+      "pilihan_jawaban": [
+        "A. 15 : 10 : 14",
+        "B. 16 : 12 : 15",
+        "C. 16 : 20 : 24",
+        "D. 18 : 26 : 20"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Dalam setiap keranjang buah, terdapat srikaya, sawo, dan sirsak dengan perbadingan 5 : 2 : 4. Jika banyak sawo 4 buah, maka banyak srikaya dan sirsak adalah….</b>",
+      "pilihan_jawaban": [
+        "A. 10 dan 8",
+        "B. 10 dan 6",
+        "C. 12 dan 8",
+        "D. 12 dan 6"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Dibawah ini yang merupakan perbandingan yang senilai adalah . ..</b>",
+      "pilihan_jawaban": [
+        "A. 2 : 18 = 6 : 45",
+        "B. 4 : 20 = 9 : 25",
+        "C. 45 : 5 = 72 : 8",
+        "D. 50 : 8 = 20 : 3"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Nilai x pada perbandingan senilai x : 12 = 10 :  8 adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. x = 9",
+        "B. x = 12",
+        "C. x = 13",
+        "D. x = 15"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Untuk membuat 10 gelas jus diperlukan 2 liter air. Jika ingin membuat 25 gelas jus, air yang diperlukan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 4 liter",
+        "B. 6 liter",
+        "C. 5 liter",
+        "D. 8 liter"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Nilai a pada perbandingan senilai 3 : 5 = a :  15 adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. a = 20",
+        "B. b = 25",
+        "C. a = 30",
+        "D. a = 45"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Sebuah pekerjaan dapat diselesaikan oleh 6 orang dalam waktu 12 hari. Jika pekerjaan tersebut dikerjakan oleh 8 orang, waktu yang diperlukan adalah ...</b>",
+      "pilihan_jawaban": [
+        "A. 6 hari",
+        "B. 8 hari",
+        "C. 9 hari",
+        "D. 10 hari"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
