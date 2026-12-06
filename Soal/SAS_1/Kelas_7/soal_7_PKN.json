@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Pancasila",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Nilai-nilai Pancasila disebut sebagai kearifan lokal bangsa Indonesia karena nilai-nilai tersebut ....</b>",
+      "pilihan_jawaban": [
+        "A. dibentuk oleh pemerintah setelah Indonesia merdeka",
+        "B. berasal dari kebudayaan bangsa lain yang kemudian diterima Indonesia",
+        "C. telah hidup dalam masyarakat Indonesia sebelum Pancasila dirumuskan sebagai dasar negara",
+        "D. hanya berkembang setelah Indonesia memiliki pemerintahan sendiri"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Generasi muda mempelajari nilai-nilai Pancasila melalui pendekatan ilmiah, kemudian menyebarluaskan dan menerapkannya secara terprogram. Berdasarkan materi, tujuan utama kegiatan tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. memperkuat jati diri dan wawasan kebangsaan",
+        "B. mengganti kebiasaan masyarakat dengan aturan baru",
+        "C. menjadikan Pancasila sebagai pengetahuan yang hanya dipelajari di sekolah",
+        "D. membatasi perkembangan nilai-nilai dalam kehidupan masyarakat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Jepang menyerang Hindia Belanda dengan tujuan utama menguasai sumber daya alam, terutama minyak bumi. Jika dikaitkan dengan peristiwa pendudukan Indonesia, hal tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. Jepang datang untuk membantu Indonesia membangun pemerintahan",
+        "B. penguasaan wilayah Indonesia berkaitan dengan kepentingan perang Jepang",
+        "C. Jepang ingin mengakhiri seluruh bentuk penjajahan di Asia",
+        "D. pendudukan Jepang hanya bertujuan mengembangkan pendidikan rakyat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Perhatikan urutan peristiwa berikut!<br><br>(1) Jepang menyerang Pearl Harbor.<br>(2) Jepang mendarat di Tarakan.<br>(3) Belanda menyerah di Kalijati.<br>(4) Jepang menguasai pusat kekuasaan Belanda di Indonesia.<br><br><b>Urutan peristiwa yang tepat berdasarkan materi adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 2 – 1 – 4 – 3",
+        "B. 1 – 4 – 2 – 3",
+        "C. 4 – 1 – 3 – 2",
+        "D. 1 – 2 – 4 –"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Pada awal kedatangannya, Jepang disambut baik oleh sebagian rakyat Indonesia. Salah satu alasan yang mendorong sikap tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Jepang langsung memberikan kebebasan kepada seluruh rakyat Indonesia",
+        "B. Jepang menjanjikan kemerdekaan secara langsung setelah menguasai Indonesia",
+        "C. rakyat menganggap kekalahan Belanda sebagai tanda berakhirnya penjajahan",
+        "D. Jepang membebaskan rakyat Indonesia dari kewajiban bekerja"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Jepang memperkenalkan diri sebagai saudara tua bangsa-bangsa Asia dan menyebarkan Gerakan Tiga Jika dilihat dari perkembangan pendudukan Jepang selanjutnya, tindakan tersebut dapat dipahami sebagai ....</b>",
+      "pilihan_jawaban": [
+        "A. propaganda untuk memperoleh dukungan rakyat Indonesia",
+        "B. kebijakan untuk membentuk pemerintahan Indonesia merdeka",
+        "C. upaya menghapus kepentingan Jepang di wilayah Asia",
+        "D. bukti bahwa Jepang tidak memiliki kepentingan dalam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Awalnya rakyat Indonesia berharap kedatangan Jepang membawa perubahan. Namun, kemudian rakyat mengalami kemiskinan, eksploitasi romusa, dan pendidikan yang hanya menguntungkan penjajah. Kesimpulan paling tepat dari perubahan tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Jepang berhasil mewujudkan cita-cita kemerdekaan Indonesia",
+        "B. kebijakan Jepang pada akhirnya menunjukkan kepentingan penjajahan",
+        "C. rakyat Indonesia tidak lagi membutuhkan perjuangan kemerdekaan",
+        "D. penderitaan rakyat terjadi karena Indonesia belum memiliki BPUPK"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Dua kelompok perjuangan muncul pada masa pendudukan Jepang. Kelompok pertama bersedia bekerja sama dan tidak melakukan perlawanan secara frontal, sedangkan kelompok kedua melakukan gerakan bawah tanah dan mengangkat senjata. Perbedaan keduanya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. kelompok pertama mendukung penjajahan, kelompok kedua menolak kemerdekaan",
+        "B. kelompok pertama bergerak di bidang pendidikan, kelompok kedua di bidang ekonomi",
+        "C. kelompok pertama menghindari perjuangan, kelompok kedua hanya melakukan diplomasi",
+        "D. kelompok pertama bersifat kooperatif, kelompok kedua bersifat nonkooperatif"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Kekalahan Jepang di berbagai wilayah Pasifik diikuti perubahan kepemimpinan pemerintahan Jepang. Peristiwa yang menunjukkan rangkaian tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Hideki Tojo mengundurkan diri dan digantikan Kuniaki Koiso",
+        "B. Kuniaki Koiso mengundurkan diri dan digantikan Hitoshi Imamura",
+        "C. Kumakichi Harada mengundurkan diri dan digantikan Hideki Tojo",
+        "D. Hitoshi Imamura mengundurkan diri dan digantikan Kuniaki Koiso"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Janji kemerdekaan yang disampaikan PM Kuniaki Koiso pada 7 September 1944 kemudian diikuti pengumuman pembentukan BPUPK. Hubungan kedua peristiwa tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. BPUPK dibentuk untuk menggantikan pemerintahan Jepang di Indonesia",
+        "B. BPUPK dibentuk sebagai langkah awal mempersiapkan hal-hal penting bagi Indonesia merdeka",
+        "C. BPUPK dibentuk untuk melanjutkan perang Jepang melawan Sekutu",
+        "D. BPUPK dibentuk untuk menentukan wilayah kekuasaan Jepang di Indonesia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Seorang siswa menyatakan bahwa BPUPK dibentuk untuk langsung memproklamasikan kemerdekaan Indonesia. Pernyataan tersebut kurang tepat karena tujuan BPUPK sebenarnya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. membentuk organisasi perlawanan terhadap tentara Jepang",
+        "B. menentukan pemimpin Jepang yang akan memerintah Indonesia",
+        "C. mempelajari hal-hal penting mengenai tata pemerintahan Indonesia merdeka",
+        "D. mengatur penyerahan kekuasaan Jepang kepada pemerintah Indonesia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Pengumuman pembentukan BPUPK disampaikan kepada tokoh-tokoh Indonesia pada 1 Maret 1945 oleh ....</b>",
+      "pilihan_jawaban": [
+        "A. Marsekal Hisaichi Terauchi",
+        "B. Jenderal Kuniaki Koiso",
+        "C. Letnan Jenderal Hitoshi Imamura",
+        "D. Letnan Jenderal Kumakichi Harada"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>BPUPK memiliki anggota dari berbagai lapisan masyarakat, seperti ulama, dokter, hakim, pengusaha, wartawan, dan tokoh pergerakan nasional. Keberagaman tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. persiapan kemerdekaan melibatkan berbagai unsur masyarakat",
+        "B. keanggotaan BPUPK hanya diperuntukkan bagi pejabat pemerintahan",
+        "C. seluruh anggota BPUPK berasal dari kelompok keagamaan",
+        "D. Jepang menyerahkan seluruh keputusan kepada golongan swasta"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Dalam pembagian anggota BPUPK, Jepang memasukkan golongan peranakan yang terdiri atas peranakan Tionghoa, Arab, dan Belanda. Hal tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. anggota BPUPK hanya berasal dari penduduk asli Indonesia",
+        "B. keanggotaan BPUPK mencakup kelompok masyarakat dengan latar belakang berbeda",
+        "C. seluruh anggota peranakan memiliki jabatan sebagai kepala jawatan",
+        "D. kelompok peranakan menjadi satu-satunya kelompok yang mewakili masyarakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>BPUPK memiliki dua anggota perempuan, yaitu Ny. Maria Oelfa Santoso dan Ny. R. S. S. Soenarjo Mangoenpoespito. Informasi tersebut memperlihatkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. seluruh perempuan pada masa itu menjadi anggota lembaga persiapan kemerdekaan",
+        "B. perempuan memiliki kedudukan sebagai ketua dan wakil ketua BPUPK",
+        "C. terdapat keterlibatan perempuan dalam lembaga persiapan kemerdekaan",
+        "D. anggota perempuan hanya bertugas mengurus administrasi sidang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Dalam pidato pelantikan BPUPK, Radjiman Wedyodiningrat menekankan pentingnya menghilangkan kepentingan pribadi, tolong-menolong, dan gotong royong. Jika prinsip tersebut diterapkan dalam kehidupan berbangsa, tindakan yang paling sesuai adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. mengutamakan kepentingan kelompok sendiri dalam setiap keputusan",
+        "B. menyerahkan seluruh tanggung jawab kepada pemimpin",
+        "C. mempertahankan pendapat pribadi meskipun merugikan kepentingan bersama",
+        "D. mengutamakan kepentingan bersama dan bekerja sama mencapai tujuan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Muhammad Yamin menyampaikan bahwa salah satu dasar tujuan kemerdekaan adalah kemanusiaan atau internasionalisme. Gagasan tersebut mengandung pemikiran bahwa Indonesia merdeka seharusnya ....</b>",
+      "pilihan_jawaban": [
+        "A. menjadi negara yang menutup hubungan dengan bangsa lain",
+        "B. menjadi negara berdaulat yang dapat bergaul dengan bangsa-bangsa lain",
+        "C. mengutamakan kekuasaan atas bangsa-bangsa di kawasan Asia",
+        "D. menjadikan bangsa lain sebagai bagian dari wilayah Indonesia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Pada sidang BPUPK, berbagai tokoh menyampaikan pandangan mengenai dasar negara. Nilai-nilai ketuhanan, kemanusiaan, persatuan, demokrasi permusyawaratan, dan keadilan sosial telah dianggap penting, tetapi belum tersusun secara sistematis. Kondisi tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. para tokoh belum memiliki pandangan mengenai dasar negara",
+        "B. sidang BPUPK tidak membahas nilai-nilai kehidupan bangsa",
+        "C. gagasan dasar negara telah muncul, tetapi belum menjadi rumusan yang utuh",
+        "D. seluruh tokoh telah menyepakati rumusan Pancasila yang sama"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Pada 1 Juni 1945, Sukarno mengusulkan lima dasar negara. Jika seorang siswa menyusun kembali urutan usulan tersebut, susunan yang benar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Nasionalisme, internasionalisme, mufakat, kesejahteraan sosial, ketuhanan",
+        "B. Ketuhanan, nasionalisme, kemanusiaan, persatuan, keadilan sosial",
+        "C. Nasionalisme, demokrasi, ketuhanan, kemanusiaan, kesejahteraan sosial",
+        "D. Internasionalisme, nasionalisme, keadilan sosial, mufakat, ketuhanan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Seorang siswa menyatakan bahwa Pancasila pertama kali diperkenalkan sebagai dasar negara oleh Sukarno pada 1 Juni 1945 dalam sidang pertama BPUPK. Pernyataan tersebut sesuai dengan ....</b>",
+      "pilihan_jawaban": [
+        "A. Maklumat Gunseikan Nomor 23",
+        "B. Keputusan Presiden Republik Indonesia Nomor 24 Tahun 2016",
+        "C. hasil sidang PPKI tanggal 18 Agustus 1945",
+        "D. keputusan Panitia Sembilan tanggal 22 Juni 1945"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Sidang pertama BPUPK belum menghasilkan keputusan mengenai dasar negara. Sebelum masa reses, dibentuk Panitia Kecil yang dipimpin Sukarno dengan anggota delapan orang. Tugas utama panitia tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. menetapkan presiden dan wakil presiden Indonesia",
+        "B. menyusun seluruh pasal dalam UUD 1945",
+        "C. menampung saran, usul, dan konsepsi anggota BPUPK",
+        "D. membentuk pemerintahan sementara setelah proklamasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Pada 22 Juni 1945, Panitia Kecil mengadakan pertemuan dengan 38 anggota lainnya dan kemudian dibentuk panitia beranggotakan sembilan orang. Tujuan utama pembentukan Panitia Sembilan adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. mengatur pelaksanaan sidang kedua BPUPK",
+        "B. memilih anggota tambahan untuk PPKI",
+        "C. menyusun rancangan seluruh pasal undang-undang dasar",
+        "D. menampung dan menyusun rumusan dasar negara berdasarkan pandangan anggota BPUPK"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Panitia Sembilan terdiri atas golongan kebangsaan dan golongan keagamaan. Jika dilihat dari susunan keanggotaannya, hal tersebut menunjukkan bahwa  ....</b>",
+      "pilihan_jawaban": [
+        "A. perumusan dasar negara melibatkan perwakilan dari kelompok dengan pandangan berbeda",
+        "B. seluruh anggota Panitia Sembilan berasal dari golongan kebangsaan",
+        "C. golongan keagamaan tidak dilibatkan dalam perumusan dasar negara",
+        "D. Panitia Sembilan dibentuk untuk menggantikan seluruh anggota BPUPK"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Rancangan pembukaan hukum dasar yang disepakati Panitia Sembilan pada 22 Juni 1945 dikenal dengan beberapa sebutan. Pasangan tokoh dan sebutan yang tepat adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. Sukarno – Piagam Jakarta; Muhammad Yamin – Mukadimah",
+        "B. Sukarno – Mukadimah; Muhammad Yamin – Piagam Jakarta",
+        "C. Muhammad Hatta – Mukadimah; Soepomo – Piagam Jakarta",
+        "D. Soepomo – Gentlemen's Agreement; Sukarno – Piagam Jakarta"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Piagam Jakarta memuat rumusan sila pertama, yaitu \"Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\". Rumusan tersebut merupakan bagian dari  ....</b>",
+      "pilihan_jawaban": [
+        "A. hasil sidang PPKI tanggal 18 Agustus 1945",
+        "B. rumusan dasar negara yang disampaikan Sukarno pada 1 Juni 1945",
+        "C. rumusan dasar negara dalam Piagam Jakarta",
+        "D. hasil keputusan pembentukan BPUPK"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Dalam sidang BPUPK kedua, Panitia Perancang Undang-Undang Dasar menyepakati isi preambul yang diambil dari Piagam Jakarta. Peristiwa tersebut menunjukkan bahwa  ....</b>",
+      "pilihan_jawaban": [
+        "A. BPUPK tidak lagi membahas rancangan undang-undang dasar",
+        "B. Panitia Sembilan mengambil alih seluruh tugas BPUPK",
+        "C. rumusan dasar negara langsung diubah menjadi lima sila seperti sekarang",
+        "D. hasil kerja Panitia Sembilan menjadi dasar dalam penyusunan pembukaan hukum dasar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>BPUPK dianggap bubar setelah pengumuman pembentukan PPKI pada 7 Agustus 1945. Hubungan tugas kedua badan tersebut adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. PPKI melanjutkan pekerjaan BPUPK dalam mempersiapkan kemerdekaan Indonesia",
+        "B. PPKI dibentuk untuk menggantikan pemerintahan Belanda di Indonesia",
+        "C. BPUPK dibentuk untuk mengawasi pelaksanaan tugas PPKI",
+        "D. PPKI bertugas melanjutkan perjuangan Jepang dalam Perang Asia Timur Raya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Sukarno, Mohammad Hatta, dan Radjiman Wedyodiningrat bertemu Marsekal Hisaichi Terauchi di Dalat pada 12 Agustus 1945. Salah satu hal yang disampaikan Terauchi dalam pertemuan tersebut adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. Indonesia harus menjadi bagian dari pemerintahan Jepang",
+        "B. pemerintah Jepang telah memutuskan akan memberikan kemerdekaan kepada Indonesia",
+        "C. BPUPK akan dibentuk kembali untuk merumuskan dasar negara",
+        "D. proklamasi kemerdekaan Indonesia harus dilaksanakan pada 18 Agustus 1945"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>PPKI pada awal pembentukannya beranggotakan 21 orang yang berasal dari berbagai daerah di Indonesia. Hal ini menunjukkan bahwa  ....</b>",
+      "pilihan_jawaban": [
+        "A. seluruh anggota PPKI berasal dari Pulau Jawa",
+        "B. anggota PPKI hanya mewakili golongan pemerintahan",
+        "C. persiapan kemerdekaan melibatkan perwakilan dari berbagai wilayah Indonesia",
+        "D. PPKI dibentuk khusus untuk mewakili kepentingan pemerintah Jepang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Tanpa seizin pihak Jepang, PPKI menambahkan enam anggota baru. Tindakan tersebut menunjukkan bahwa  ....</b>",
+      "pilihan_jawaban": [
+        "A. PPKI membubarkan seluruh susunan keanggotaan sebelumnya",
+        "B. PPKI tidak lagi memiliki hubungan dengan persiapan kemerdekaan",
+        "C. PPKI menyerahkan kewenangannya kepada pemerintah Jepang",
+        "D. PPKI melakukan penambahan anggota atas inisiatif bangsa Indonesia sendiri"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Setelah Jepang menyerah kepada Sekutu, para pemuda mendesak tokoh-tokoh tua agar segera memproklamasikan kemerdekaan. Peristiwa tersebut menunjukkan bahwa  ....</b>",
+      "pilihan_jawaban": [
+        "A. terjadi dinamika antara golongan pemuda dan golongan tua dalam menentukan waktu proklamasi",
+        "B. seluruh tokoh Indonesia menolak pelaksanaan proklamasi kemerdekaan",
+        "C. Jepang masih menjadi pihak yang menentukan seluruh keputusan Indonesia",
+        "D. PPKI menghentikan seluruh kegiatan setelah Jepang menyerah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Sebelum sidang PPKI tanggal 18 Agustus 1945, terjadi perubahan rumusan sila pertama Piagam Jakarta. Perubahan tersebut dilakukan dengan tujuan  ....</b>",
+      "pilihan_jawaban": [
+        "A. menghilangkan seluruh nilai ketuhanan dalam dasar negara",
+        "B. mengakomodasi keberatan tokoh-tokoh dari Indonesia Timur demi menjaga persatuan",
+        "C. mengganti seluruh rumusan dasar negara yang telah disepakati Panitia Sembilan",
+        "D. memenuhi keinginan pemerintah Jepang untuk mengatur kehidupan beragama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Perubahan rumusan sila pertama dari Piagam Jakarta menjadi \"Ketuhanan Yang Maha Esa\" merupakan contoh sikap para pendiri bangsa yang  ....</b>",
+      "pilihan_jawaban": [
+        "A. lebih mengutamakan kepentingan golongan tertentu",
+        "B. menghindari pembahasan mengenai perbedaan pendapat",
+        "C. mengutamakan persatuan dan kesatuan bangsa",
+        "D. menolak hasil pembahasan yang dilakukan sebelumnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Pada 18 Agustus 1945, PPKI mengesahkan Pembukaan dan pasal-pasal UUD. Salah satu hasil penting dari keputusan tersebut adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. membentuk kembali BPUPK sebagai lembaga negara",
+        "B. menetapkan Piagam Jakarta sebagai dasar negara tanpa perubahan",
+        "C. menetapkan Jepang sebagai negara pelindung Indonesia",
+        "D. memperoleh landasan kehidupan bernegara melalui UUD 1945 yang memuat Pancasila"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Seorang siswa menganggap nilai hanya berkaitan dengan benda yang memiliki harga jual. Berdasarkan pengertian nilai dalam materi, pandangan tersebut kurang tepat karena nilai  ....</b>",
+      "pilihan_jawaban": [
+        "A. hanya dapat diukur melalui jumlah uang yang dimiliki seseorang",
+        "B. merupakan sifat atau kualitas sesuatu yang bermanfaat bagi kehidupan manusia",
+        "C. selalu berkaitan dengan kepentingan ekonomi dan kebutuhan jasmani",
+        "D. hanya muncul ketika seseorang memperoleh keuntungan dari suatu benda"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Seorang siswa menggunakan akalnya untuk membedakan informasi yang benar dan salah sebelum mengambil keputusan. Jika dikaitkan dengan klasifikasi nilai menurut Notonagoro, tindakan tersebut berhubungan dengan  ....</b>",
+      "pilihan_jawaban": [
+        "A. nilai keindahan",
+        "B. nilai religius",
+        "C. nilai kebenaran atau kenyataan",
+        "D. nilai kebaikan moral"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Seorang siswa menyatakan bahwa sila kelima dapat diterapkan tanpa memperhatikan sila pertama sampai keempat. Pernyataan tersebut bertentangan dengan sifat Pancasila sebagai kesatuan majemuk tunggal karena  ....</b>",
+      "pilihan_jawaban": [
+        "A. setiap sila memiliki kedudukan yang sama sekali terpisah",
+        "B. sila kelima merupakan satu-satunya sila yang mengatur kehidupan masyarakat",
+        "C. setiap sila dapat diterapkan sesuai kepentingan masing-masing",
+        "D. setiap sila tidak dapat berdiri sendiri atau terlepas dari sila lainnya"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Dalam susunan hierarkis piramidal, sila pertama mendasari dan menjiwai sila kedua, ketiga, keempat, dan kelima. Makna hubungan tersebut adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. sila pertama menjadi sumber nilai yang menjiwai sila-sila berikutnya",
+        "B. sila pertama hanya mengatur hubungan manusia dengan Tuhan",
+        "C. sila kelima menjadi sumber nilai bagi sila pertama sampai keempat",
+        "D. setiap sila memiliki makna sendiri tanpa hubungan dengan sila lainnya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Nilai-nilai Pancasila disebut objektif sekaligus subjektif. Pernyataan yang paling tepat menggambarkan sifat subjektif nilai Pancasila adalah  ....</b>",
+      "pilihan_jawaban": [
+        "A. rumusan Pancasila bersifat umum dan berlaku sepanjang masa",
+        "B. nilai-nilai Pancasila berasal dari pemikiran dan penilaian bangsa Indonesia sendiri",
+        "C. Pancasila memenuhi syarat sebagai pokok norma fundamental negara",
+        "D. nilai-nilai Pancasila tidak dapat diubah oleh lembaga negara mana pun"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Pemerintah membuat kebijakan baru untuk mengatur kehidupan masyarakat. Kebijakan tersebut disesuaikan dengan perkembangan zaman, tetapi tetap berpedoman pada nilai dasar Pancasila. Berdasarkan tataran nilai menurut Moerdiono, kebijakan tersebut merupakan  ....</b>",
+      "pilihan_jawaban": [
+        "A. nilai praksis karena berupa tindakan konkret warga negara",
+        "B. nilai dasar karena bersifat abstrak dan tetap",
+        "C. nilai instrumental karena menjabarkan nilai dasar sesuai kondisi tertentu",
+        "D. nilai kerohanian karena berkaitan dengan kepercayaan manusia"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
