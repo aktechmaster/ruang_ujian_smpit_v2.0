@@ -1,0 +1,452 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Ilmu Pengetahuan Alam (IPA) - Kelas IX",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Organ yang berfungsi menghasilkan sel sperma pada pria adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Skrotum",
+        "B. Testis",
+        "C. Vas deferens",
+        "D. Prostat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "gambar": "Images/SAS_2/images_IPA_9/2.png",
+      "teks_pertanyaan": "Perhatikan gambar struktur organ reproduksi wanita berikut ini!<br><br><b>Tempat terjadinya pembuahan (fertilisasi) antara sel telur dan sel sperma ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. 1 (tuba fallopi)",
+        "B. 2 (ovarium)",
+        "C. 3 (rahim/uterus)",
+        "D. 4 (vagina)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Bagian organ reproduksi pria yang berfungsi sebagai tempat pematangan sperma sementara sebelum dikeluarkan melalui <i>vas deferens</i> adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Skrotum",
+        "B. Tubulus seminiferus",
+        "C. Epididimis",
+        "D. Vesikula seminalis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Pada sistem reproduksi wanita, proses pelepasan sel telur (ovum) yang sudah matang dari ovarium menuju tuba fallopi disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Menstruasi",
+        "B. Ovulasi",
+        "C. Fertilisasi",
+        "D. Implantasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Berikut ini yang merupakan ciri kelamin sekunder pada remaja laki-laki saat pubertas adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Membesarnya pinggul",
+        "B. Tumbuhnya jakun dan suara menjadi lebih berat",
+        "C. Membesarnya payudara",
+        "D. Mengalami menstruasi pertama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Penyakit menular seksual yang disebabkan oleh bakteri <i>Treponema pallidum</i> dan ditandai dengan munculnya luka pada alat kelamin yang tidak terasa sakit pada tahap awal adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Gonore",
+        "B. Sifilis",
+        "C. Herpes simpleks",
+        "D. Klamidiasis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "gambar": "Images/SAS_2/images_IPA_9/7.png",
+      "teks_pertanyaan": "Perhatikan gambar perkembangbiakan vegetatif alami pada tanaman stroberi berikut!<br><br><b>Modifikasi batang yang tumbuh menjalar di atas permukaan tanah (ditunjuk oleh bagian X) sehingga tumbuh tunas dan akar baru disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Rizoma (akar tinggal)",
+        "B. Stolon (geragih)",
+        "C. Umbi lapis",
+        "D. Tunas adventif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Hewan seperti planaria (cacing pipih) dapat berkembang biak secara aseksual dengan cara ....</b>",
+      "pilihan_jawaban": [
+        "A. Bertunas",
+        "B. Fragmentasi",
+        "C. Membelah diri",
+        "D. Menghasilkan spora"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Materi genetik yang membawa informasi keturunan dari induk kepada anaknya dan tersusun atas untaian ganda berpilin (<i>double helix</i>) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. RNA",
+        "B. DNA",
+        "C. Ribosom",
+        "D. Sentriol"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Ilmu yang mempelajari pewarisan sifat pada makhluk hidup disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Estetika",
+        "B. Harmonika",
+        "C. Pianika",
+        "D. Genetika"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Sifat yang dapat diamati secara langsung, seperti warna bunga, bentuk biji, atau warna kulit disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Genotipe",
+        "B. Alel",
+        "C. Fenotipe",
+        "D. Kromosom"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Persilangan antara bunga mawar merah (MM) dengan mawar putih (mm) bersifat intermediet menghasilkan keturunan F1 berwarna merah muda (Mm).<br><br><b>Jika F1 disilangkan dengan induknya yang berwarna putih (mm), perbandingan fenotipe keturunannya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 100% merah muda",
+        "B. 50% merah muda : 50% putih",
+        "C. 75% merah : 25% putih",
+        "D. 25% merah : 50% merah muda : 25% putih"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Jika suatu individu memiliki genotipe Aa, maka jenis gamet yang dapat dibentuk adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. AA dan aa",
+        "B. Aa saja",
+        "C. A dan a",
+        "D. AA, Aa, dan aa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Pada persilangan monohibrid Pp × Pp, jika P dominan terhadap p, perbandingan fenotipe keturunannya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 1 : 1",
+        "B. 1 : 2 : 1",
+        "C. 3 : 1",
+        "D. 9 : 3 : 3 : 1"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Persilangan dihibrid antara dua individu heterozigot AaBb × AaBb menghasilkan perbandingan fenotipe ....</b>",
+      "pilihan_jawaban": [
+        "A. 1 : 1",
+        "B. 1 : 2 : 1",
+        "C. 3 : 1",
+        "D. 9 : 3 : 3 : 1"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Prinsip utama yang membedakan bioteknologi konvensional dengan bioteknologi modern adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Bioteknologi konvensional menggunakan mikroorganisme secara langsung melalui fermentasi, sedangkan bioteknologi modern melibatkan rekayasa genetika",
+        "B. Bioteknologi konvensional menghasilkan produk dalam jumlah besar, sedangkan bioteknologi modern berskala kecil",
+        "C. Bioteknologi konvensional membutuhkan peralatan steril canggih, sedangkan bioteknologi modern dilakukan secara tradisional",
+        "D. Bioteknologi konvensional hanya digunakan di bidang pertanian, sedangkan bioteknologi modern hanya di bidang kesehatan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Jamur yang berperan dalam proses fermentasi kedelai sehingga membentuk hifa berwarna putih yang menyatukan biji-biji kedelai menjadi tempe adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Saccharomyces cerevisiae",
+        "B. Rhizopus oryzae",
+        "C. Aspergillus wentii",
+        "D. Lactobacillus bulgaricus"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Dalam pembuatan roti, adonan tepung yang dicampur ragi akan mengembang setelah didiamkan beberapa saat.<br><br><b>Hal ini terjadi karena aktivitas <i>Saccharomyces cerevisiae</i> yang menghasilkan ....</b>",
+      "pilihan_jawaban": [
+        "A. Gas oksigen dan asam laktat",
+        "B. Gas karbon dioksida dan alkohol",
+        "C. Asam asetat dan uap air",
+        "D. Gas nitrogen dan glukosa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Perhatikan pasangan produk bioteknologi konvensional dan mikroorganisme yang berperan berikut:<br>1. Yoghurt – <i>Streptococcus thermophilus</i><br>2. Kecap – <i>Neurospora crassa</i><br>3. <i>Nata de coco</i> – <i>Acetobacter xylinum</i><br>4. Keju – <i>Penicillium camemberti</i><br><br><b>Pasangan yang <u>tepat</u> ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. 1, 2, dan 3",
+        "B. 1, 3, dan 4",
+        "C. 2, 3, dan 4",
+        "D. 1, 2, dan 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Teknik perbanyakan tanaman secara vegetatif dengan mengambil sebagian kecil jaringan tanaman (eksplan) lalu menumbuhkannya dalam media buatan yang kaya nutrisi dan steril disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Hidroponik",
+        "B. Aeroponik",
+        "C. Kultur jaringan",
+        "D. Hibridisasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Prinsip dasar yang digunakan dalam pembuatan produk bioteknologi konvensional (tradisional), seperti tape, tempe, dan yoghurt, adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Memanfaatkan mikroorganisme secara langsung melalui proses fermentasi",
+        "B. Menyisipkan gen organisme lain ke dalam DNA makhluk hidup",
+        "C. Menggabungkan dua sel berbeda menjadi satu sel baru",
+        "D. Menumbuhkan jaringan tanaman di media steril tanpa mikroorganisme"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut ini:<br>1) Menggunakan peralatan laboratorium canggih dan biaya relatif mahal.<br>2) Mengandalkan proses fermentasi dengan mikroorganisme secara langsung.<br>3) Contoh produknya adalah tanaman transgenik dan hormon insulin buatan.<br>4) Tidak mengubah susunan gen makhluk hidup secara langsung.<br><br><b>Ciri-ciri yang dimiliki oleh bioteknologi modern ditunjukkan oleh nomor ....</b>",
+      "pilihan_jawaban": [
+        "A. 1) dan 2)",
+        "B. 1) dan 3)",
+        "C. 2) dan 4)",
+        "D. 3) dan 4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Berikut ini yang merupakan contoh produk pangan hasil penerapan bioteknologi konvensional (fermentasi) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Tempe, tape, dan yoghurt",
+        "B. Nasi putih, tahu, dan kerupuk",
+        "C. Susu murni, air mineral, dan sirup",
+        "D. Gula pasir, garam dapur, dan minyak goreng"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Perhatikan pasangan produk bioteknologi dan bahan bakunya berikut ini!<br>Pasangan Kiri (Produk) | Pasangan Kanan (Bahan Baku)<br>1. Tape singkong | P. Kedelai<br>2. Tempe | Q. Susu sapi<br>3. Yoghurt | R. Singkong<br><br><b>Pasangan kiri dan kanan yang <u>benar</u> ditunjukkan oleh nomor dan huruf ....</b>",
+      "pilihan_jawaban": [
+        "A. 1–R, 2–P, dan 3–Q",
+        "B. 1–P, 2–R, dan 3–Q",
+        "C. 1–R, 2–Q, dan 3–P",
+        "D. 1–Q, 2–P, dan 3–R"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Salah satu manfaat penerapan bioteknologi dalam kehidupan sehari-hari di bidang pangan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Membuat harga bahan pangan menjadi sangat mahal",
+        "B. Meningkatkan nilai gizi makanan dan memperpanjang daya simpan produk",
+        "C. Menghilangkan seluruh kandungan gizi pada bahan baku",
+        "D. Membuat makanan menjadi cepat basi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Bagian terkecil dari suatu unsur yang masih memiliki sifat unsur tersebut dan terdiri atas inti bermuatan positif serta elektron yang mengelilinginya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Molekul",
+        "B. Ion",
+        "C. Atom",
+        "D. Senyawa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Suatu atom netral memiliki nomor atom 17 dan nomor massa 35. Jumlah proton, elektron, dan neutron yang dimiliki atom tersebut berturut-turut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 17, 17, dan 35",
+        "B. 17, 17, dan 18",
+        "C. 17, 18, dan 17",
+        "D. 18, 17, dan 17"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Partikel penyusun inti atom yang bermuatan listrik positif adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Elektron",
+        "B. Neutron",
+        "C. Proton",
+        "D. Ion"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Atom yang bermuatan listrik karena melepaskan atau menangkap elektron disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Molekul",
+        "B. Ion",
+        "C. Unsur",
+        "D. Senyawa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Spesies kimia berikut yang merupakan kation (ion bermuatan <u>positif</u>) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Cl⁻",
+        "B. O²⁻",
+        "C. Na⁺",
+        "D. SO₄²⁻"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Kelompok zat berikut yang seluruhnya tergolong ke dalam molekul unsur adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. H₂O, CO₂, dan NH₃",
+        "B. O₂, N₂, dan Cl₂",
+        "C. H₂, HCl, dan O₃",
+        "D. NaCl, CH₄, dan P₄"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Satu molekul asam sulfat memiliki rumus kimia H₂SO₄. Jumlah total atom penyusun dalam 2 molekul asam sulfat tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 7 atom",
+        "B. 10 atom",
+        "C. 12 atom",
+        "D. 14 atom"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Zat-zat yang apabila dikonsumsi dapat menyebabkan ketergantungan (adiksi) secara fisik maupun psikologis serta menimbulkan keinginan untuk terus menggunakannya disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Zat aditif",
+        "B. Zat adiktif",
+        "C. Zat pengawet",
+        "D. Zat antioksidan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Kandungan zat kimia dalam kopi dan teh yang tergolong zat adiktif bukan narkotika dan bukan psikotropika dengan efek meningkatkan kewaspadaan serta mengurangi rasa kantuk adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Nikotin",
+        "B. Tar",
+        "C. Kafein",
+        "D. Morfin"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Zat berbahaya dalam asap rokok yang bersifat karsinogenik (memicu kanker paru-paru) dan mengendap membentuk lapisan cokelat kehitaman pada alveolus adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Nikotin",
+        "B. Karbon monoksida",
+        "C. Tar",
+        "D. Amonia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Berdasarkan efek kerjanya terhadap sistem saraf pusat, golongan zat yang bekerja menekan atau memperlambat aktivitas sistem saraf sehingga menimbulkan rasa tenang, kantuk, dan menurunkan kesadaran disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Stimulan",
+        "B. Depresan",
+        "C. Halusinogen",
+        "D. Analgesik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Zat adiktif yang terdapat pada rokok dan menyebabkan perokok sulit berhenti (kecanduan) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Kafein",
+        "B. Nikotin",
+        "C. Alkohol",
+        "D. Morfin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Pengaruh halusinogen seperti ganja dan LSD terhadap penggunanya adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Meningkatkan nafsu makan dan stamina tubuh secara permanen",
+        "B. Mengubah persepsi pancaindra sehingga pengguna melihat atau mendengar sesuatu yang sebenarnya tidak ada",
+        "C. Mempercepat proses penyembuhan luka pada jaringan saraf",
+        "D. Menurunkan tekanan darah dan menghentikan detak jantung seketika"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Dampak fisiologis jangka panjang akibat penyalahgunaan narkotika dengan cara suntik secara bergantian adalah meningkatnya risiko penularan penyakit ....</b>",
+      "pilihan_jawaban": [
+        "A. Diabetes melitus dan hipertensi",
+        "B. HIV/AIDS dan Hepatitis B/C",
+        "C. Tuberkulosis dan asma",
+        "D. Tifus dan demam berdarah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Upaya pencegahan yang paling tepat bagi pelajar agar terhindar dari penyalahgunaan zat adiktif dan psikotropika adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Mencoba sedikit saja agar mengetahui dampak buruknya secara langsung",
+        "B. Mengisolasi diri dari seluruh kegiatan ekstrakurikuler di sekolah",
+        "C. Memilih lingkungan pergaulan yang positif, memperdalam pemahaman agama, dan aktif dalam kegiatan bermanfaat",
+        "D. Mengonsumsi obat penenang tanpa resep dokter saat menghadapi tekanan ujian"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
