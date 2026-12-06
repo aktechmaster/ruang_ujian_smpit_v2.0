@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Ilmu Pengetahuan Sosial",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Kegiatan ekonomi terdiri atas kegiatan ….</b>",
+      "pilihan_jawaban": [
+        "A. menghasilkan barang dan jasa",
+        "B. produksi barang",
+        "C. produksi, distribusi, konsumsi",
+        "D. nilai sebuah produk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Contoh dari perantara khusus adalah….</b>",
+      "pilihan_jawaban": [
+        "A. Agen, eksportir, importir",
+        "B. pembeli",
+        "C. penjual",
+        "D. pabrik"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>kegiatan distribusi dari produsen ke konsumen yang dilakukan melalui pedagang eceran disebut distribusi ….</b>",
+      "pilihan_jawaban": [
+        "A. formal",
+        "B. langsung",
+        "C. semilangsung",
+        "D. tidak langsung"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Piket kelas merupakan kegiatan siswa untuk membersihkan kelas, kegiatan ini termasuk salah satu bentuk proses asosiatif, yaitu ….</b>",
+      "pilihan_jawaban": [
+        "A. Kontravensi",
+        "B. Kerja sama",
+        "C. Kompromi",
+        "D. asimilasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Salah satu bentuk hubungan sosial yang membuat hubungan sosial antara dua pihak atau lebih merenggang adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. adjudikasi",
+        "B. asimilasi",
+        "C. konsiliasi",
+        "D. kontravensi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Interaksi sosial adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. hubungan timbal balik antara dua orang atau lebih",
+        "B. hubungan mausia denga alam",
+        "C. hubungan manusia dengan  hewan",
+        "D. hubungan manusia dengan alam dan hewan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Dalam Bahasa inggris sejarah disebut ….</b>",
+      "pilihan_jawaban": [
+        "A. Syajaratun",
+        "B. History",
+        "C. Istoria",
+        "D. geschichte"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Keyakinan suatu masyarakat agraris terutama petani pada keberadaan Dewi Sri yang dianggap sebagai dewi kesuburan merupakan bagian dari cerita rakyat, yakni….</b>",
+      "pilihan_jawaban": [
+        "A. Mite",
+        "B. Fable",
+        "C. Hikayat",
+        "D. dongeng"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Dalam penulisan sejarah, sumber sejarah merupakan hal penting untuk merekonstruksikan sebuah peristiwa sejarah. Berikut ini yang termasuk sumber lisan sejarah adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. artefak",
+        "B. surat kabar",
+        "C. cerita rakyat",
+        "D. naskah perjanjian"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Tiga bentuk cerita rakyat, yaitu ….</b>",
+      "pilihan_jawaban": [
+        "A. Mite, legenda, dan dongeng",
+        "B. mitos, dongeng, dan khayalan",
+        "C. khayalan, legenda dan mite",
+        "D. dongeng, khayalan dan mite"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Masa praaksara disebut juga dengan dengan masa ….</b>",
+      "pilihan_jawaban": [
+        "A. manusia belum mengenal tulisan",
+        "B. manusia sudah mengenal huruf dan angka",
+        "C. manusia berpindah- pindah tempat tinggal",
+        "D. manusia mulai hidup menetap"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Menurut teori geologi, proses perkembangan bumi terjadi dalam empat tahap, yaitu ….</b>",
+      "pilihan_jawaban": [
+        "A. arkeozoikum, paleozoikum, mesozoikum, holosen",
+        "B. arkeozoikum, eosen, paleozoikum, mesozoikum",
+        "C. arkeozoikum, paleozoikum, mesozoikum, holosen",
+        "D. arkeozoikum, paleozoikum, mesozoikum, neozoikum"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Tanda-tanda kemunculan manusia purba pertama kali baru muncul pada masa ….</b>",
+      "pilihan_jawaban": [
+        "A. Paleosen",
+        "B. Pleistosen",
+        "C. Eosin",
+        "D. Holosen"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Peristiwa alam yang dapat menyebabkan pencemaran udara adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. Pembakaran sampah",
+        "B. Letusan gunung api",
+        "C. Asap pabrik",
+        "D. Asap kendaraan bermotor"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Pencemaran udara adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. zat polutan",
+        "B. hydrogen sulfida",
+        "C. tercemarnya lapisan udara di bumi oleh zat-zat pencemar berbahaya",
+        "D. senyawa nitrogen"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Sumber-sumber pencemaran air antara lain ….</b>",
+      "pilihan_jawaban": [
+        "A. limbah industri, limbah pertanian, limbah rumah tangga",
+        "B. asap kendaraan bermotor, penyebaran serbuk sari, limbah rumah tangga",
+        "C. pembakaran hutan, limbah pembuangan industri",
+        "D. pembakaran lahan, limbah rumah tangga, pestisida"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Manfaat melestarikan tanah adalah  ….</b>",
+      "pilihan_jawaban": [
+        "A. mencegah erosi, longsor, dan banjir",
+        "B. tidak melakukan penebangan hutan secara liar",
+        "C. memanfaatkan tanah sesuai dengan fungsinya",
+        "D. menggunakan pupuk dan pertisida secara bijak"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Asimilasi adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. proses perpaduan dua kebudayaan",
+        "B. proses penyebaran unsur-unsur kebudayaan dan sejarah kesluruh dunia",
+        "C. proses memperbaharui pemanfaatan sumber-sumber alam",
+        "D. proses panjang sejak seorang dilahirkan sampai hampir meninggal"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Perubahan sosial adalah perubahan yang terjadi pada lembaga kemasyarakatan di dalam suatu masyarakat yang berpengaruh pada sistem sosial, termasuk didalamnya nilai sikap dan pola perilaku di antara kelompok masyarakat. Penjelasan ini dikemukan oleh ….</b>",
+      "pilihan_jawaban": [
+        "A. Jhon L. Gilin",
+        "B. Auguste Comte",
+        "C. Selo Seomardjan",
+        "D. Soerjono Soekanto"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Dalam konteks kebudayaan tradisi tumpeng merupakan wujud  ….</b>",
+      "pilihan_jawaban": [
+        "A. difusi",
+        "B. asimilasi",
+        "C. akulturasi",
+        "D. inkulturasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Hidup berpindah-pindah disebut juga ….</b>",
+      "pilihan_jawaban": [
+        "A. nomaden",
+        "B. praaksara",
+        "C. manusia purba",
+        "D. homo erectus"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Manusia pertama yang hidup pada masa berburu adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. homo wajakensis",
+        "B. meganthropus",
+        "C. homo soloensis",
+        "D. phitecanthropus"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Masa yang dianggap sebagai akhir dari masa prasejarah adalah masa ….</b>",
+      "pilihan_jawaban": [
+        "A. berburu dan mengumpulkan makanan tingkat sederhana",
+        "B. berburu dan mengumpulkan makanan tingkat lanjut",
+        "C. bercocok tanam",
+        "D. perundagian"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Manusia praaksara sudah mengenal tradisi jual beli melalui sistem barter. Pada masa  perundagian, kegiatan barter dapat menjangkau wilayah yang luas dengan adanya bantuan ….</b>",
+      "pilihan_jawaban": [
+        "A. gerabah",
+        "B. uang logam",
+        "C. perahu bercandik",
+        "D. kapal uang"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Susilo lebih suka menggunakan kendaraan umum untuk pergi kesekolah. Dalam konteks pelestarian lingkungan, hal yang dilakukan Susilo bisa bermanfaat untuk ….</b>",
+      "pilihan_jawaban": [
+        "A. mencegah terjadinya kecelakaan lalu lintas",
+        "B. mengurangi polusi udara dan kendaraan",
+        "C. mencegah terjadinya kepadatan penduduk",
+        "D. mematikan virus yang berterbangan diudara"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Pelestarian sumber daya udara harus kita biasakan dalam kehidupan sehari-hari. Contoh   kegiatan yang dapat kita lakukan adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. menanam tanaman dipekarangan rumah",
+        "B. menggunakan pembasmi hama dari zat kimia",
+        "C. menggunakan lampu taman yang berwarna-warni",
+        "D. membakar sampah agar pekarangan bersih"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Zat-zat pencemar udara disebut juga polutan dapat berupa ….</b>",
+      "pilihan_jawaban": [
+        "A. sinar ultraviolet",
+        "B. lapisan ozon",
+        "C. zat gas, zat cair, zat padat",
+        "D. zat gas, lapisan ozon"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Pencemaran tanah akan berdampak pada ….</b>",
+      "pilihan_jawaban": [
+        "A. kerusakan ekosisem, kerusakan lingkungan dan kerugian ekologi",
+        "B. kerusakan hutan, kerusakan lapisan ozon",
+        "C. kerusakan lapisan ozon, kerugian ekologi",
+        "D. kerusakan lingkungan dan kerusakan hutan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Berikut yang bukan karakteristik pembangunan berkelanjutan adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. menghargai keberagaman hayati",
+        "B. menerapkan pembangunan jangka pendek",
+        "C. menjamin pemerataan dan keadilan",
+        "D. menggunakan pendekatan integratif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Salah satu tujuan pembangunan berkelanjutan dalam upaya mencapai pertumbuhan ekonomi berkualitas adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. kehidupan yang sehat dan sejahtera",
+        "B. air bersih dan sanitasi yang layak",
+        "C. energi bersih dan terjangkau",
+        "D. pendidikan berkualitas"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Berikut yang tidak termasuk dalam pilar tujuan pembangunan berkelanjutan adalah pilar pembangunan ….</b>",
+      "pilihan_jawaban": [
+        "A. sosial",
+        "B. politik",
+        "C. hukum",
+        "D. ekonomi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Dilihat dari beragamnya budaya yang ada di Indonesia, masyarakat Indonesia termasuk masyarakat ….</b>",
+      "pilihan_jawaban": [
+        "A. multikultural",
+        "B. industrialis",
+        "C. maritime",
+        "D. agraris"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Tujuan pembangunan berkelanjutan yang termasuk dalam pilar pembagunan lingkungan adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. perdamaian, keadilan, dan institusi yang kuat",
+        "B. kehidupan yang sehat dan sejahtera",
+        "C. air bersih dan sanitasi yang layak",
+        "D. energi bersih dan terjangkau"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Pada masa berburu dan mengumpulkan makanan tingkat lanjut, yang menjadi tempat hunian manusia praaksara adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. tedeng dari daun-daunan",
+        "B. gua-gua",
+        "C. perkampungan",
+        "D. kota-kota kecil"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Di Indonesia, khususnya di pulau jawa, banyak ditemukan fosil-fosil manusia praaksara. Berikut yang bukan fosil manusia praaksara yang ditemukan di wilayah Indonesia adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. megantropus paloejavanicus",
+        "B. pithecanthropus erectus",
+        "C. homo neanderthalensis",
+        "D. homo sapies"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Masalah pokok ekonomi ada 3 yaitu ….</b>",
+      "pilihan_jawaban": [
+        "A. apa barang yang akan diproduksi ?,  bagaimana cara memproduksinya ?, untuk siapa barang diproduksi ?",
+        "B. bagaimana menentukan harga pasar ?",
+        "C. faktor apa saja yang mempengaruhi konsumsi ?",
+        "D. bagaimana menentukan harga pasar ?"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Tujuan pembangunan berkelanjutan memiliki …. Poin</b>",
+      "pilihan_jawaban": [
+        "A. 13 poin",
+        "B. 18 poin",
+        "C. 17 poin",
+        "D. 10 poin"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Masa perundagian disebut juga masa ….</b>",
+      "pilihan_jawaban": [
+        "A. masa bercocok tanam",
+        "B. masa berburu",
+        "C. zaman logam",
+        "D. masa meramu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Masa berburu dan mengumpulkan makanan tingkat sederhana alat yang digunakan yaitu ….</b>",
+      "pilihan_jawaban": [
+        "A. batu dan kayu",
+        "B. tombak dan anak panah",
+        "C. kapak gemgam",
+        "D. pisau"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Undang-undang yang mengatur tentang perlindungan dan pengelolaan lingkungan hidup adalah ….</b>",
+      "pilihan_jawaban": [
+        "A. Undang-undang no 30 Tahun 2009",
+        "B. Undang-undang no 32 tahun 2009",
+        "C. Undang-undang no 31 tahun 2009",
+        "D. Undang-undang no 29 tahun 2009"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
