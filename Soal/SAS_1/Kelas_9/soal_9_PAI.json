@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Pendidikan Agama Islam dan Budi Pekerti (PAI) - Kelas IX",
+    "jenis_ujian": "SAS",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Beriman kepada Hari Akhir merupakan rukun iman yang ke-....</b>",
+      "pilihan_jawaban": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 6"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Setelah manusia dibangkitkan dari alam kubur, mereka akan dikumpulkan di suatu tempat yang disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Padang Arafah",
+        "B. Padang Mahsyar",
+        "C. Gua Hira",
+        "D. Baitullah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Hari ketika amal perbuatan manusia diperhitungkan disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Yaumul Ba'ats",
+        "B. Yaumul Mahsyar",
+        "C. Yaumul Hisab",
+        "D. Yaumul Jumu'ah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Jembatan yang harus dilewati manusia setelah proses perhitungan amal disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Mizan",
+        "B. Titian Shirath",
+        "C. Barzakh",
+        "D. Mahsyar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Dalam peristiwa hisab nanti, yang akan bersaksi atas amal-amal yang dilakukan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Malaikat",
+        "B. Anggota tubuh",
+        "C. Kerabat terdekat",
+        "D. Tidak perlu saksi karena Allah mengetahui segalanya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Beriman kepada hari akhir mendorong seorang Muslim untuk ....</b>",
+      "pilihan_jawaban": [
+        "A. Bersedih",
+        "B. Bergembira",
+        "C. Melakukan evaluasi diri",
+        "D. Bertobat pada akhir usia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Pada hari akhir, setiap manusia akan menerima balasan sesuai dengan ....</b>",
+      "pilihan_jawaban": [
+        "A. Kekayaannya",
+        "B. Kedudukannya",
+        "C. Amal perbuatannya",
+        "D. Keturunannya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Orang yang beriman kepada hari akhir akan selalu ....</b>",
+      "pilihan_jawaban": [
+        "A. Berbuat maksiat",
+        "B. Menghindari perbuatan baik",
+        "C. Berhati-hati dalam bertindak",
+        "D. Mengutamakan kesenangan dunia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Berikut ini yang termasuk tanda-tanda kiamat besar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Banyak orang berlomba-lomba membangun gedung tinggi",
+        "B. Matahari terbit dari arah barat",
+        "C. Banyak terjadi perdagangan",
+        "D. Meluasnya kebodohan dan berkurangnya ilmu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Hari akhir adalah hari ketika ....</b>",
+      "pilihan_jawaban": [
+        "A. Manusia dilahirkan kembali ke dunia",
+        "B. Alam semesta dan seluruh kehidupan dunia berakhir",
+        "C. Semua manusia menjadi kaya",
+        "D. Bumi menjadi tempat tinggal yang lebih baik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Pada hari akhir semua amal perbuatan manusia akan ....</b>",
+      "pilihan_jawaban": [
+        "A. Dilupakan",
+        "B. Dihapuskan",
+        "C. Dipertanggungjawabkan",
+        "D. Disembunyikan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Salah satu tanda orang yang beriman kepada hari akhir adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Senang berbuat dosa",
+        "B. Rajin melakukan amal kebajikan",
+        "C. Tidak peduli kepada sesama",
+        "D. Selalu mengutamakan kesenangan dunia"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Alat yang digunakan untuk menyembelih hewan sesuai dengan adabnya adalah alat yang ....</b>",
+      "pilihan_jawaban": [
+        "A. Mahal",
+        "B. Berkualitas",
+        "C. Tajam",
+        "D. Tumpul"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Perhatikan potongan ayat berikut!<br>فَصَلِّ لِرَبِّكَ وَانْحَرْ<br><br><b>Ayat tersebut adalah perintah untuk ....</b>",
+      "pilihan_jawaban": [
+        "A. Berkurban",
+        "B. Akikah",
+        "C. Membaca bismillah ketika berkurban",
+        "D. Menajamkan alat untuk berkurban"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Berikut adalah waktu yang dianjurkan untuk berkurban, <u>kecuali</u> ....</b>",
+      "pilihan_jawaban": [
+        "A. Tanggal 11, 12, dan 13 Dzulhijah",
+        "B. Setelah terbit matahari pada hari raya kurban",
+        "C. Sebelum terbit matahari pada hari raya kurban",
+        "D. Usai pelaksanaan salat dan khutbah Idul Adha"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Jenis dan syarat hewan yang boleh dikurbankan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Ayam dan itik yang sehat",
+        "B. Kambing yang berumur kurang dari 6 bulan",
+        "C. Sapi yang telah berumur minimal 2 tahun",
+        "D. Unta yang telah berumur minimal 2 tahun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Berdasarkan pandangan mayoritas ulama (<i>jumhur</i>), hukum melaksanakan ibadah kurban bagi umat Islam yang mampu adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Fardhu kifayah bagi satu wilayah perkampungan",
+        "B. Sunnah muakkadah (sangat dianjurkan)",
+        "C. Mubah mutlak tanpa keutamaan",
+        "D. Fardhu 'ain wajib bagi setiap individu muslim"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Akikah dilakukan sebagai bentuk ....</b>",
+      "pilihan_jawaban": [
+        "A. Syukur atas kelahiran anak",
+        "B. Kewajiban mutlak bagi ayah",
+        "C. Hadiah bagi sang anak",
+        "D. Sedekah biasa kepada tetangga"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Hukum melaksanakan akikah adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Wajib bagi ayah yang mampu",
+        "B. Sunnah muakkadah bagi orang tua yang mampu",
+        "C. Sunnah muakkadah bagi anak jika sudah mampu",
+        "D. Wajib bagi setiap orang tua"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Ketentuan maksimal jumlah orang yang dapat berpatungan untuk satu ekor sapi atau kerbau dalam ibadah kurban adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Tidak terbatas",
+        "B. 7 orang",
+        "C. 5 orang",
+        "D. 10 orang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Pengertian akikah secara bahasa (etimologi) adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Sedekah daging kepada fakir miskin",
+        "B. Perayaan hari lahir anak",
+        "C. Memotong atau rambut bayi yang baru lahir",
+        "D. Penyembelihan hewan ternak"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Jumlah kambing atau domba yang disunnahkan untuk akikah kelahiran anak laki-laki adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. 1 ekor",
+        "B. 4 ekor",
+        "C. 2 ekor",
+        "D. 3 ekor"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Waktu yang paling utama (<i>afdal</i>) untuk melaksanakan ibadah akikah bagi bayi yang baru lahir adalah pada ....</b>",
+      "pilihan_jawaban": [
+        "A. Saat anak sudah baligh",
+        "B. Hari ke-3",
+        "C. Hari ke-40",
+        "D. Hari ke-7"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Salah satu syarat sah hewan yang digunakan untuk kurban maupun akikah adalah bebas dari cacat.<br><br><b>Hewan yang cacatnya dikategorikan <u>tidak sah</u> untuk kurban adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Hewan yang berbulu agak kotor karena lumpur",
+        "B. Hewan yang telinganya sedikit bertakik secara alami",
+        "C. Hewan yang bertanduk patah sebagian kecil",
+        "D. Hewan yang pincang nyata dan jelas"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Ibadah kurban dilaksanakan pada waktu ....</b>",
+      "pilihan_jawaban": [
+        "A. Bulan Ramadan",
+        "B. Bulan Muharam",
+        "C. Hari raya Idul Adha dan hari Tasyrik",
+        "D. Setiap hari Jumat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Perhatikan terjemahan ayat berikut:<br><i>\"Wahai orang-orang yang beriman, bertakwalah kamu kepada Allah dan ucapkanlah perkataan yang ....\"</i> (QS. Al-Ahzab [33]: 70)<br><br><b>Kata yang tepat untuk melengkapi terjemahan ayat tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Indah",
+        "B. Lembut",
+        "C. Benar",
+        "D. Jelas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Salah satu ciri orang munafik adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Jika berutang ia membayar tepat waktu",
+        "B. Jika berbicara ia berbohong",
+        "C. Selalu menghormati orang tua dan guru",
+        "D. Tidak pernah melakukan penipuan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Uwais Al-Qarni dimuliakan oleh Rasulullah saw. dan Umar bin Khattab r.a. karena ....</b>",
+      "pilihan_jawaban": [
+        "A. Berasal dari Murad (Yaman)",
+        "B. Sabar dengan penyakit kusta",
+        "C. Memberikan bantuan makanan kepada Umar bin Khattab",
+        "D. Sangat berbakti kepada ibunya"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Perhatikan potongan hadis berikut:<br><i>\"Rida Allah ada pada rida .... dan murka Allah ada pada murka ....\"</i> (HR. Baihaqi, <i>Syu'abul Iman</i>)<br><br><b>Kata yang tepat untuk melengkapi hadis tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Nabi Muhammad",
+        "B. Rasul-Nya",
+        "C. Orang tua",
+        "D. Ulama"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Perhatikan terjemahan ayat berikut:<br><i>\"Maka sekali-kali janganlah kamu mengatakan kepada keduanya perkataan 'ah' dan janganlah kamu membentak mereka dan ucapkanlah kepada mereka ....\"</i> (QS. Al-Isra' [17]: 23)<br><br><b>Lanjutan terjemahan ayat yang tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Perkataan yang jelas",
+        "B. Perkataan yang dipahami",
+        "C. Perkataan yang menyenangkan",
+        "D. Perkataan yang mulia"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Amal yang paling dicintai Allah setelah salat tepat waktu adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Jihad",
+        "B. Birrul walidain",
+        "C. Sedekah",
+        "D. Puasa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Mengapa orang tua yang sudah lanjut usia disebutkan secara khusus dalam QS. Al-Isra' [17]: 23?</b>",
+      "pilihan_jawaban": [
+        "A. Karena mereka sudah tidak berguna lagi",
+        "B. Karena pada masa itulah ujian kesabaran anak paling berat",
+        "C. Karena mereka tidak membutuhkan bantuan anak",
+        "D. Hanya sebagai tambahan informasi dalam ayat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Berikut ini adalah contoh perilaku malu yang terpuji, <u>kecuali</u> ....</b>",
+      "pilihan_jawaban": [
+        "A. Malu membuang sampah tidak pada tempatnya",
+        "B. Malu membuka aurat di hadapan orang lain",
+        "C. Malu melaksanakan salat berjamaah di saf pertama",
+        "D. Malu tidak mengerjakan tugas sekolah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Berikut ini adalah hikmah dari sifat malu, <u>kecuali</u> ....</b>",
+      "pilihan_jawaban": [
+        "A. Benteng dari perbuatan dosa",
+        "B. Tanda hati yang hidup",
+        "C. Penjaga kehormatan diri",
+        "D. Dibenci oleh orang lain"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Perhatikan terjemahan ayat berikut:<br><i>\"Dan (ingatlah) ketika Kami mengambil janji dari Bani Israil, 'Janganlah kamu menyembah selain Allah, dan berbuat baiklah kepada kedua orang tua, kerabat, anak-anak yatim, dan orang-orang miskin. Dan ucapkanlah perkataan yang .... kepada manusia.'\"</i> (QS. Al-Baqarah [2]: 83)<br><br><b>Kata yang tepat untuk melengkapi terjemahan ayat tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Kotor",
+        "B. Kasar",
+        "C. Baik",
+        "D. Keras"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Kata <i>al-haya'</i> (malu) berasal dari kata <i>al-hayat</i> yang berarti ....</b>",
+      "pilihan_jawaban": [
+        "A. Kehidupan",
+        "B. Kematian",
+        "C. Kebangkitan",
+        "D. Keburukan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Perhatikan terjemahan potongan ayat berikut:<br><i>\"Perbuatlah apa yang kamu kehendaki; sungguh, Dia Maha Melihat apa yang kamu kerjakan.\"</i><br><br><b>Terjemahan ayat tersebut terdapat dalam surah ....</b>",
+      "pilihan_jawaban": [
+        "A. QS. Al-Baqarah [2]: 282",
+        "B. QS. Fussilat [41]: 40",
+        "C. QS. Ali 'Imran [3]: 32",
+        "D. QS. Asy-Syu'ara' [26]: 82"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Perhatikan terjemahan hadis berikut:<br><i>\"Malu adalah bagian dari iman, dan iman tempatnya di surga; sedangkan perkataan kotor bagian dari kekasaran, dan kekasaran tempatnya di neraka.\"</i><br><br><b>Hadis tersebut diriwayatkan oleh ....</b>",
+      "pilihan_jawaban": [
+        "A. HR. Tirmidzi",
+        "B. HR. Muslim",
+        "C. HR. Bukhari",
+        "D. HR. Abu Dawud"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Sifat atau karakter batin yang ada di dalam jiwa, bersumber dari Al-Qur'an dan Sunnah, serta bersifat universal dan permanen disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Adab",
+        "B. Akhlak",
+        "C. Sopan santun",
+        "D. Tata krama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Hubungan antara sifat malu dan iman menurut hadis riwayat Al-Hakim adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Tidak ada hubungannya sama sekali",
+        "B. Keduanya selalu beriringan; apabila dicabut salah satunya, maka yang lain akan ikut tercabut",
+        "C. Sifat malu lebih penting daripada keimanan",
+        "D. Iman tetap dapat sempurna tanpa adanya sifat malu"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
