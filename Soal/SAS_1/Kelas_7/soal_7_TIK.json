@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Informatika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Pernyataan yang tidak benar mengenai berpikir komputasional adalah . . .</b>",
+      "pilihan_jawaban": [
+        "A. Melatih komputer agar bekerja secepat komputer.",
+        "B. Memecah masalah kompleks menjadi lebih sederhana.",
+        "C. Membuang informasi yang tidak penting.",
+        "D. Menyusun penyelesaian dengan langkah-langkah yang logis dan sesuai aturan."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Proses berikut yang merupakan proses dekomposisi adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Membagi perangkat komputer ke dalam beberapa komponen",
+        "B. Melihat kesamaan urutan angka-angka",
+        "C. Menguraikan sifat-sifat bola",
+        "D. Membuat langkah-langkah untuk menyelesaikan persamaan elastisitas pantulan bola"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Pernyataan berikut yang sesuai dengan abstraksi adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Fokus pada informasi yang penting.",
+        "B. Mencari kesamaan bentuk benda.",
+        "C. Memecah/membagi komponen mobil dalam beberapa bagian.",
+        "D. Menyusun langkah-langkah yang efisien."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Seorang dokter membaca hasil rontgen paru-paru seorang pasien. Kemudian dokter membandingkan hasil rontgen tersebut dengan milik pasien sebelumnya. Tindakan tersebut dapat dikategorikan sebagai proses . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Abstraksi",
+        "B. Algoritma",
+        "C. Dekomposisi",
+        "D. Pengenalan pola"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Seorang teknisi bengkel ingin memperbaiki AC mobil yang rusak. Berdasarkan penjelasan dari pemilik mobil didapatkan beberapa informasi sebagai berikut.<br><br>(1) Pengguna menggunakan mobil tersebut untuk melakukan perjalanan ke Bali tiga hari yang lalu.<br>(2) Udara yang dihembuskan AC mobil menjadi panas ketika sedang digunakan.<br>(3) Hembusan udara AC mobil menjadi panas di KM 101.<br>(4) Ban mobil baru saja karena mengalami pecah ban.<br>(5) Oli mesin mobil tersebut baru diganti dua hari yang lalu.<br><br><b>Informasi yang tidak dapat diabaikan oleh teknisi tersebut adalah informasi nomor. . . .</b>",
+      "pilihan_jawaban": [
+        "A. (2)",
+        "B. (2) dan (3)",
+        "C. (2) dan (5)",
+        "D. (3), (4), dan (5)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Algoritma pencarian Google dapat menentukan hasil yang paling relevan dengan cara . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Diurut berdasarkan alfabet",
+        "B. Menggunakan popularitas situs web",
+        "C. Menggunakan konteks pencarian dan relevansi kata kunci",
+        "D. Diurut berdasarkan tanggal publikasi situs web"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Tujuan utama penggunaan teknologi Natural Language Processing (NLP) dalam mesin pencari adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Mengoptimalkan iklan yang ditampilkan",
+        "B. Menemukan makna dan konteks dari kata kunci pencarian",
+        "C. Mengurangi waktu pencarian",
+        "D. Mengelompokkan situs web berdasarkan kategori"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Alasan Google mengelompokkan halaman web dalam kluster adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Untuk mengurangi jumlah total situs yang diindeks",
+        "B. Untuk menampilkan hasil pencarian dengan lebih cepat",
+        "C. Untuk memberikan variasi informasi yang lebih baik kepada pengguna",
+        "D. Untuk memprioritaskan halaman yang memiliki lebih banyak gambar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Berikut yang merupakan cara Google untuk memastikan kualitas konten yang ditampilkan adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Menampilkan semua situs yang ada tanpa pengecualian",
+        "B. Mengutamakan situs dengan teks yang dihasilkan AI",
+        "C. Menandai situs dengan duplikasi informasi sebagai situs yang tidak berkualitas",
+        "D. Mengutamakan situs yang paling lama beroperasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Definisi atau pengertian algoritma \"freshness\" dalam konteks pencarian Google adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Algoritma yang hanya menampilkan hasil pencarian terbaru",
+        "B. Algoritma yang memperbarui halaman web setiap hari",
+        "C. Algoritma yang mengutamakan informasi yang sedang tren",
+        "D. Algoritma yang menampilkan konten dari situs yang baru dibuat"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Pentingnya Google memahami konteks pencarian pengguna adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Untuk mengurangi biaya pencarian",
+        "B. Untuk memberikan hasil yang lebih sesuai dengan kebutuhan pengguna",
+        "C. Untuk meningkatkan jumlah iklan yang ditampilkan",
+        "D. Untuk menambahkan lebih banyak halaman web ke indeks"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Peran Google My Business dalam meningkatkan penjualan bisnis lokal adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Menyediakan layanan hosting gratis",
+        "B. Meningkatkan visibilitas dan interaksi dengan pelanggan",
+        "C. Mengurangi biaya operasional bisnis",
+        "D. Memberikan analisis pasar secara gratis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Cara Google Ads membantu bisnis dalam penargetan audiens adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Dengan meningkatkan kualitas konten situs",
+        "B. Dengan memberikan fleksibilitas anggaran",
+        "C. Dengan menargetkan audiens yang tepat berdasarkan kata kunci dan lokasi",
+        "D. Dengan meningkatkan kecepatan situs web"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Menampilkan sumber dari gambar yang diambil dari Internet adalah hal yang wajib dilakukan, karena . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Agar tugas terlihat lebih profesional",
+        "B. Untuk menghormati hak cipta dan menghindari plagiarisme",
+        "C. Untuk meningkatkan kualitas tugas",
+        "D. Untuk mempermudah pencarian gambar dikemudian hari"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Berikut ini etika ber-email yang tidak benar adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Rajin melakukan spam",
+        "B. Tidak menggunakan huruf besar",
+        "C. Membuat salam pembuka yang baik",
+        "D. Menggunakan kata-kata yang sopan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Pernyataan berikut yang tepat adalah . . .</b>",
+      "pilihan_jawaban": [
+        "A. Spam merupakan cara memasarkan produk yang sangat jitu, murah, dan berkelas.",
+        "B. Spam akan membuat penerimanya kesulitan memilah email yang penting.",
+        "C. Email berantai harus diteruskan kepada orang lain.",
+        "D. Email berantai bukanlah spam."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Besar file maksimal yang dapat disertakan di email yang diizinkan oleh Google adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. 5 MB",
+        "B. 10 MB",
+        "C. 25 MB",
+        "D. 40 MB"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Tipe file yang dapat disertakan sebagai attachment files adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. .docx dan .zip",
+        "B. .pdf dan gambar",
+        "C. .exe dan .doc",
+        "D. Semua jenis file"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Kapasitas ruang penyimpanan yang diberikan oleh Google Drive bagi pengguna fitur gratis adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Tidak terbatas",
+        "B. 25 GB",
+        "C. 15 GB",
+        "D. 10 GB"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Pernyataan berikut yang bukan merupakan etika ber-email adalah . . .</b>",
+      "pilihan_jawaban": [
+        "A. Sering mengirimkan file-file promosi produk tertentu yang bersifat spam.",
+        "B. Menggunakan tata cara penulisan yang benar.",
+        "C. Sebelum masuk ke inti surat, memberikan salam pembukaan yang santun.",
+        "D. Memilih kalimat-kalimat yang efektif dan santun."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Teknologi email merupakan teknologi berbagi informasi yang cukup cepat. Namun teknologi tersebut juga berpotensi menyebabkan kerugian jika disalahgunakan. Bentuk penyalahgunaan berikut yang merugikan adalah . . .</b>",
+      "pilihan_jawaban": [
+        "A. Seorang sales dari pemasaran digital mengirimkan dokumen promosi secara berantai ke pelanggannya.",
+        "B. Seorang sekretaris mengirimkan dokumen penting dan rahasia ke rekan kerjanya meskipun rekannya tersebut sedang cuti.",
+        "C. Seorang dokter mengirimkan rekam medis pasiennya melalui email terenkripsi untuk menjaga kerahasiaan dokumen.",
+        "D. Seorang wali kelas mengirimkan data hasil ujian peserta didiknya ke orang tuanya masing-masing melalui email resmi sekolah."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Tipe file yang pasti akan memicu respon antivirus secara spontan ketika disertakan ke email adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. .zip",
+        "B. .rar",
+        "C. docx",
+        "D. exe"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Cloud storage gratis OneDrive, menyediakan ruang penyimpanan sebesar . . . .</b>",
+      "pilihan_jawaban": [
+        "A. 25 GB",
+        "B. 15 GB",
+        "C. 10 GB",
+        "D. 5 GB"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Format file gambar yang tidak dapat di-upload ke search engine untuk melakukan pencarian dengan gambar adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. .jpg",
+        "B. .png",
+        "C. .tif",
+        "D. .psd"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Jika kamu ingin melakukan pencarian informasi mengenai film berjudul \"Doraemon Stand by Me\", simbol yang harus digunakan ketika memasukkan kata kunci pencarian adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Tanda plus",
+        "B. Tanda minus",
+        "C. Tanda kutip",
+        "D. Tidak ada"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Ketika melakukan pencarian dengan kata kunci \"Cara membuat robot Line Follower dengan Arduino\", Google juga akan menampilkan \"Langkah-langkah merakit robot Line Follower\". Dukungan teknologi Google yang dapat melakukan hal tersebut adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Freshness algorithm",
+        "B. Machine learning",
+        "C. Computer vision",
+        "D. NLP"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Mesin pencarian berikut yang hanya akan menampilkan hasil dari suatu negara tertentu saja adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Yahoo.co.id",
+        "B. Google.com",
+        "C. bing.com",
+        "D. Gibiru.com"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Kata kunci berikut yang akan dikenali oleh Google sebagai permasalahan dan akan menghasilkan solusi perbaikan adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Laptop berjalan sangat lambat di windows 10.",
+        "B. Jalan menuju Banten",
+        "C. Jalan tol Cipali",
+        "D. Jalan layang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Aplikasi berikut yang menyimpan sebagian memori file web yang telah dibuka ke cache memory adalah . . . .</b>",
+      "pilihan_jawaban": [
+        "A. Outlook",
+        "B. Chrome",
+        "C. Firefox",
+        "D. Opera"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Email singkatan dari…</b>",
+      "pilihan_jawaban": [
+        "A. Electronic mail",
+        "B. Electric mail",
+        "C. Engine mail",
+        "D. Extra mail"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Jaringan yang dapat mencakup sebuah negara disebut dengan…</b>",
+      "pilihan_jawaban": [
+        "A. LAN",
+        "B. WAN",
+        "C. MAN",
+        "D. Internet"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>5  GB =.........MB</b>",
+      "pilihan_jawaban": [
+        "A. 5120 MB",
+        "B. 4096 MB",
+        "C. 5000 MB",
+        "D. 5125 MB"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Apa yang dimaksud dengan ISP (Internet Service Provider)...</b>",
+      "pilihan_jawaban": [
+        "A. Perangkat keras yang digunakan untuk memperkuat sinyal Wi-Fi di dalam rumah",
+        "B. Perusahaan atau badan usaha yang menyediakan jasa layanan sambungan internet kepada konsumen",
+        "C. Protokol keamanan yang digunakan untuk mengenkripsi data di halaman web",
+        "D. Software peramban (browser) yang digunakan untuk menjelajahi situs web"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Internet singkatan dari…</b>",
+      "pilihan_jawaban": [
+        "A. Internet network",
+        "B. Interconnected networking",
+        "C. Intern network",
+        "D. Internal network"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Jaringan komputer pertama yang menjadi cikal bakal internet adalah…</b>",
+      "pilihan_jawaban": [
+        "A. ENIAC",
+        "B. ARPANET",
+        "C. NSFNET",
+        "D. WWW"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Layanan penyimpanan data berbasis internet yang memungkinkan pengguna menyimpan file secara online dan membagikannya ke orang lain yaitu…</b>",
+      "pilihan_jawaban": [
+        "A. Cloud storage",
+        "B. Harddisk",
+        "C. Memori",
+        "D. Flashdisk"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Fokus pada informasi yang penting merupakan contoh proses…</b>",
+      "pilihan_jawaban": [
+        "A. Dekomposisi",
+        "B. Abstraksi",
+        "C. Pengenalan pola",
+        "D. Algoritma"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Perangkat lunak yang digunakan untuk membuat data yang sebagian besar isinya angka adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Microsoft Excel",
+        "B. Microsoft Word",
+        "C. PHP",
+        "D. OneDrive"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Jika kamu mempuyai rumus =2^2*5+4-2 nilai yang dihasilkan adalah…</b>",
+      "pilihan_jawaban": [
+        "A. 20",
+        "B. 22",
+        "C. 40",
+        "D. 24"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Pak Budi ingin menghitung luas lahan kosong miliknya yang berbentuk persegi panjang untuk membuat sertifikat tanah. Dari data-data berikut, manakah yang tidak relevan dalam proses perhitungan luas tanah tersebut?</b>",
+      "pilihan_jawaban": [
+        "A. Ukuran sisi terpanjang lahan",
+        "B. Ukuran sisi terpendek lahan",
+        "C. Jenis tanaman yang tumbuh di atas lahan",
+        "D. Konversi satuan dari sentimeter ke meter persegi"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
