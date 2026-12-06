@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Tarjim",
+    "jenis_ujian": "PAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Surah An-Nazi'at merupakan surah ke-79 dalam Al-Qur'an dan termasuk golongan surah Makkiyah. Arti dari kata An-Nazi'at adalah ...",
+      "pilihan_jawaban": [
+        "a. Malaikat yang mencabut dengan keras",
+        "b. Malaikat yang membagi-bagi urusan",
+        "c. Hari kiamat yang mengguncangkan",
+        "d. Jiwa-jiwa yang tenang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan bunyi ayat berikut:</span>\n<bdi>وَالنّٰزِعٰتِ غَرْقًاۙ</bdi>\n<span dir=\"ltr\">Lanjutan dari ayat di atas (ayat ke-2) adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. وَالسّٰبِحٰتِ سَبْحًاۙ",
+        "b. وَالنّٰشِطٰتِ نَشْطًاۙ",
+        "c. فَالسّٰبِقٰتِ سَبْقًاۙ",
+        "d. فَالْمُدَبِّرٰتِ اَمْرًاۘ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti dari ayat ke-2 Surah An-Nazi'at (<bdi>وَالنّٰشِطٰتِ نَشْطًاۙ</bdi>) adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Demi (malaikat) yang mencabut (nyawa) dengan keras",
+        "b. Demi (malaikat) yang mencabut (nyawa) dengan lemah lembut",
+        "c. Demi (malaikat) yang turun dari langit dengan cepat",
+        "d. Demi (malaikat) yang mendahului dengan kencang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Pada ayat 1 hingga 5 Surah An-Nazi'at, Allah Swt. bersumpah dengan menggunakan sifat-sifat dari ...",
+      "pilihan_jawaban": [
+        "a. Benda-benda langit",
+        "b. Waktu-waktu salat",
+        "c. Para malaikat",
+        "d. Para nabi dan rasul"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Malaikat yang mencabut nyawa orang-orang beriman dengan lemah lembut dan penuh kasih sayang dijelaskan dalam Surah An-Nazi'at ayat ke-...",
+      "pilihan_jawaban": [
+        "a. 1",
+        "b. 2",
+        "c. 3",
+        "d. 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan ayat ke-5 Surah An-Nazi'at berikut:</span>\n<bdi>فَالْمُدَبِّرٰتِ اَمْرًاۘ</bdi>\n<span dir=\"ltr\">Makna dari ayat tersebut adalah demi (malaikat) yang ...</span>",
+      "pilihan_jawaban": [
+        "a. Mengatur urusan (dunia)",
+        "b. Mencatat amal perbuatan",
+        "c. Meniup sangkakala",
+        "d. Menjaga pintu surga"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan ayat ke-6 Surah An-Nazi'at berikut:</span>\n<bdi>يَوْمَ تَرْجُفُ الرَّاجِفَةُۙ</bdi>\n<span dir=\"ltr\">Kata Ar-Rajifah pada ayat tersebut maksudnya adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Tiupan sangkakala pertama yang mengguncangkan alam",
+        "b. Tiupan sangkakala kedua yang membangkitkan manusia",
+        "c. Suara gemuruh petir di hari pembalasan",
+        "d. Hancurnya gunung-gunung seperti bulu yang dihamburkan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<span dir=\"ltr\">Lanjutan dari ayat <bdi>يَوْمَ تَرْجُفُ الرَّاجِفَةُۙ</bdi> (ayat ke-7) adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. قُلُوْبٌ يَّوْمَىِٕذٍ وَّاجِفَةٌۙ",
+        "b. اَبْصَارُهَا خَاشِعَةٌ ۘ",
+        "c. تَتْبَعُهَا الرَّادِفَةُ ۗ",
+        "d. يَقُوْلُوْنَ ءَاِنَّا لَمَرْدُوْدُوْنَ فِى الْحَافِرَةِۗ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Kata Ar-Radifah pada ayat ke-7 Surah An-Nazi'at merujuk pada peristiwa ...",
+      "pilihan_jawaban": [
+        "a. Terbelahnya langit menjadi tujuh bagian",
+        "b. Tiupan sangkakala kedua yang mengiringi tiupan pertama",
+        "c. Dikumpulkannya seluruh makhluk di Padang Mahsyar",
+        "d. Ditimbangnya amal kebaikan dan keburukan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bagaimana keadaan hati manusia pada hari terjadinya tiupan sangkakala sebagaimana dijelaskan dalam ayat ke-8 (<bdi>قُلُوْبٌ يَّوْمَىِٕذٍ وَّاجِفَةٌۙ</bdi>)?</span>",
+      "pilihan_jawaban": [
+        "a. Hati manusia merasa sangat gembira",
+        "b. Hati manusia berada dalam ketenangan",
+        "c. Hati manusia merasa sangat takut dan berdebar-debar",
+        "d. Hati manusia menjadi keras membatu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti dari potongan ayat <bdi>اَبْصَارُهَا خَاشِعَةٌ</bdi> (Surah An-Nazi'at ayat 9) adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Pandangannya tunduk",
+        "b. Wajahnya berseri-seri",
+        "c. Tangannya terbelenggu",
+        "d. Kakinya gemetar hebat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Orang-orang kafir mengingkari hari kebangkitan dengan bertanya secara mengejek, \"Apakah kita benar-benar akan dikembalikan kepada kehidupan yang semula?\" Pernyataan ini terdapat dalam Surah An-Nazi'at ayat ke-...",
+      "pilihan_jawaban": [
+        "a. 8",
+        "b. 9",
+        "c. 10",
+        "d. 11"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan ayat ke-11 Surah An-Nazi'at berikut:</span>\n<bdi>ءَاِذَا كُنَّا عِظَامًا نَّخِرَةً ۗ</bdi>\n<span dir=\"ltr\">Arti dari kata 'Izaman nakhirah adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Tanah yang kering kerontang",
+        "b. Tulang-belulang yang telah hancur/lapuk",
+        "c. Debu yang beterbangan di udara",
+        "d. Jasad yang terkubur di dalam bumi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Apa perkataan kaum kafir ketika mendengar berita tentang kebangkitan setelah mati menurut ayat ke-12 Surah An-Nazi'at?",
+      "pilihan_jawaban": [
+        "a. \"Itu adalah berita yang benar adanya.\"",
+        "b. \"Kami tidak pernah mendengar hal semacam ini.\"",
+        "c. \"Kalau demikian, itu adalah suatu pengembalian yang merugikan.\"",
+        "d. \"Siapakah yang mampu menghidupkan tulang yang sudah hancur?\""
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan ayat ke-13 Surah An-Nazi'at berikut:</span>\n<bdi>فَاِنَّمَا هِيَ زَجْرَةٌ وَّاحِدَةٌۙ</bdi>\n<span dir=\"ltr\">Ayat tersebut menjelaskan bahwa proses kebangkitan seluruh manusia di hari kiamat bagi Allah Swt. hanyalah dengan ...</span>",
+      "pilihan_jawaban": [
+        "a. Satu kali tiupan/teriakan saja",
+        "b. Proses penciptaan ulang yang lama",
+        "c. Bantuan seluruh malaikat langit",
+        "d. Turunnya hujan dari langit selama 40 hari"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<span dir=\"ltr\">Terjemahan yang tepat untuk Surah An-Nazi'at ayat ke-14 (<bdi>فَاِذَا هُمْ بِالسَّاهِرَةِۗ</bdi>) adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Maka seketika itu mereka hidup kembali di bumi (yang baru)",
+        "b. Maka seketika itu mereka dimasukkan ke dalam neraka",
+        "c. Maka seketika itu mereka menyesali perbuatannya",
+        "d. Maka seketika itu mereka terdiam seribu bahasa"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Kata As-Sahirah pada ayat ke-14 Surah An-Nazi'at memiliki arti ...",
+      "pilihan_jawaban": [
+        "a. Dasar lautan yang dalam",
+        "b. Permukaan bumi / Padang Mahsyar",
+        "c. Puncak gunung yang tinggi",
+        "d. Langit yang berlapis-lapis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Mulai ayat ke-15 Surah An-Nazi'at, Allah Swt. mengalihkan pembicaraan untuk menghibur Nabi Muhammad saw. dengan menceritakan kisah seorang nabi terdahulu, yaitu Nabi ...",
+      "pilihan_jawaban": [
+        "a. Ibrahim a.s.",
+        "b. Nuh a.s.",
+        "c. Musa a.s.",
+        "d. Isa a.s."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Bunyi ayat ke-15 Surah An-Nazi'at adalah ...",
+      "pilihan_jawaban": [
+        "a. هَلْ اَتٰىكَ حَدِيْثُ مُوْسٰىۘ",
+        "b. اِذْ نَادٰىهُ رَبُّهٗ بِالْوَادِ الْمُقَدَّسِ طُوًىۚ",
+        "c. اِذْهَبْ اِلٰى فِرْعَوْنَ اِنَّهٗ طَغٰىۖ",
+        "d. فَقُلْ هَلْ لَّكَ اِلٰٓى اَنْ تَزَكّٰىۙ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Di manakah Allah Swt. memanggil Nabi Musa a.s. untuk pertama kalinya menerima wahyu sebagaimana disebutkan dalam ayat ke-16?",
+      "pilihan_jawaban": [
+        "a. Di Bukit Tursina",
+        "b. Di Lembah Suci Tuwa",
+        "c. Di Gua Hira",
+        "d. Di Negeri Madyan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan ayat ke-17 Surah An-Nazi'at berikut:</span>\n<bdi>اِذْهَبْ اِلٰى فِرْعَوْنَ اِنَّهٗ طَغٰىۖ</bdi>\n<span dir=\"ltr\">Alasan Allah Swt. memerintahkan Nabi Musa a.s. mendatangi Fir'aun menurut ayat tersebut adalah karena Fir'aun telah ...</span>",
+      "pilihan_jawaban": [
+        "a. Menyiksa Bani Israil secara kejam",
+        "b. Melampaui batas",
+        "c. Membunuh bayi laki-laki",
+        "d. Mengaku sebagai utusan Tuhan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Apa kalimat pertama yang diperintahkan Allah Swt. kepada Nabi Musa a.s. untuk disampaikan kepada Fir'aun (ayat ke-18)?",
+      "pilihan_jawaban": [
+        "a. \"Berimanlah engkau kepada Tuhan semesta alam!\"",
+        "b. \"Lepaskanlah Bani Israil pergi bersamaku!\"",
+        "c. \"Adakah keinginanmu untuk membersihkan diri (dari kesesatan)?\"",
+        "d. \"Sesungguhnya azab Allah sangatlah pedih!\""
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan bunyi ayat ke-19 Surah An-Nazi'at berikut:</span>\n<bdi>وَاَهْدِيَكَ اِلٰى رَبِّكَ فَتَخْشٰىۚ</bdi>\n<span dir=\"ltr\">Tujuan Nabi Musa a.s. membimbing Fir'aun ke jalan Tuhannya menurut akhir ayat tersebut adalah agar Fir'aun ...</span>",
+      "pilihan_jawaban": [
+        "a. Takut (kepada Allah)",
+        "b. Selamat dari azab dunia",
+        "c. Mendapatkan kekuasaan yang kekal",
+        "d. Dicintai oleh rakyatnya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada ayat ke-20 Surah An-Nazi'at (<bdi>فَاَرٰىهُ الْاٰيَةَ الْكُبْرٰىۖ</bdi>), Nabi Musa a.s. memperlihatkan kepada Fir'aun ...</span>",
+      "pilihan_jawaban": [
+        "a. Kitab Taurat yang suci",
+        "b. Mukjizat yang besar",
+        "c. Pasukan malaikat dari langit",
+        "d. Ancaman banjir bandang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Mukjizat besar (Al-Ayatal Kubra) yang diperlihatkan Nabi Musa a.s. kepada Fir'aun sebagaimana dimaksud dalam ayat ke-20 adalah ...",
+      "pilihan_jawaban": [
+        "a. Membelah bulan menjadi dua",
+        "b. Tongkat yang berubah menjadi ular besar dan tangan yang bercahaya",
+        "c. Menyembuhkan orang buta sejak lahir",
+        "d. Tidak hangus dibakar oleh api"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan potongan ayat berikut:</span>\n<bdi>قُلُوْبٌ يَّوْمَىِٕذٍ وَّاجِفَةٌۙ</bdi>\n<span dir=\"ltr\">Hukum bacaan tajwid pada lafaz <bdi>قُلُوْبٌ يَّوْمَىِٕذٍ</bdi> adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Idgham Bilaghunnah",
+        "b. Idgham Bighunnah",
+        "c. Ikhfa Haqiqi",
+        "d. Izhar Halqi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafaz <bdi>عِظَامًا نَّخِرَةً</bdi> (ayat 11), terdapat tanwin bertemu dengan huruf nun bertasydid. Hukum bacaannya adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Iqlab",
+        "b. Idgham Mimi",
+        "c. Idgham Bighunnah",
+        "d. Izhar Syafawi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<span dir=\"ltr\">Perhatikan lafaz <bdi>بِالْوَادِ الْمُقَدَّسِ</bdi> pada ayat ke-16. Hukum bacaan Alif Lam (<bdi>ال</bdi>) pada kedua kata tersebut adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Alif Lam Syamsiyah",
+        "b. Alif Lam Qamariyah",
+        "c. Mad Thabi'i",
+        "d. Qalqalah Kubra"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<span dir=\"ltr\">Urutan yang benar dari ayat-ayat Surah An-Nazi'at berikut ini adalah ...</span>\n<span dir=\"ltr\">1. <bdi>وَالسّٰبِحٰتِ سَبْحًاۙ</bdi></span>\n<span dir=\"ltr\">2. <bdi>فَالْمُدَبِّرٰتِ اَمْرًاۘ</bdi></span>\n<span dir=\"ltr\">3. <bdi>وَالنّٰزِعٰتِ غَرْقًاۙ</bdi></span>\n<span dir=\"ltr\">4. <bdi>فَالسّٰبِقٰتِ سَبْقًاۙ</bdi></span>\n<span dir=\"ltr\">5. <bdi>وَالنّٰشِطٰتِ نَشْطًاۙ</bdi></span>",
+      "pilihan_jawaban": [
+        "a. 3 - 5 - 1 - 4 - 2",
+        "b. 3 - 1 - 5 - 4 - 2",
+        "c. 5 - 3 - 1 - 2 - 4",
+        "d. 3 - 5 - 4 - 1 - 2"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Hikmah utama yang dapat dipetik dari kisah Nabi Musa a.s. dan Fir'aun dalam Surah An-Nazi'at ayat 15–20 adalah ...",
+      "pilihan_jawaban": [
+        "a. Kekuasaan dan harta kekayaan dapat menyelamatkan seseorang di akhirat",
+        "b. Dakwah harus disampaikan dengan cara yang lemah lembut dan bijaksana meskipun kepada penguasa yang zalim",
+        "c. Mukjizat hanya diberikan kepada nabi yang memiliki banyak pengikut",
+        "d. Orang yang sombong akan selalu mendapatkan dukungan dari rakyatnya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti dari <bdi>عَمَّ يَتَسَاءَلُونَ</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Tentang apakah mereka saling bertanya?",
+        "b. Mereka saling membantu",
+        "c. Mereka saling memaafkan",
+        "d. Mereka saling berkunjung"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<span dir=\"ltr\"><bdi>عَنِ النَّبَإِ الْعَظِيمِ</bdi> berarti ....</span>",
+      "pilihan_jawaban": [
+        "a. Tentang hari yang besar",
+        "b. Tentang berita yang besar",
+        "c. Tentang malam yang panjang",
+        "d. Tentang bumi yang luas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti <bdi>الَّذِي هُمْ فِيهِ مُخْتَلِفُونَ</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Yang mereka sepakati",
+        "b. Yang mereka kerjakan",
+        "c. Yang mereka perselisihkan tentang hal itu",
+        "d. Yang mereka lupakan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<span dir=\"ltr\"><bdi>كَلَّا سَيَعْلَمُونَ</bdi> memiliki arti ....</span>",
+      "pilihan_jawaban": [
+        "a. Mereka telah mengetahui",
+        "b. Tidak, kelak mereka akan mengetahui",
+        "c. Mereka tidak akan bertanya",
+        "d. Mereka sedang mencari tahu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti <bdi>ثُمَّ كَلَّا سَيَعْلَمُونَ</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Kemudian sekali-kali tidak, kelak mereka akan mengetahui",
+        "b. Kemudian mereka akan melupakan",
+        "c. Kemudian mereka akan pergi",
+        "d. Kemudian mereka akan bertanya"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti <bdi>أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Bukankah Kami menjadikan langit sebagai atap?",
+        "b. Bukankah Kami menjadikan bumi sebagai hamparan?",
+        "c. Bukankah Kami menjadikan gunung sebagai pasak?",
+        "d. Bukankah Kami menjadikan malam sebagai pakaian?"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<span dir=\"ltr\"><bdi>وَالْجِبَالَ أَوْتَادًا</bdi> berarti ....</span>",
+      "pilihan_jawaban": [
+        "a. Dan gunung-gunung sebagai pasak",
+        "b. Dan bumi sebagai hamparan",
+        "c. Dan langit sebagai atap",
+        "d. Dan malam sebagai pakaian"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti <bdi>وَخَلَقْنَاكُمْ أَزْوَاجًا</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Dan Kami menciptakan kamu berkelompok",
+        "b. Dan Kami menciptakan kamu berpasang-pasangan",
+        "c. Dan Kami menjadikan kamu kuat",
+        "d. Dan Kami memberikan kamu rezeki"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<span dir=\"ltr\"><bdi>وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا</bdi> berarti ....</span>",
+      "pilihan_jawaban": [
+        "a. Dan Kami menjadikan tidurmu untuk istirahat",
+        "b. Dan Kami menjadikan siang untuk bekerja",
+        "c. Dan Kami menjadikan malam sebagai pakaian",
+        "d. Dan Kami menciptakan manusia berpasangan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<span dir=\"ltr\">Arti <bdi>وَجَعَلْنَا اللَّيْلَ لِبَاسًا</bdi> adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. Dan Kami menjadikan siang untuk bekerja",
+        "b. Dan Kami menjadikan malam sebagai pakaian",
+        "c. Dan Kami menjadikan bumi sebagai hamparan",
+        "d. Dan Kami menjadikan gunung sebagai pasak"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
