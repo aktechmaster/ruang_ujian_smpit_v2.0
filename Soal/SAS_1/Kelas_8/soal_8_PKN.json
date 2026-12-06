@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "PKN",
+    "jenis_ujian": "SAS",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Dalam penyelenggaraan pemerintahan, suatu negara memiliki berbagai peraturan untuk mengatur kehidupan masyarakat. Namun, setiap kebijakan hanya didasarkan pada kepentingan penguasa tanpa memperhatikan nilai-nilai dasar negara. Jika dikaitkan dengan kedudukan Pancasila sebagai dasar negara, kelemahan paling mendasar dari penyelenggaraan negara tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Peraturan negara belum mencerminkan kebiasaan masyarakat.",
+        "B. Pemerintah belum memiliki lembaga atau badan pemerintahan yang bertugas mengatur, mengelola, dan menyelenggarakan kehidupan masyarakat serta menjalankan pemerintahan negara secara teratur sesuai dengan peraturan yang berlaku.",
+        "C. Penyelenggaraan negara tidak berpedoman pada sumber nilai dan hukum nasional.",
+        "D. Pemerintah terlalu mengutamakan kepentingan masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Sebuah peraturan daerah memberikan keuntungan kepada kelompok masyarakat tertentu, tetapi mengabaikan hak kelompok lainnya. Jika ditinjau dari kedudukan Pancasila sebagai sumber dari segala sumber hukum, tindakan yang paling tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Mempertahankan peraturan karena telah disepakati pemerintah daerah.",
+        "B. Meninjau kembali peraturan agar sesuai dengan nilai-nilai Pancasila.",
+        "C. Membiarkan peraturan berlaku selama tidak mendapat protes masyarakat.",
+        "D. Mengutamakan kepentingan kelompok yang memiliki pengaruh besar."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Nilai ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan dalam Pembukaan UUD NRI Tahun 1945 memiliki sifat abstrak-universal. Penerapan nilai-nilai tersebut memerlukan pedoman agar dapat dilaksanakan dalam kehidupan nyata. Berdasarkan pemikiran Notonagoro, bentuk penjabaran yang tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengubah seluruh nilai dasar menjadi kebiasaan masyarakat.",
+        "B. Menjadikan nilai Pancasila sebagai aturan yang hanya berlaku bagi pemerintah.",
+        "C. Membatasi nilai Pancasila agar tidak berkembang dalam kehidupan masyarakat.",
+        "D. Menjabarkan nilai dasar melalui norma moral dan norma hukum."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Pemerintah menetapkan kebijakan melalui undang-undang, kemudian undang-undang tersebut dijabarkan menjadi peraturan pemerintah dan peraturan presiden. Jika dikaitkan dengan tingkatan Pancasila sebagai dasar negara menurut Ketut Rindjin, keadaan tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. Pancasila hanya berfungsi sebagai pedoman moral masyarakat.",
+        "B. Pancasila dapat diubah atau diganti sesuai dengan kebijakan pemerintah yang sedang berkuasa tanpa mempertimbangkan nilai-nilai dasar negara dan kesepakatan para pendiri bangsa.",
+        "C. Peraturan pemerintah memiliki kedudukan lebih tinggi daripada UUD.",
+        "D. Nilai Pancasila dijabarkan secara bertahap menjadi aturan yang lebih konkret dan operasional."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Sebuah undang-undang telah disusun dengan memperhatikan kepentingan masyarakat. Namun, setelah dilakukan pengujian materiil, ditemukan bahwa beberapa ketentuannya bertentangan dengan nilai-nilai dalam UUD NRI Tahun 1945. Berdasarkan tingkatan Pancasila sebagai dasar negara, tindakan pengujian tersebut berkaitan dengan ....</b>",
+      "pilihan_jawaban": [
+        "A. Pancasila sebagai pedoman moral yang bersifat subjektif.",
+        "B. Pancasila dijadikan sebagai pedoman dan petunjuk bagi masyarakat dalam berpikir, bersikap, bertindak, serta menjalani kehidupan sehari-hari di lingkungan keluarga, sekolah, masyarakat, dan negara.",
+        "C. Pancasila sebagai petunjuk kebijakan penyelenggaraan negara yang khusus dan konkret.",
+        "D. Pancasila sebagai nilai budaya yang tidak berkaitan dengan hukum."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Dalam suatu kegiatan pemerintahan, pejabat negara menjalankan tugas berdasarkan kepentingan masing-masing tanpa memperhatikan keterkaitan nilai ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan. Jika dikaitkan dengan pemikiran Notonagoro, tindakan tersebut bertentangan dengan sifat Pancasila sebagai ....</b>",
+      "pilihan_jawaban": [
+        "A. Pandangan hidup yang bersifat individual.",
+        "B. Dasar negara yang hanya berlaku untuk sementara waktu dan dapat diganti sesuai dengan perubahan kebijakan pemerintah atau kepentingan kelompok tertentu.",
+        "C. Ideologi yang dapat diganti setiap generasi.",
+        "D. Kesatuan organis yang setiap silanya saling menjiwai."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Pemerintah daerah merancang kebijakan pembangunan dengan mengutamakan pemerataan kesejahteraan bagi seluruh masyarakat, bukan hanya warga yang tinggal di pusat kota. Kebijakan tersebut paling tepat mencerminkan makna sila ....</b>",
+      "pilihan_jawaban": [
+        "A. Ketuhanan Yang Maha Esa.",
+        "B. Kemanusiaan yang adil dan beradab.",
+        "C. Persatuan Indonesia.",
+        "D. Keadilan sosial bagi seluruh rakyat Indonesia."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Dalam suatu masyarakat yang memiliki beragam suku, agama, dan budaya, sering muncul perbedaan pandangan mengenai cara menyelesaikan persoalan bersama. Masyarakat tersebut membutuhkan prinsip yang dapat menjadi pedoman untuk menentukan arah kehidupan dan menyelesaikan persoalan. Berdasarkan pengertian pandangan hidup, fungsi utama pandangan hidup adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Menentukan kedudukan sosial setiap anggota masyarakat.",
+        "B. Menjadi kerangka acuan dalam menata kehidupan pribadi dan hubungan sosial.",
+        "C. Membatasi hubungan masyarakat dengan kelompok lain.",
+        "D. Menghilangkan seluruh perbedaan pandangan dalam masyarakat."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Nilai-nilai Pancasila telah hidup dalam adat istiadat, budaya, agama, dan kepercayaan masyarakat Indonesia sebelum dirumuskan oleh para pendiri negara. Berdasarkan sejarah terbentuknya Pancasila sebagai pandangan hidup bangsa, pernyataan yang paling tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Pancasila sepenuhnya dibentuk dengan mengambil nilai-nilai bangsa asing.",
+        "B. Pancasila muncul setelah Indonesia menjadi negara merdeka.",
+        "C. Pancasila merupakan kristalisasi nilai-nilai luhur yang telah hidup dalam masyarakat Indonesia.",
+        "D. Pancasila hanya berasal dari pemikiran satu tokoh bangsa."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Sukarno menggunakan istilah weltanschauung untuk menjelaskan pandangan hidup bangsa. Dalam konteks bangsa Indonesia, istilah tersebut tidak hanya berkaitan dengan hubungan manusia dengan alam semesta, tetapi juga hubungan antarmanusia. Berdasarkan pemahaman tersebut, weltanschauung paling tepat dimaknai sebagai ....</b>",
+      "pilihan_jawaban": [
+        "A. Pandangan yang hanya mengatur hubungan manusia dengan lingkungan alam.",
+        "B. Cara pandang yang mengutamakan kepentingan individu dalam kehidupan.",
+        "C. Pemikiran yang membatasi hubungan manusia dengan masyarakat dunia.",
+        "D. Pandangan hidup yang mendalam dan menyeluruh tentang dunia serta kehidupan manusia."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Dalam kehidupan masyarakat, seseorang memiliki keyakinan bahwa semua manusia harus diperlakukan dengan adil tanpa membedakan suku, agama, ras, maupun golongan. Jika dikaitkan dengan pengelompokan nilai Pancasila, nilai yang berkaitan dengan pribadi manusia atau hakikat kemanusiaan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Persatuan dan kerakyatan.",
+        "B. Ketuhanan dan kemanusiaan.",
+        "C. Persatuan dan keadilan.",
+        "D. Kerakyatan dan keadilan."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Dalam suatu lingkungan sekolah, terdapat siswa dari berbagai agama. Beberapa siswa berusaha memengaruhi teman-temannya agar mengikuti keyakinan yang mereka anut. Jika dikaitkan dengan nilai ketuhanan dalam Pancasila, sikap yang seharusnya diterapkan adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengutamakan agama yang dianut oleh sebagian besar siswa.",
+        "B. Menghindari pertemanan dengan siswa yang berbeda agama.",
+        "C. Membatasi kegiatan ibadah siswa di lingkungan sekolah.",
+        "D. Menghormati kebebasan setiap individu dalam memeluk agama dan menjalankan keyakinannya."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Dalam suatu kegiatan organisasi, ketua mengambil keputusan secara sepihak meskipun keputusan tersebut menyangkut kepentingan seluruh anggota. Jika dikaitkan dengan nilai kerakyatan dalam Pancasila, kelemahan utama tindakan ketua tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Tidak mengutamakan kepentingan pribadi anggota.",
+        "B. Tidak memberikan kebebasan kepada anggota untuk meninggalkan organisasi.",
+        "C. Mengabaikan musyawarah untuk mencapai mufakat dalam mengambil keputusan bersama.",
+        "D. Tidak memberikan kesempatan kepada anggota untuk memilih pemimpin baru."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Pemerintah melaksanakan pembangunan di berbagai daerah, tetapi hasil pembangunan hanya dinikmati masyarakat yang tinggal di wilayah perkotaan. Jika ditinjau dari nilai keadilan sosial dalam Pancasila, kebijakan tersebut belum sesuai karena ....</b>",
+      "pilihan_jawaban": [
+        "A. Pembangunan seharusnya hanya dilakukan di daerah yang maju.",
+        "B. Pemerintah wajib mengutamakan pembangunan wilayah perkotaan.",
+        "C. Pembangunan tidak perlu memperhatikan kesejahteraan masyarakat.",
+        "D. Hasil pembangunan seharusnya dapat dirasakan seluruh rakyat tanpa kecuali."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Dalam kehidupan bernegara, Pancasila digunakan sebagai cita-cita dan pedoman untuk mewujudkan tujuan bangsa. Nilai-nilainya tidak hanya menjadi pemikiran, tetapi juga harus diwujudkan melalui tindakan nyata. Berdasarkan pengertian ideologi, pernyataan yang paling tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Ideologi merupakan kumpulan kebiasaan yang tidak memiliki tujuan.",
+        "B. Ideologi merupakan aturan yang hanya berlaku bagi lembaga negara.",
+        "C. Ideologi merupakan gagasan yang tidak berkaitan dengan kehidupan masyarakat.",
+        "D. Ideologi merupakan seperangkat gagasan yang memberikan arah dan tujuan dalam kehidupan berbangsa dan bernegara."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Pancasila dapat diterima oleh masyarakat Indonesia yang memiliki perbedaan agama, suku, budaya, dan golongan. Keadaan tersebut menunjukkan bahwa Pancasila memiliki kedudukan sebagai ideologi yang ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan kelompok mayoritas.",
+        "B. Membatasi keberagaman dalam kehidupan masyarakat.",
+        "C. Menjadi sarana pemersatu masyarakat Indonesia yang beragam.",
+        "D. Menghapus seluruh identitas budaya masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Pemerintah memberikan kesempatan kepada generasi muda untuk mengembangkan pemikiran dan gagasan baru dalam menyelesaikan persoalan bangsa. Namun, pengembangan tersebut tetap berpedoman pada nilai dasar Pancasila. Keadaan tersebut menunjukkan salah satu ciri Pancasila sebagai ideologi terbuka, yaitu ....</b>",
+      "pilihan_jawaban": [
+        "A. Nilai dasarnya dapat diubah sesuai kepentingan pemerintah.",
+        "B. Seluruh kebijakan harus mengikuti pemikiran generasi terdahulu.",
+        "C. Nilai-nilai Pancasila hanya berlaku pada masa tertentu.",
+        "D. Nilai dasarnya tetap, tetapi penjabaran dan penerapannya dapat dikembangkan sesuai perkembangan zaman."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Sebuah pemerintah daerah menyusun peraturan yang menjabarkan nilai keadilan sosial dalam Pancasila menjadi ketentuan yang lebih konkret. Berdasarkan pembagian nilai dalam ideologi Pancasila, peraturan tersebut termasuk ....</b>",
+      "pilihan_jawaban": [
+        "A. Nilai dasar.",
+        "B. Nilai instrumental.",
+        "C. Nilai praksis.",
+        "D. Nilai budaya."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Masyarakat Indonesia memiliki kebiasaan gotong royong dan kekeluargaan yang telah hidup dalam kehidupan sehari-hari. Nilai-nilai tersebut kemudian menjadi bagian dari Pancasila sebagai ideologi negara. Berdasarkan dimensi ideologi terbuka, keadaan tersebut menunjukkan dimensi ....</b>",
+      "pilihan_jawaban": [
+        "A. Idealitas.",
+        "B. Fleksibilitas.",
+        "C. Realitas.",
+        "D. Normativitas."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Seorang siswa menaati peraturan sekolah karena menyadari bahwa aturan tersebut merupakan bentuk pelaksanaan nilai-nilai Pancasila. Di sisi lain, sekolah juga membuat tata tertib yang berlandaskan Pancasila. Jika ditinjau dari jenis pengamalan Pancasila, kedua tindakan tersebut secara berurutan menunjukkan ....</b>",
+      "pilihan_jawaban": [
+        "A. Pengamalan objektif dan pengamalan subjektif.",
+        "B. Pengamalan instrumental dan pengamalan dasar.",
+        "C. Pengamalan formal dan pengamalan politik.",
+        "D. Pengamalan subjektif dan pengamalan objektif."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Dalam suatu negara, pemerintah menjalankan kekuasaan tanpa batas sehingga hak-hak rakyat sering diabaikan. Jika dikaitkan dengan pemikiran Carl J. Friedrich tentang konstitusionalisme, kondisi tersebut menunjukkan pentingnya konstitusi untuk ....</b>",
+      "pilihan_jawaban": [
+        "A. Memberikan kekuasaan penuh kepada pemerintah.",
+        "B. Menghilangkan peran rakyat dalam pemerintahan.",
+        "C. Membatasi hak rakyat demi kepentingan negara.",
+        "D. Membatasi kekuasaan pemerintah agar tidak disalahgunakan oleh pihak yang memerintah."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Dalam suatu negara, terdapat aturan dasar yang memiliki kedudukan lebih tinggi daripada undang-undang biasa. Aturan dasar tersebut menjadi pedoman dalam pembentukan dan pelaksanaan peraturan lainnya. Jika dikaitkan dengan pemikiran Aristoteles, hubungan antara politeia dan nomoi adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Politeia merupakan aturan biasa, sedangkan nomoi merupakan aturan tertinggi.",
+        "B. Politeia memiliki kekuasaan membentuk, sedangkan nomoi merupakan perangkat untuk menjalankannya.",
+        "C. Politeia dan nomoi memiliki kedudukan serta fungsi yang sama.",
+        "D. Nomoi memiliki kekuasaan untuk membentuk politeia."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Sebuah negara memiliki konstitusi yang mengatur jaminan hak rakyat dan pembatasan kekuasaan pemerintah. Namun, dalam praktiknya terdapat tindakan pejabat yang tidak sesuai dengan aturan konstitusi. Berdasarkan pengertian konstitusi, konstitusionalisme, dan konstitusional, tindakan pejabat tersebut dapat dinilai sebagai ....</b>",
+      "pilihan_jawaban": [
+        "A. Tindakan konstitusional karena dilakukan oleh pejabat negara.",
+        "B. Tindakan konstitusionalisme karena berkaitan dengan kekuasaan.",
+        "C. Tindakan tidak konstitusional karena bertentangan dengan konstitusi yang berlaku.",
+        "D. Tindakan konstitusional karena tidak melibatkan masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Suatu negara memiliki aturan ketatanegaraan yang terdiri atas undang-undang dasar, undang-undang organik, peraturan lainnya, serta kebiasaan ketatanegaraan. Jika dikaitkan dengan pandangan K. C. Wheare, kondisi tersebut menunjukkan pengertian konstitusi dalam arti ....</b>",
+      "pilihan_jawaban": [
+        "A. Sempit, karena hanya mengatur susunan organisasi negara.",
+        "B. Yuridis, karena hanya berupa satu naskah hukum tertulis.",
+        "C. Formal, karena hanya mengatur lembaga pemerintahan.",
+        "D. Luas, karena mencakup seluruh ketentuan yang berkaitan dengan keorganisasian negara."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Dalam praktik ketatanegaraan Indonesia, Presiden menyampaikan Pidato Kenegaraan menjelang peringatan Proklamasi Kemerdekaan. Kebiasaan tersebut terus dilakukan meskipun tidak dituangkan secara khusus dalam UUD NRI Tahun 1945. Berdasarkan bentuk konstitusi, praktik tersebut termasuk ....</b>",
+      "pilihan_jawaban": [
+        "A. Hukum dasar tertulis yang bersifat kaku.",
+        "B. Peraturan perundang-undangan yang bersifat khusus.",
+        "C. Hukum dasar tidak tertulis atau konvensi.",
+        "D. Undang-undang dasar yang memiliki kedudukan tertinggi."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Sebuah negara memiliki konstitusi yang menggambarkan hubungan kekuasaan antara raja, parlemen, kabinet, dan partai politik. Jika ditinjau dari pemikiran Ferdinand Lassalle, konstitusi tersebut tidak hanya dipahami sebagai aturan hukum tertulis, tetapi juga sebagai ....</b>",
+      "pilihan_jawaban": [
+        "A. Dokumen yang hanya mengatur hak dan kewajiban rakyat.",
+        "B. Kumpulan aturan yang tidak dipengaruhi kondisi masyarakat.",
+        "C. Aturan yang hanya mengatur pembentukan lembaga negara.",
+        "D. Gambaran hubungan kekuatan nyata yang terdapat dalam masyarakat."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Dalam suatu negara, konstitusi berisi kesepakatan masyarakat, jaminan hak asasi manusia, batas hak dan kewajiban, serta kerangka bangunan pemerintahan. Berdasarkan pemikiran Savornin Lohman, ketiga hal tersebut menunjukkan bahwa konstitusi memiliki unsur ....</b>",
+      "pilihan_jawaban": [
+        "A. Kekuasaan, kebudayaan, dan kebiasaan masyarakat.",
+        "B. Perjanjian masyarakat, jaminan hak dan kewajiban, serta kerangka pemerintahan.",
+        "C. Pemerintahan, pembangunan, dan pertahanan negara.",
+        "D. Hak pemerintah, kepentingan politik, dan kekuasaan individu."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Suatu negara mengalami ketidakseimbangan antara kekuasaan pemerintah, kebebasan rakyat, dan ketertiban masyarakat. Jika dikaitkan dengan tujuan konstitusi menurut Maurice Hauriou, konstitusi seharusnya ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kekuasaan pemerintah dibandingkan kebebasan rakyat.",
+        "B. Menghilangkan kebebasan rakyat untuk menjaga ketertiban.",
+        "C. Menyerahkan seluruh kekuasaan kepada masyarakat.",
+        "D. Menjaga keseimbangan antara ketertiban, kekuasaan, dan kebebasan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Pada sidang pertama BPUPK tanggal 29 Mei sampai 1 Juni 1945, pembahasan difokuskan pada dasar negara. Sementara itu, sidang kedua tanggal 10–17 Juli 1945 membahas berbagai persiapan ketatanegaraan. Perbedaan fokus kedua sidang tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. Sidang pertama membahas rancangan UUD, sedangkan sidang kedua membahas dasar negara.",
+        "B. Sidang pertama membahas dasar negara, sedangkan sidang kedua membahas rancangan dan persiapan ketatanegaraan.",
+        "C. Sidang pertama membahas pembentukan PPKI, sedangkan sidang kedua membahas pemilihan presiden.",
+        "D. Sidang pertama membahas proklamasi, sedangkan sidang kedua membahas pengesahan UUD."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Pada tanggal 11 Juli 1945, Radjiman Wedyodiningrat membentuk tiga panitia untuk membantu persiapan ketatanegaraan Indonesia. Jika suatu tugas berkaitan dengan penyusunan rancangan hukum dasar negara, panitia yang paling tepat untuk melaksanakan tugas tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Panitia Pembelaan Tanah Air yang diketuai Abikoesno Tjokrosoejoso.",
+        "B. Panitia Keuangan dan Ekonomi yang diketuai Mohammad Hatta.",
+        "C. Panitia Hukum Dasar yang diketuai Sukarno.",
+        "D. Panitia Sembilan yang diketuai Mohammad Hatta."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Setelah Panitia Hukum Dasar dibentuk, diperlukan kelompok khusus untuk merumuskan rancangan isi batang tubuh UUD. Panitia kecil tersebut dipimpin oleh Soepomo. Jika dikaitkan dengan pembagian tugas dalam proses perumusan UUD, tugas utama panitia kecil tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Menyusun rancangan pernyataan kemerdekaan Indonesia.",
+        "B. Membahas pembelaan dan pertahanan wilayah Indonesia.",
+        "C. Menyusun rancangan dasar negara yang akan digunakan setelah merdeka.",
+        "D. Merumuskan rancangan isi batang tubuh Undang-Undang Dasar."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Pada tanggal 13 Juli 1945, Panitia Hukum Dasar memutuskan membentuk kelompok yang bertugas menyempurnakan dan menyusun kembali bahasa dalam rancangan UUD. Berdasarkan pembagian tugas tersebut, kelompok yang dimaksud adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Panitia Kecil Perancang Hukum Dasar.",
+        "B. Panitia Pembelaan Tanah Air.",
+        "C. Panitia Penghalus Bahasa.",
+        "D. Panitia Keuangan dan Ekonomi."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Pada sidang BPUPK tanggal 14 Juli 1945, Panitia Hukum Dasar menyampaikan hasil kerjanya. Hasil tersebut terdiri atas rancangan pernyataan kemerdekaan, rancangan pembukaan UUD, dan rancangan batang tubuh UUD. Berdasarkan hasil tersebut, dapat disimpulkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. BPUPK telah mengesahkan UUD NRI Tahun 1945 secara final.",
+        "B. PPKI telah menyelesaikan seluruh persiapan kemerdekaan.",
+        "C. Panitia Hukum Dasar hanya bertugas menyusun pembukaan UUD.",
+        "D. Perumusan UUD telah menghasilkan beberapa rancangan penting yang masih melalui pembahasan dan persetujuan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Dalam sidang BPUPK tanggal 16 Juli 1945, rancangan batang tubuh UUD diterima dengan suara terbanyak. Peristiwa tersebut menunjukkan bahwa ....</b>",
+      "pilihan_jawaban": [
+        "A. Seluruh anggota BPUPK memiliki pendapat yang sama sejak awal.",
+        "B. Rancangan UUD tidak mengalami perubahan dalam pembahasan.",
+        "C. Persetujuan terhadap rancangan UUD dilakukan melalui proses pembahasan dan pengambilan keputusan.",
+        "D. Rancangan UUD langsung berlaku sebagai konstitusi setelah diterima."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Setelah Jepang menyerah tanpa syarat kepada Sekutu pada tanggal 15 Agustus 1945, golongan pemuda mendesak Sukarno dan Mohammad Hatta agar segera memproklamasikan kemerdekaan. Alasan utama golongan pemuda melakukan desakan tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Ingin melaksanakan kemerdekaan berdasarkan keputusan pemerintah Jepang.",
+        "B. Ingin menunggu keputusan Marsekal Terauchi mengenai pembentukan negara.",
+        "C. Menghendaki kemerdekaan Indonesia diberikan oleh pemerintah Jepang.",
+        "D. Tidak ingin kemerdekaan Indonesia dianggap sebagai hadiah dari Jepang."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Menjelang sidang PPKI tanggal 18 Agustus 1945, terjadi pembahasan mengenai perubahan rumusan sila pertama dalam Piagam Jakarta. Mohammad Hatta bersama sejumlah tokoh bangsa menyepakati perubahan tersebut setelah menerima informasi mengenai keberatan dari pemeluk agama lain di wilayah Indonesia Timur. Nilai utama yang tercermin dari kesepakatan tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengutamakan kepentingan golongan yang memiliki jumlah anggota terbesar.",
+        "B. Mempertahankan rumusan awal tanpa mempertimbangkan pendapat pihak lain.",
+        "C. Mengutamakan persatuan bangsa melalui sikap toleransi dan kerelaan berkorban.",
+        "D. Membatasi hak masyarakat dalam menyampaikan pendapat keagamaan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Dalam sidang PPKI tanggal 18 Agustus 1945, dilakukan perubahan terhadap rancangan UUD dan disahkan Pembukaan serta Batang Tubuh UUD. Jika dikaitkan dengan hasil perubahan rumusan Piagam Jakarta, perubahan yang tepat adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengubah sila kedua menjadi Kemanusiaan yang berkeadilan.",
+        "B. Mengubah sila ketiga menjadi Persatuan dan Kesatuan Indonesia.",
+        "C. Mengubah sila keempat menjadi Kerakyatan yang dipimpin oleh rakyat.",
+        "D. Mengubah rumusan sila pertama menjadi Ketuhanan Yang Maha Esa."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Sebuah undang-undang diduga bertentangan dengan UUD NRI Tahun 1945. Berdasarkan fungsi UUD NRI Tahun 1945 sebagai alat kontrol, lembaga yang memiliki kewenangan menguji undang-undang tersebut adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Majelis Permusyawaratan Rakyat.",
+        "B. Dewan Perwakilan Rakyat.",
+        "C. Mahkamah Agung.",
+        "D. Mahkamah Konstitusi."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Pemerintah daerah menetapkan peraturan daerah yang bertentangan dengan ketentuan UUD NRI Tahun 1945. Jika dikaitkan dengan kedudukan UUD NRI Tahun 1945 dalam hierarki peraturan perundang-undangan, tindakan tersebut tidak dibenarkan karena ....</b>",
+      "pilihan_jawaban": [
+        "A. Peraturan daerah memiliki kedudukan yang sama dengan UUD NRI Tahun 1945.",
+        "B. Peraturan daerah merupakan hukum tertinggi dalam pemerintahan daerah.",
+        "C. Peraturan daerah harus bersumber pada peraturan yang lebih tinggi dan tidak boleh bertentangan dengan UUD NRI Tahun 1945.",
+        "D. Pemerintah daerah memiliki kewenangan untuk mengabaikan ketentuan UUD NRI Tahun 1945."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Dalam proses amendemen UUD NRI Tahun 1945, seluruh fraksi MPR menyepakati bahwa Pembukaan UUD NRI Tahun 1945 tidak diubah dan bentuk Negara Kesatuan Republik Indonesia tetap dipertahankan. Kesepakatan tersebut menunjukkan bahwa proses perubahan UUD dilakukan dengan ....</b>",
+      "pilihan_jawaban": [
+        "A. Mengganti seluruh dasar negara sesuai perkembangan politik.",
+        "B. Mengubah bentuk negara untuk menyesuaikan kepentingan daerah.",
+        "C. Menghapus seluruh ketentuan yang berasal dari UUD sebelumnya.",
+        "D. Mempertahankan bagian mendasar konstitusi sambil melakukan penyempurnaan melalui amendemen."
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
