@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "IPS",
+    "jenis_ujian": "PAS",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Secara geografis, wilayah Indonesia terletak di antara dua benua dan dua samudera, yaitu....</b>",
+      "pilihan_jawaban": [
+        "A. Benua Asia dan Benua Afrika; Samudera Hindia dan Samudera Atlantik",
+        "B. Benua Asia dan Benua Australia; Samudera Hindia dan Samudera Pasifik",
+        "C. Benua Asia dan Benua Amerika; Samudera Pasifik dan Samudera Atlantik",
+        "D. Benua Australia dan Benua Antartika; Samudera Hindia dan Samudera Pasifik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Indonesia dilalui oleh dua jalur pegunungan dunia, yaitu Sirkum Pasifik dan Sirkum Mediterania. Kondisi geologis ini menyebabkan Indonesia....</b>",
+      "pilihan_jawaban": [
+        "A. Memiliki iklim tropis dengan curah hujan tinggi",
+        "B. Memiliki keanekaragaman flora dan fauna tipe Asiatis dan Australis",
+        "C. Memiliki banyak gunung api aktif dan rawan terjadi gempa bumi",
+        "D. Memiliki wilayah perairan yang sangat luas dibandingkan daratannya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Sebagai negara kepulauan (archipelagic state), salah satu keuntungan dari kondisi geografis Indonesia adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Bebas dari ancaman bencana alam geologis",
+        "B. Memiliki satu jenis iklim dan musim sepanjang tahun tanpa perubahan",
+        "C. Seluruh wilayah daratannya memiliki tingkat kesuburan tanah yang seragam",
+        "D. Memiliki potensi sumber daya kelautan yang sangat besar dan strategis sebagai jalur perdagangan internasional"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Angin Muson Barat yang bergerak dari Benua Asia menuju Benua Australia dengan melewati Samudera Hindia menyebabkan wilayah Indonesia mengalami....</b>",
+      "pilihan_jawaban": [
+        "A. Musim hujan",
+        "B. Musim kemarau",
+        "C. Musim pancaroba yang sangat gersang dan tanpa angin",
+        "D. Peningkatan suhu udara yang ekstrem dan kekeringan panjang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Indonesia memiliki iklim tropis yang secara astronomis dipengaruhi oleh letak wilayahnya yang berada di....</b>",
+      "pilihan_jawaban": [
+        "A. Lintang tinggi antara 60° LU – 90° LU",
+        "B. Lintang sedang antara 23,5° LU – 66,5° LU",
+        "C. Sekitar garis khatulistiwa antara 6° LU – 11° LS dan 95° BT – 141° BT",
+        "D. Kutub utara dan kutup selatan bumi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Dalam ekosistem hutan, guguran daun, ranting, dan sisa makhluk hidup yang jatuh ke lantai hutan akan mengalami pembusukan dan membentuk lapisan humus yang kaya unsur hara. Peran hutan dalam menjaga kesuburan serta mencegah kerusakan tanah tersebut dikenal sebagai....</b>",
+      "pilihan_jawaban": [
+        "A. Fungsi hidrologis",
+        "B. Fungsi klimatologis",
+        "C. Fungsi edafik",
+        "D. Fungsi estetika"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Bahan tambang terbentuk melalui proses geologis dalam waktu sangat lama sehingga jumlahnya terbatas dan tidak dapat diperbarui dalam waktu singkat. Kelompok sumber daya alam di bawah ini yang seluruhnya termasuk bahan tambang adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Minyak bumi, batu bara, dan nikel",
+        "B. Kayu jati, rotan, dan getah karet",
+        "C. Ikan tuna, mutiara, dan mangrove",
+        "D. Air terjun, angin, dan sinar matahari"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Selain ikan, laut Indonesia juga memiliki potensi sumber daya alam hayati di wilayah pesisir yang banyak dibudidayakan masyarakat sebagai bahan baku industri makanan, kosmetik, dan farmasi (pembuat agar-agar maupun karagenan). Sumber daya kelautan yang dimaksud adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Terumbu karang",
+        "B. Rumput laut",
+        "C. Hutan mangrove",
+        "D. Pasir laut"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Kepulauan Raja Ampat di Papua Barat Daya dikenal sebagai salah satu destinasi wisata bahari unggulan dunia karena terletak di jantung Segitiga Terumbu Karang Dunia (Coral Triangle). Daya tarik utama wisata bahari di kawasan Raja Ampat yang menjadi potensi ekonomi sekaligus harus dijaga kelestariannya adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Tambang emas lepas pantai dan pengeboran minyak bumi",
+        "B. Keanekaragaman hayati terumbu karang, gugusan pulau karst, dan wisata menyelam (diving)",
+        "C. Pelabuhan peti kemas internasional terbesar di Indonesia bagian timur",
+        "D. Budidaya hutan bakau industri untuk bahan baku kertas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Setiap masyarakat memiliki sistem norma yang tumbuh dari nilai-nilai budaya setempat untuk mengatur perilaku warganya, seperti tradisi gotong royong atau aturan adat menjaga kelestarian hutan larangan. Fungsi utama norma dalam kehidupan bermasyarakat adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Membatasi kebebasan masyarakat untuk mengembangkan seni dan tradisi baru",
+        "B. Menjadi pedoman perilaku agar tercipta ketertiban, keamanan, dan keharmonisan sosial",
+        "C. Menghapus perbedaan adat istiadat antarwilayah agar seragam",
+        "D. Menggantikan seluruh peraturan hukum tertulis yang dibuat oleh pemerintah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Menurut antropolog Koentjaraningrat, ada tujuh unsur kebudayaan yang bersifat universal (dapat ditemukan pada semua kebudayaan di dunia). Manakah di bawah ini yang bukan merupakan bagian dari ketujuh unsur tersebut....</b>",
+      "pilihan_jawaban": [
+        "A. Sistem mata pencaharian hidup",
+        "B. Sistem politik kenegaraan modern",
+        "C. Sistem religi dan upacara keagamaan",
+        "D. Kesenian"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Indonesia terdiri atas ribuan pulau yang dipisahkan oleh lautan luas serta bentang alam seperti pegunungan tinggi dan lembah yang curam. Pada masa lalu, kondisi tersebut membatasi hubungan antar-kelompok masyarakat sehingga tiap daerah mengembangkan bahasa, adat istiadat, dan keseniannya sendiri. Kondisi keterpisahan wilayah akibat hambatan alam ini disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Asimilasi budaya",
+        "B. Letak astronomis",
+        "C. Mobilitas sosial",
+        "D. Isolasi geografis"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Proses interaksi sosial yang mengarah pada persatuan, kerja sama, dan keteraturan dalam masyarakat disebut proses asosiatif. Contoh kegiatan di bawah ini yang termasuk dalam proses asosiatif adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Warga desa bergotong royong membersihkan saluran irigasi",
+        "B. Dua calon kepala daerah saling menjatuhkan lewat isu miring",
+        "C. Siswa saling menyindir di media sosial karena beda pendapat",
+        "D. Dua perusahaan bersaing ketat memperebutkan pangsa pasar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Dua kelompok warga yang sempat berselisih soal batas lahan akhirnya sepakat berdamai dengan bantuan mediator netral dan saling mengurangi tuntutan agar masalah selesai. Upaya meredakan pertentangan tersebut merupakan bentuk....</b>",
+      "pilihan_jawaban": [
+        "A. Asimilasi",
+        "B. Akomodasi",
+        "C. Akulturasi",
+        "D. Konflik"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Pembauran dua kebudayaan atau lebih yang disertai hilangnya ciri khas kebudayaan asli sehingga membentuk kebudayaan baru disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Akulturasi",
+        "B. Akomodasi",
+        "C. Asimilasi",
+        "D. Kontravensi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Pembangunan masjid kuno di Nusantara yang memadukan arsitektur Islam dengan bentuk atap tumpang khas bangunan tradisional setempat tanpa menghilangkan unsur aslinya merupakan contoh dari....</b>",
+      "pilihan_jawaban": [
+        "A. Asimilasi",
+        "B. Konflik",
+        "C. Persaingan",
+        "D. Akulturasi"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Perbedaan kepentingan, nilai, atau tujuan yang tajam antarindividu maupun kelompok hingga memicu pertentangan terbuka disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Kerja sama",
+        "B. Konflik",
+        "C. Kompromi",
+        "D. Toleransi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Menjelang hari raya, harga daging sapi di pasar mengalami kenaikan cukup tajam. Akibatnya, banyak pembeli mengurangi jumlah pembelian daging sapi dan beralih ke ayam. Perilaku pembeli tersebut sesuai dengan bunyi hukum permintaan, yaitu....</b>",
+      "pilihan_jawaban": [
+        "A. Jika harga naik, jumlah barang yang diminta akan naik",
+        "B. Jika harga turun, jumlah barang yang diminta akan turun",
+        "C. Jika harga naik, jumlah barang yang diminta akan turun",
+        "D. Jika harga tetap, jumlah barang yang diminta akan naik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Ketika harga cabai rawit di pasar melonjak tinggi, para petani dan pedagang berlomba-lomba menambah pasokan cabai untuk dijual agar memperoleh keuntungan lebih besar. Hal ini menunjukkan hubungan antara harga dan penawaran, yaitu....</b>",
+      "pilihan_jawaban": [
+        "A. Berbanding terbalik",
+        "B. Berbanding lurus (searah)",
+        "C. Tidak saling memengaruhi",
+        "D. Selalu tetap"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Kata sejarah berasal dari bahasa Arab, yaitu syajaratun yang memiliki arti pohon. Penggunaan kata pohon dalam menggambarkan sejarah merujuk pada makna....</b>",
+      "pilihan_jawaban": [
+        "A. Kehidupan manusia yang selalu bergantung pada alam",
+        "B. Silsilah, asal-usul, atau keturunan yang terus berkembang",
+        "C. Peristiwa masa lalu yang sifatnya abadi dan tidak berubah",
+        "D. Catatan perjalanan seorang raja selama masa pemerintahannya"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Aktivitas manusia yang paling banyak meningkatkan konsentrasi gas rumah kaca seperti karbon dioksida (CO2) di atmosfer adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Menanam pohon di area perkotaan",
+        "B. Membakar bahan bakar fosil untuk energi dan transportasi",
+        "C. Menggunakan energi surya dan angin",
+        "D. Mengolah sampah organik menjadi kompos"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Kenaikan permukaan air laut akibat pencairan es di kutub dan pemuaian termal air laut berpotensi memicu bencana....</b>",
+      "pilihan_jawaban": [
+        "A. Banjir rob dan abrasi pantai",
+        "B. Gempa bumi tektonik dan tsunami akibat patahan",
+        "C. Erupsi gunung api efusif",
+        "D. Angin puting beliung di pegunungan tinggi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Badan usaha yang kegiatan utamanya menghimpun dana dari masyarakat dan menyalurkannya kembali ke masyarakat dalam bentuk pembiayaan atau investasi disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Badan Usaha Milik Negara",
+        "B. Lembaga keuangan",
+        "C. Koperasi produksi",
+        "D. Bursa komoditas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Menurut Undang-Undang Perbankan di Indonesia, bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit dan/atau bentuk lainnya dalam rangka....</b>",
+      "pilihan_jawaban": [
+        "A. Mencari keuntungan sebesar-besarnya bagi pemegang saham",
+        "B. Mencetak uang kartal dan uang giral",
+        "C. Mengawasi seluruh perusahaan asuransi",
+        "D. Meningkatkan taraf hidup rakyat banyak"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Kelompok bank yang dikenal sebagai Himbara dan merupakan contoh bank umum milik negara di Indonesia antara lain....</b>",
+      "pilihan_jawaban": [
+        "A. Bank Mandiri, BRI, BNI, dan BTN",
+        "B. Pegadaian, Taspen, dan Asabri",
+        "C. Bursa Efek Indonesia dan Kliring Penjaminan Efek",
+        "D. Bank Indonesia dan Otoritas Jasa Keuangan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Layanan bank yang memungkinkan nasabah menyimpan dana dengan jangka waktu tertentu dan baru bisa dicairkan setelah jatuh tempo dengan tingkat bunga tertentu disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Giro",
+        "B. Kredit investasi",
+        "C. Deposito berjangka",
+        "D. Safe deposit box"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Apa yang dimaksud dengan bank sentral....</b>",
+      "pilihan_jawaban": [
+        "A. Bank yang melayani kegiatan simpan pinjam masyarakat umum secara langsung.",
+        "B. Lembaga independen yang mempunyai wewenang untuk mengeluarkan alat pembayaran sah dan menjaga kestabilan nilai mata uang.",
+        "C. Bank milik swasta yang berfokus pada pencarian keuntungan maksimal dari nasabah.",
+        "D. Cabang utama dari bank pemerintah yang mengelola kredit usaha rakyat."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Pengertian nilai sosial yang paling tepat adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Aturan tertulis yang dibuat pemerintah untuk mengatur ketertiban umum",
+        "B. Sesuatu yang dianggap baik, penting, dan berguna oleh masyarakat sebagai pedoman hidup",
+        "C. Kebiasaan sehari-hari yang diulang-ulang oleh individu tanpa pengaruh lingkungan",
+        "D. Hukuman yang diberikan kepada warga yang melanggar kesepakatan bersama"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Contoh nilai sosial dalam kehidupan sehari-hari adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Membayar pajak kendaraan tepat waktu",
+        "B. Mengucapkan permisi saat melewati orang yang lebih tua",
+        "C. Menjunjung tinggi sikap gotong royong dan tolong-menolong",
+        "D. Memakai helm saat mengendarai sepeda motor"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Salah satu contoh norma dalam masyarakat adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Keinginan memiliki rumah yang besar",
+        "B. Perasaan bangga saat berprestasi di sekolah",
+        "C. Larangan membuang sampah sembarangan di sungai",
+        "D. Keyakinan bahwa kejujuran itu penting"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Norma yang bersumber dari wahyu Tuhan dan kitab suci disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Norma kesusilaan",
+        "B. Norma kesopanan",
+        "C. Norma hukum",
+        "D. Norma agama"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Contoh perilaku yang sesuai dengan norma kesusilaan adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Mengantre dengan tertib di loket pembayaran",
+        "B. Mengikuti upacara adat panen raya di desa",
+        "C. Mengakui kesalahan secara jujur karena dorongan hati nurani",
+        "D. Mematuhi rambu lalu lintas di jalan raya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Seseorang yang berbicara dengan nada kasar kepada orang tua di lingkungan masyarakat biasanya akan mendapat sanksi berupa teguran atau cibiran. Hal ini menunjukkan pelanggaran terhadap....</b>",
+      "pilihan_jawaban": [
+        "A. Norma kesopanan",
+        "B. Norma hukum",
+        "C. Norma agama",
+        "D. Norma adat"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Norma yang memiliki sifat paling tegas dan memaksa karena dibuat oleh lembaga berwenang disertai sanksi denda atau pidana adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Norma kesopanan",
+        "B. Norma kesusilaan",
+        "C. Norma hukum",
+        "D. Norma kebiasaan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Contoh penerapan norma adat dalam kehidupan bermasyarakat adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Melaksanakan salat atau ibadah sesuai keyakinan",
+        "B. Menjaga kebersihan lingkungan sekitar rumah",
+        "C. Melakukan musyawarah adat sebelum membuka lahan hutan",
+        "D. Membayar denda tilang karena menerobos lampu merah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Peran norma sosial dalam membantu masyarakat beradaptasi terhadap perubahan iklim adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Membebaskan warga membuka lahan dengan cara membakar hutan saat musim kemarau",
+        "B. Mengatur perilaku bersama, seperti menjaga daerah resapan air dan menghemat air bersih",
+        "C. Menghapus tradisi kerja bakti agar warga fokus pada urusan masing-masing",
+        "D. Mengabaikan peringatan dini cuaca ekstrem karena dianggap hal biasa"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Di sebuah desa pesisir yang sering mengalami banjir rob, warga menyepakati aturan tidak menebang pohon bakau dan wajib menanam bibit baru secara bergiliran. Aturan tersebut merupakan contoh....</b>",
+      "pilihan_jawaban": [
+        "A. Nilai material yang hanya menguntungkan satu kelompok",
+        "B. Norma sosial yang mendorong adaptasi perubahan iklim",
+        "C. Pelanggaran norma kesopanan di lingkungan sekitar",
+        "D. Kebiasaan individu yang tidak mengikat warga lain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Istilah toponimi berasal dari bahasa Yunani, yaitu topos dan onoma. Secara umum, toponimi adalah ilmu yang mempelajari tentang....</b>",
+      "pilihan_jawaban": [
+        "A. Asal-usul, makna, dan sejarah nama tempat",
+        "B. Peta, skala, dan proyeksi wilayah",
+        "C. Pergerakan lempeng bumi dan jenis batuan",
+        "D. Persebaran penduduk dan angka kelahiran"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Nama Bukittinggi diberikan karena wilayahnya berupa perbukitan tinggi yang sesuai dengan kondisi geografis setempat. Faktor yang memengaruhi penamaan tempat tersebut adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Faktor alam",
+        "B. Faktor perdagangan internasional",
+        "C. Faktor batas administrasi modern",
+        "D. Faktor perubahan iklim global"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Nama daerah Mukomuko di Provinsi Bengkulu berasal dari kata muko yang berarti \"muka\" atau berhadap-hadapan. Nama ini diambil dari pertemuan \"muka\" dua sungai besar yang ada di wilayah tersebut, yaitu Sungai Selagan dan Sungai Air Manjuto.<br><br><b>Berdasarkan cerita tersebut, nama Mukomuko berasal dari unsur....</b>",
+      "pilihan_jawaban": [
+        "A. Gunung",
+        "B. Sungai",
+        "C. Tumbuhan",
+        "D. Hewan"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
