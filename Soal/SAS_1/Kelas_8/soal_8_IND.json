@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "mata_pelajaran": "Bahasa Indonesia - Kelas VIII",
+    "mata_pelajaran": "Bahasa Indonesia",
     "jenis_ujian": "SAS",
     "jumlah_soal": 40,
     "durasi_menit": 90
@@ -173,7 +173,7 @@
     },
     {
       "id_soal": 16,
-      "gambar": "Images/SAS_1/images_IND_7/16.png",
+      "gambar": "Images/SAS_1/images_IND_8/16.png",
       "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
@@ -196,7 +196,7 @@
     },
     {
       "id_soal": 18,
-      "gambar": "Images/SAS_1/images_IND_7/18.png",
+      "gambar": "Images/SAS_1/images_IND_8/18.png",
       "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
@@ -241,7 +241,7 @@
     },
     {
       "id_soal": 22,
-      "gambar": "Images/SAS_1/images_IND_7/22.png",
+      "gambar": "Images/SAS_1/images_IND_8/22.png",
       "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
@@ -286,7 +286,7 @@
     },
     {
       "id_soal": 26,
-      "gambar": "Images/SAS_1/images_IND_7/26.png",
+      "gambar": "Images/SAS_1/images_IND_8/26.png",
       "teks_pertanyaan": "<b>Isi iklan di bawah ini adalah ....</b>",
       "pilihan_jawaban": [
         "A. Penawaran jasa",
