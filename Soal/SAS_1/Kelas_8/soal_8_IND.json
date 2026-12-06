@@ -63,7 +63,7 @@
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "\"Burung manyar <u>adalah</u> salah satu burung pemakan biji-bijian\"<br><br><b>Kata yang digarisbawahi pada kalimat di atas merupakan contoh kata ....</b>",
+      "teks_pertanyaan": "\"Burung manyar <u>adalah</u> salah satu burung pemakan biji-bijian\"<br><br><b>Kata yang digaris bawahi pada kalimat di atas merupakan contoh kata ....</b>",
       "pilihan_jawaban": [
         "A. Kata definisi",
         "B. Kata penjenis",
@@ -173,7 +173,8 @@
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "Perhatikan gambar yang bertuliskan: <i>\"DENGAN BELAJAR KITA BISA!!\"</i> dengan ilustrasi anak-anak membaca buku.<br><br><b>Gambar tersebut tergolong ....</b>",
+      "gambar": "Images/SAS_1/images_IND_7/16.png",
+      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -184,7 +185,7 @@
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "Perhatikan kalimat berikut: <i>\"DENGAN BELAJAR KITA BISA!!\"</i><br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
       "pilihan_jawaban": [
         "A. Menjadi tidak bisa",
         "B. Dengan belajar kita akan selalu bisa",
@@ -195,7 +196,8 @@
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "Perhatikan gambar yang bertuliskan: <i>\"HEMAT AIR SELAMATKAN BUMI\"</i> dengan ilustrasi keran air dan pohon.<br><br><b>Gambar tersebut tergolong ....</b>",
+      "gambar": "Images/SAS_1/images_IND_7/18.png",
+      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -206,7 +208,7 @@
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "Perhatikan kalimat berikut: <i>\"HEMAT AIR SELAMATKAN BUMI\"</i><br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
       "pilihan_jawaban": [
         "A. Gunakan air semaunya",
         "B. Gunakan air sehemat-hematnya",
@@ -217,7 +219,7 @@
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br><i>Sebuah baliho dipasang di tepi perempatan jalan dengan dominan gambar dibandingkan dengan tulisan.</i><br><br><b>Baliho yang sesuai dengan ilustrasi tersebut tergolong ....</b>",
+      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br>Sebuah baliho dipasang di tepi perempatan jalan dengan dominan gambar dibandingkan dengan tulisan.<br><br><b>Baliho yang sesuai dengan ilustrasi tersebut tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -228,7 +230,7 @@
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br><i>Di sebuah dinding toilet umum tertulis \"Kebersihan Sebagian dari Iman\".</i><br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br>Di sebuah dinding toilet umum tertulis \"Kebersihan Sebagian dari Iman\".<br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
       "pilihan_jawaban": [
         "A. Jadilah manusia yang bersih",
         "B. Bersih itu indah",
@@ -239,7 +241,8 @@
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "Perhatikan gambar yang bertuliskan: <i>\"LESTARIKAN LINGKUNGAN AYO HIJAUKAN BUMI !!! - AYO TANAM POHON\"</i> dengan ilustrasi pohon dan bukit hijau.<br><br><b>Gambar tersebut tergolong ....</b>",
+      "gambar": "Images/SAS_1/images_IND_7/22.png",
+      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -250,7 +253,7 @@
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Perhatikan kalimat pada gambar berikut: <i>\"LESTARIKAN LINGKUNGAN AYO HIJAUKAN BUMI !!! - AYO TANAM POHON\"</i><br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
       "pilihan_jawaban": [
         "A. Lestarikan lingkungan dengan menjaga kebersihan",
         "B. Lestarikan lingkungan dengan menanam pohon",
@@ -261,7 +264,7 @@
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Perhatikan teks berikut untuk menjawab soal nomor 24 dan 25!<br><i>Stop!!! TV kabel ilegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.</i><br><br><b>Teks tersebut tergolong ....</b>",
+      "teks_pertanyaan": "Perhatikan teks berikut untuk menjawab soal nomor 24 dan 25!<br>Stop!!! TV kabel ilegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.<br><br><b>Teks tersebut tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -272,7 +275,7 @@
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Perhatikan teks berikut untuk menjawab soal nomor 24 dan 25!<br><i>Stop!!! TV kabel ilegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.</i><br><br><b>Pesan yang ingin disampaikan pada teks tersebut adalah ....</b>",
+      "teks_pertanyaan": "Perhatikan teks berikut untuk menjawab soal nomor 24 dan 25!<br>Stop!!! TV kabel ilegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.<br><br><b>Pesan yang ingin disampaikan pada teks tersebut adalah ....</b>",
       "pilihan_jawaban": [
         "A. Ajakan berhenti menonton televisi berbayar.",
         "B. Ajakan menonton televisi yang memiliki saluran berbayar yang resmi.",
@@ -283,7 +286,8 @@
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Perhatikan iklan lowongan pekerjaan berikut:<br><i>\"DIBUTUHKAN SEGERA. Perusahaan yang bergerak di bidang Tekstil membutuhkan posisi untuk Jabatan sebagai berikut: MARKETING (SALES) LOKAL...\"</i><br><br><b>Isi iklan tersebut adalah ....</b>",
+      "gambar": "Images/SAS_1/images_IND_7/26.png",
+      "teks_pertanyaan": "<b>Isi iklan di bawah ini adalah ....</b>",
       "pilihan_jawaban": [
         "A. Penawaran jasa",
         "B. Penawaran barang",
@@ -371,7 +375,7 @@
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Topik yang dibahas dalam artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Topik yang dibahas dalam artikel ilmiah populer di atas adalah ....</b>",
       "pilihan_jawaban": [
         "A. Pendidikan",
         "B. Kesehatan",
@@ -382,7 +386,7 @@
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Berdasarkan bacaan artikel ilmiah populer <i>\"Dampak Negatif jika Anak Kurang Makan Sayur\"</i>:<br><br><b>Berdasarkan isi artikel ilmiah populer di atas, apa dampak negatif jika anak jarang makan sayur ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Berdasarkan isi artikel ilmiah populer di atas, apa dampak negatif jika anak jarang makan sayur ....</b>",
       "pilihan_jawaban": [
         "A. Pertumbuhan anak bisa tidak optimal",
         "B. Mengurangi risiko kegemukan",
@@ -393,7 +397,7 @@
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Berdasarkan bacaan artikel ilmiah populer <i>\"Dampak Negatif jika Anak Kurang Makan Sayur\"</i>:<br><br><b>Berdasarkan isi artikel ilmiah populer di atas, bagaimana cara agar anak tertarik memakan sayur ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Berdasarkan isi artikel ilmiah populer di atas, bagaimana cara agar anak tertarik memakan sayur ....</b>",
       "pilihan_jawaban": [
         "A. Menyajikan sayur dalam keadaan yang matang",
         "B. Mengajak anak untuk membeli sayur kesukaannya",
@@ -404,7 +408,7 @@
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "Berdasarkan bacaan artikel ilmiah populer <i>\"Dampak Negatif jika Anak Kurang Makan Sayur\"</i>:<br><br><b>Ide pokok paragraf kedua teks artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Ide pokok paragraf kedua teks artikel ilmiah populer di atas adalah ....</b>",
       "pilihan_jawaban": [
         "A. Dampak negatif jika anak tidak mau makan sayuran",
         "B. Manfaat yang didapat jika anak suka memakan sayuran",
@@ -415,7 +419,7 @@
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "Berdasarkan bacaan artikel ilmiah populer <i>\"Dampak Negatif jika Anak Kurang Makan Sayur\"</i>:<br><br><b>Pernyataan yang sesuai dengan isi teks artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Pernyataan yang sesuai dengan isi teks artikel ilmiah populer di atas adalah ....</b>",
       "pilihan_jawaban": [
         "A. Mengonsumsi sayuran segar dapat membantu membersihkan gigi",
         "B. Sayuran termasuk makanan yang memiliki kandungan serat yang rendah",
@@ -426,7 +430,7 @@
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Berdasarkan bacaan artikel ilmiah populer <i>\"Dampak Negatif jika Anak Kurang Makan Sayur\"</i>:<br><br><b>Arti kata \"obesitas\" dalam teks artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Arti kata \"obesitas\" dalam teks artikel ilmiah populer di atas adalah ....</b>",
       "pilihan_jawaban": [
         "A. Kurangnya konsentrasi seseorang",
         "B. Kondisi tubuh yang susah bergerak",
@@ -437,7 +441,7 @@
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Berdasarkan bacaan artikel ilmiah populer <i>\"Dampak Negatif jika Anak Kurang Makan Sayur\"</i>:<br><br><b>Di paragraf kedua teks artikel, cara penulis mengumpulkan data adalah dengan cara ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Di paragraf kedua teks artikel, cara penulis mengumpulkan data adalah dengan cara ....</b>",
       "pilihan_jawaban": [
         "A. Meneliti langsung",
         "B. Wawancara langsung",
