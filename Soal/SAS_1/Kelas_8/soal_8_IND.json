@@ -1,14 +1,14 @@
 {
   "metadata": {
     "mata_pelajaran": "Bahasa Indonesia",
-    "jenis_ujian": "SAS",
+    "jenis_ujian": "SAS_1",
     "jumlah_soal": 40,
     "durasi_menit": 90
   },
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "<b>Pengamatan dengan mengungkapkan gambaran umum suatu objek disebut ....</b>",
+      "teks_pertanyaan": "<b>Pengamatan dengan mengungkapkan gambaran umum suatu objek disebut....</b>",
       "pilihan_jawaban": [
         "A. Teks Narasi",
         "B. Teks Deskripsi",
@@ -19,18 +19,18 @@
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "<b>Struktur dari teks laporan hasil observasi di bawah ini adalah, <u>kecuali</u> ....</b>",
+      "teks_pertanyaan": "<b>Struktur dari teks laporan hasil observasi di bawah ini adalah, kecuali....</b>",
       "pilihan_jawaban": [
         "A. Judul",
         "B. Deskripsi Umum",
         "C. Deskripsi Bagian",
         "D. Penutup"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "D"
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "<b>Bagian yang memaparkan gambaran umum tentang objek yang diamati disebut ....</b>",
+      "teks_pertanyaan": "<b>Bagian yang memaparkan gambaran umum tentang objek yang diamati disebut....</b>",
       "pilihan_jawaban": [
         "A. Judul",
         "B. Deskripsi umum",
@@ -41,7 +41,7 @@
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "<b>Bagian yang memaparkan perincian lebih lanjut dari yang digambarkan disebut ....</b>",
+      "teks_pertanyaan": "<b>Bagian yang memaparkan perincian lebih lanjut dari yang digambarkan disebut....</b>",
       "pilihan_jawaban": [
         "A. Judul",
         "B. Deskripsi umum",
@@ -52,7 +52,7 @@
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "<b>Contoh dari kalimat definisi sebagai berikut, <u>kecuali</u> ....</b>",
+      "teks_pertanyaan": "<b>Contoh dari kalimat definisi sebagai berkut, kecuali.....</b>",
       "pilihan_jawaban": [
         "A. Adalah",
         "B. Merupakan",
@@ -63,9 +63,9 @@
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "\"Burung manyar <u>adalah</u> salah satu burung pemakan biji-bijian\"<br><br><b>Kata yang digaris bawahi pada kalimat di atas merupakan contoh kata ....</b>",
+      "teks_pertanyaan": "\"Burung manyar <u>adalah</u> salah satu burung pemakan biji-bijian\"<br><br><b>Kata yang digaris bawahi pada kalimat diatas merupakan contoh kata...</b>",
       "pilihan_jawaban": [
-        "A. Kata definisi",
+        "A. Kata defenisi",
         "B. Kata penjenis",
         "C. Istilah teknis",
         "D. Kata benda"
@@ -74,7 +74,7 @@
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "Bacalah kalimat berikut ini!<br><i>Temu lawak (curcuma xanthorrhiza) merupakan tanaman obat. Tanaman ini termasuk dalam suku temu-temuan (zingiberaceae).</i><br><br><b>Dilihat dari unsur kebahasaannya, ciri bahasa yang menonjol dalam kalimat tersebut, yaitu ....</b>",
+      "teks_pertanyaan": "Bacalah kalimat berikut ini!<br><br>Temu lawak (curcuma xanthorrhiza) merupakan tanaman obat. Tanaman ini termasuk dalam suku temu-temuan (zingiberaceae).<br><br><b>Dilihat dari unsur kebahasaannya, ciri bahasa yang menonjol dalam kalimat tersebut, yaitu...</b>",
       "pilihan_jawaban": [
         "A. Kata benda",
         "B. Kata verba",
@@ -85,29 +85,29 @@
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "Bacalah teks berikut ini untuk menjawab soal nomor 8–10!<br>Harimau sumatra adalah salah satu harimau yang memiliki ciri khusus. Ada ciri khusus binatang ini yang membedakan dengan harimau lainnya, misalnya harimau malaysia. Perbedaan tersebut bisa dilihat dari warna loreng dan ukuran fisiknya. Harimau sumatra warna lorengnya tampak lebih tegas dan ukuran tubuh memiliki bobot yang lebih besar.<br><br><b>Hal yang dilaporkan dalam kutipan tersebut adalah ....</b>",
+      "teks_pertanyaan": "Bacalah teks berikut ini untuk menjawab soal!<br><br>Harimau sumatra adalah salah satu harimau yang memiliki ciri khusus. Ada ciri khusus binatang ini yang membedakan dengan harimau lainnya, misalnya harimau malasyia. Perbedaan tersebut bisa dilihat dari warna loreng dan ukuran fisiknya. Harimau sumatra warna lorengnya tampak lebih tegas dan ukuran tubuh memiliki bobot yang lebih besar.<br><br><b>Hal yang dilaporkan dalam kutipan tersebut adalah....</b>",
       "pilihan_jawaban": [
         "A. Jenis harimau",
         "B. Ciri khusus harimau Sumatra",
         "C. Bentuk fisik harimau sumatra",
-        "D. Asal-usul harimau sumatra"
+        "D. Asal-usul harimau sumtra"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "Bacalah teks berikut ini untuk menjawab soal nomor 8–10!<br>Harimau sumatra adalah salah satu harimau yang memiliki ciri khusus. Ada ciri khusus binatang ini yang membedakan dengan harimau lainnya, misalnya harimau malaysia. Perbedaan tersebut bisa dilihat dari warna loreng dan ukuran fisiknya. Harimau sumatra warna lorengnya tampak lebih tegas dan ukuran tubuh memiliki bobot yang lebih besar.<br><br><b>Berikut yang tidak berkaitan dengan ciri fisik/khusus harimau sumatra adalah ....</b>",
+      "teks_pertanyaan": "Bacalah teks berikut ini untuk menjawab soal!<br><br>Harimau sumatra adalah salah satu harimau yang memiliki ciri khusus. Ada ciri khusus binatang ini yang membedakan dengan harimau lainnya, misalnya harimau malasyia. Perbedaan tersebut bisa dilihat dari warna loreng dan ukuran fisiknya. Harimau sumatra warna lorengnya tampak lebih tegas dan ukuran tubuh memiliki bobot yang lebih besar.<br><br><b>Berikut yang tidak berkaitan dengan ciri fisik/khusus harimau sumatra adalah...</b>",
       "pilihan_jawaban": [
         "A. Asalnya dari Sumatra",
-        "B. Warnanya loreng",
+        "B. Wamanya loreng",
         "C. Ukuran tubuh",
         "D. Corak warnanya"
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "B"
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "Bacalah teks berikut ini untuk menjawab soal nomor 8–10!<br>Harimau sumatra adalah salah satu harimau yang memiliki ciri khusus. Ada ciri khusus binatang ini yang membedakan dengan harimau lainnya, misalnya harimau malaysia. Perbedaan tersebut bisa dilihat dari warna loreng dan ukuran fisiknya. Harimau sumatra warna lorengnya tampak lebih tegas dan ukuran tubuh memiliki bobot yang lebih besar.<br><br><b>Dilihat dari strukturnya, kutipan tersebut termasuk teks laporan hasil observasi bagian ....</b>",
+      "teks_pertanyaan": "Bacalah teks berikut ini untuk menjawab soal!<br><br>Harimau sumatra adalah salah satu harimau yang memiliki ciri khusus. Ada ciri khusus binatang ini yang membedakan dengan harimau lainnya, misalnya harimau malasyia. Perbedaan tersebut bisa dilihat dari warna loreng dan ukuran fisiknya. Harimau sumatra warna lorengnya tampak lebih tegas dan ukuran tubuh memiliki bobot yang lebih besar.<br><br><b>Dilihat dari strukturnya, kutipan tersebut termasuk teks laporan hasil observasi bagian....</b>",
       "pilihan_jawaban": [
         "A. Definisi umum",
         "B. Definisi bagian",
@@ -118,9 +118,9 @@
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal nomor 11–13!<br>Sirsak termasuk salah satu buah yang sangat banyak khasiatnya. Selain mengandung vitamin, sirsak banyak dimanfaatkan untuk menyembuhkan kanker. Tidak heran, kalau ada pihak yang menyebutnya sebagai buah ajaib. Hasil penelitian dari beberapa perguruan tinggi membuktikan bahwa daun dan buah sirsaknya dapat menghalau sel kanker dengan aman dan efektif secara alami, tanpa rasa mual, berat badan turun, rambut rontok, seperti yang terjadi pada kemoterapi. Konon, daun sirsak memiliki daya kerja memperlambat pertumbuhan sel kanker sepuluh ribu kali lebih kuat dibandingkan dengan adriamycin dan kemoterapi yang biasa digunakan.<br><br><b>Hal yang disampaikan dalam teks tersebut adalah ....</b>",
+      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal!<br><br>Sirsak termasuk salah satu buah yang sangat banyak khasiatnya. Selain mengandung vitamin, sirsak banyak dimanfaatkan untuk menyembuhkan kanker. Tidak heran, kalau ada pihak yang menyebutnya sebagai buah ajaib. Hasil penelitian dari beberapa perguruan tinggi membuktikan bahwa daun dan buah sirsaknya dapat menghalau sel kanker dengan aman dan efektif secara alami, tanpa rasa mual, berat badan turun, rambut rontok, seperti yang terjadi pada kemoterapi. Konom, dan sirsak memiliki daya kerja memperlambat pertumbuhan sel kanker sepuluh ribu kali lebih kuat dibandingkan dengan adriamycin dan kemoterapi yang biasa digunakan.<br><br><b>Hal yang disampaikan dalam teks tersebut adalah....</b>",
       "pilihan_jawaban": [
-        "A. Sirsak memiliki khasiat untuk mengobati penyakit kanker",
+        "A. Sirsak memiliki kasiat untuk mengobati penyakit kanker",
         "B. Ciri-ciri buah dan daun sirsak yang dapat mengobati kanker",
         "C. Kandungan gizi yang terdapat dalam buah untuk mengobati kanker",
         "D. Zat antioksidan yang dapat mencegah kanker"
@@ -129,7 +129,7 @@
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal nomor 11–13!<br>Sirsak termasuk salah satu buah yang sangat banyak khasiatnya. Selain mengandung vitamin, sirsak banyak dimanfaatkan untuk menyembuhkan kanker. Tidak heran, kalau ada pihak yang menyebutnya sebagai buah ajaib. Hasil penelitian dari beberapa perguruan tinggi membuktikan bahwa daun dan buah sirsaknya dapat menghalau sel kanker dengan aman dan efektif secara alami, tanpa rasa mual, berat badan turun, rambut rontok, seperti yang terjadi pada kemoterapi. Konon, daun sirsak memiliki daya kerja memperlambat pertumbuhan sel kanker sepuluh ribu kali lebih kuat dibandingkan dengan adriamycin dan kemoterapi yang biasa digunakan.<br><br><b>Jika dilihat dari isinya, kutipan tersebut termasuk teks laporan hasil observasi bagian ....</b>",
+      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal!<br><br>Sirsak termasuk salah satu buah yang sangat banyak khasiatnya. Selain mengandung vitamin, sirsak banyak dimanfaatkan untuk menyembuhkan kanker. Tidak heran, kalau ada pihak yang menyebutnya sebagai buah ajaib. Hasil penelitian dari beberapa perguruan tinggi membuktikan bahwa daun dan buah sirsaknya dapat menghalau sel kanker dengan aman dan efektif secara alami, tanpa rasa mual, berat badan turun, rambut rontok, seperti yang terjadi pada kemoterapi. Konom, dan sirsak memiliki daya kerja memperlambat pertumbuhan sel kanker sepuluh ribu kali lebih kuat dibandingkan dengan adriamycin dan kemoterapi yang biasa digunakan.<br><br><b>Jika dilihat dari isinya, kutipan tersebut termasuk teks laporan hasil observasi bagian....</b>",
       "pilihan_jawaban": [
         "A. Deskripsi umum",
         "B. Deskripsi bagian",
@@ -140,18 +140,18 @@
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal nomor 11–13!<br>Sirsak termasuk salah satu buah yang sangat banyak khasiatnya. Selain mengandung vitamin, sirsak banyak dimanfaatkan untuk menyembuhkan kanker. Tidak heran, kalau ada pihak yang menyebutnya sebagai buah ajaib. Hasil penelitian dari beberapa perguruan tinggi membuktikan bahwa daun dan buah sirsaknya dapat menghalau sel kanker dengan aman dan efektif secara alami, tanpa rasa mual, berat badan turun, rambut rontok, seperti yang terjadi pada kemoterapi. Konon, daun sirsak memiliki daya kerja memperlambat pertumbuhan sel kanker sepuluh ribu kali lebih kuat dibandingkan dengan adriamycin dan kemoterapi yang biasa digunakan.<br><br><b>Kata teknis <i>kemoterapi</i> dalam kutipan tersebut bermakna ....</b>",
+      "teks_pertanyaan": "Bacalah teks berikut untuk menjawab soal!<br><br>Sirsak termasuk salah satu buah yang sangat banyak khasiatnya. Selain mengandung vitamin, sirsak banyak dimanfaatkan untuk menyembuhkan kanker. Tidak heran, kalau ada pihak yang menyebutnya sebagai buah ajaib. Hasil penelitian dari beberapa perguruan tinggi membuktikan bahwa daun dan buah sirsaknya dapat menghalau sel kanker dengan aman dan efektif secara alami, tanpa rasa mual, berat badan turun, rambut rontok, seperti yang terjadi pada kemoterapi. Konom, dan sirsak memiliki daya kerja memperlambat pertumbuhan sel kanker sepuluh ribu kali lebih kuat dibandingkan dengan adriamycin dan kemoterapi yang biasa digunakan.<br><br><b>Kata teknis kemoterapi dalam kutipan tersebut bermakna....</b>",
       "pilihan_jawaban": [
-        "A. Pengobatan dengan menggunakan bahan kimia yang sangat kuat untuk menghambat pertumbuhan sel kanker dalam tubuh.",
+        "A. Pengobatan dengan menggunakan bahan kimia yang sangat kuat untuk pertumbuhan sel kanker dalam tubuh.",
         "B. Pengobatan dengan cara melakukan operasi atau pengangkatan sel kanker dalam tubuh.",
         "C. Pengobatan dengan menggunakan penyinaran untuk menghentikan atau menghambat pertumbuhan sel kanker dalam tubuh.",
         "D. Pengobatan dengan menggunakan pemijatan untuk menghentikan atau menghambat pertumbuhan sel kanker dalam tubuh."
       ],
-      "kunci_jawaban": "A"
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "<b>Informasi yang menghadirkan perpaduan gambar dengan kata-kata, gerak dan ilustrasi disebut ....</b>",
+      "teks_pertanyaan": "<b>Informasi yang menghadirkan perpaduan gambar dengan kata-kata, gerak dan ilustrasi disebut......</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Slogan",
@@ -162,7 +162,7 @@
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "<b>Teks yang hanya berupa kata-kata singkat dan berupa motivasi disebut ....</b>",
+      "teks_pertanyaan": "<b>Teks yang hanya berupa kata-kata singkat dan berupa motivasi disebut....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Slogan",
@@ -173,21 +173,21 @@
     },
     {
       "id_soal": 16,
+      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong......</b>",
       "gambar": "Images/SAS_1/images_IND_8/16.png",
-      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
         "C. Slogan",
         "D. Spanduk"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah...</b>",
       "pilihan_jawaban": [
-        "A. Menjadi tidak bisa",
+        "A. Menjadi tidakbisa",
         "B. Dengan belajar kita akan selalu bisa",
         "C. Dengan belajar kita menghabiskan waktu",
         "D. Menjadi sia-sia"
@@ -196,8 +196,8 @@
     },
     {
       "id_soal": 18,
+      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong...</b>",
       "gambar": "Images/SAS_1/images_IND_8/18.png",
-      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -208,10 +208,10 @@
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah….</b>",
       "pilihan_jawaban": [
         "A. Gunakan air semaunya",
-        "B. Gunakan air sehemat-hematnya",
+        "B. Gunakan air sehemat hematnya",
         "C. Jangan gunakan air",
         "D. Jangan memboroskan air"
       ],
@@ -219,7 +219,7 @@
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br>Sebuah baliho dipasang di tepi perempatan jalan dengan dominan gambar dibandingkan dengan tulisan.<br><br><b>Baliho yang sesuai dengan ilustrasi tersebut tergolong ....</b>",
+      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br><br>Sebuah baliho dipasang di tepi perempatan jalan dengan dominan gambar dibandingkan dengan tulisan.<br><br><b>Baliho yang sesuai dengan ilustrasi tersebut tergolong….</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -230,19 +230,19 @@
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br>Di sebuah dinding toilet umum tertulis \"Kebersihan Sebagian dari Iman\".<br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "Perhatikan ilustrasi berikut!<br><br>Di sebuah dinding toilet umum terrtulis \"Kebersihan Sebagian dari Iman\".<br><br><b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah....</b>",
       "pilihan_jawaban": [
         "A. Jadilah manusia yang bersih",
         "B. Bersih itu indah",
         "C. Orang yang beriman maka hidupnya selalu suci dan bersih",
         "D. Jaga kebersihan"
       ],
-      "kunci_jawaban": "D"
+      "kunci_jawaban": "C"
     },
     {
       "id_soal": 22,
+      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong...</b>",
       "gambar": "Images/SAS_1/images_IND_8/22.png",
-      "teks_pertanyaan": "<b>Gambar di bawah ini tergolong ....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -253,7 +253,7 @@
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah ....</b>",
+      "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah...</b>",
       "pilihan_jawaban": [
         "A. Lestarikan lingkungan dengan menjaga kebersihan",
         "B. Lestarikan lingkungan dengan menanam pohon",
@@ -264,7 +264,7 @@
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "Perhatikan teks berikut untuk menjawab soal nomor 24 dan 25!<br>Stop!!! TV kabel ilegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.<br><br><b>Teks tersebut tergolong ....</b>",
+      "teks_pertanyaan": "Perhatikan teks beriku untuk menjawab soal!<br><br>Stop!!! TV kabel illegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.<br><br><b>Teks tersebut tergolong….</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -275,19 +275,19 @@
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "Perhatikan teks berikut untuk menjawab soal nomor 24 dan 25!<br>Stop!!! TV kabel ilegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.<br><br><b>Pesan yang ingin disampaikan pada teks tersebut adalah ....</b>",
+      "teks_pertanyaan": "Perhatikan teks beriku untuk menjawab soal!<br><br>Stop!!! TV kabel illegal.<br>Pastikan Anda memiliki TV berbayar yang resmi untuk memberikan tayangan kesayangan unggulan keluarga Anda.<br><br><b>Pesan yang ingin disampaikan pada teks tersebut adalah...</b>",
       "pilihan_jawaban": [
         "A. Ajakan berhenti menonton televisi berbayar.",
         "B. Ajakan menonton televisi yang memiliki saluran berbayar yang resmi.",
         "C. Ajakan membayar televisi yang kita tonton setiap hari atau berhenti menonton.",
-        "D. Ajakan menonton tayangan televisi unggulan dari televisi kabel ilegal."
+        "D. Ajakan menonton tayangan televisi unggulan dari televisi kabel illeg"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 26,
+      "teks_pertanyaan": "<b>Isi iklan di bawah ini adalah…</b>",
       "gambar": "Images/SAS_1/images_IND_8/26.png",
-      "teks_pertanyaan": "<b>Isi iklan di bawah ini adalah ....</b>",
       "pilihan_jawaban": [
         "A. Penawaran jasa",
         "B. Penawaran barang",
@@ -298,7 +298,7 @@
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "<b>Kata-kata yang mencerminkan visi dan memberi motivasi merupakan ciri-ciri ....</b>",
+      "teks_pertanyaan": "<b>Kata-kata yang mencerminkan visi dan memberi motivasi merupakan ciri-ciri....</b>",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Slogan",
@@ -309,9 +309,9 @@
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "<b>Perbedaan utama slogan dan poster adalah ....</b>",
+      "teks_pertanyaan": "<b>Perbedaan utama slogan dan poster adalah....</b>",
       "pilihan_jawaban": [
-        "A. Keberadaan teksnya",
+        "A. Keberadaaan teksnya",
         "B. Keberadaan gambarnya",
         "C. Tujuannya",
         "D. Penulisannya"
@@ -320,9 +320,9 @@
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "<b>Aktivitas literasi yang amat penting dan bermanfaat untuk mengembangkan sikap kritis terhadap berbagai permasalahan disebut ....</b>",
+      "teks_pertanyaan": "<b>Aktifitas literasi yang amat penting dan bermanfaat untuk mengembangkan sikap kritis terhadap berbagai permasalahan disebut....</b>",
       "pilihan_jawaban": [
-        "A. Artikel ilmiah populer",
+        "A. Artikel ilmiah popular",
         "B. Artikel",
         "C. Karya",
         "D. Fiksi"
@@ -331,7 +331,7 @@
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "<b>Berikut struktur artikel ilmiah populer, <u>kecuali</u> ....</b>",
+      "teks_pertanyaan": "<b>Berikut struktur artikel ilmiah populer, kecuali…</b>",
       "pilihan_jawaban": [
         "A. Judul",
         "B. Pendahuluan",
@@ -342,7 +342,7 @@
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "<b>Memaparkan pendapat (opini) yang diperkuat dengan bukti, data, alasan, dan rujukan merupakan struktur bagian ....</b>",
+      "teks_pertanyaan": "<b>Memaparkan pendapat (opini) yang diperkuat dengan bukti, data, alasan, dan rujukan merupakan struktur bagian......</b>",
       "pilihan_jawaban": [
         "A. Judul",
         "B. Pendahuluan",
@@ -353,7 +353,7 @@
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "<b>Memaparkan secara jelas dan padat mengenai pentingnya topik untuk dibahas merupakan struktur bagian ....</b>",
+      "teks_pertanyaan": "<b>Memaparkan secara jelas dan padat mengenai pentingnya topik untuk dibahas merupakan struktur bagian….</b>",
       "pilihan_jawaban": [
         "A. Judul",
         "B. Pendahuluan",
@@ -364,7 +364,7 @@
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "<b>Berikut ciri kebahasaan artikel ilmiah populer, <u>kecuali</u> ....</b>",
+      "teks_pertanyaan": "<b>Berikut ciri kebahsaan artikel ilmiah popular, kecuali ….</b>",
       "pilihan_jawaban": [
         "A. Bermakna lugas",
         "B. Kalimat efektif",
@@ -375,7 +375,7 @@
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Topik yang dibahas dalam artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Topik yang dibahas dalam artikel ilmiah populer di atas adalah ….</b>",
       "pilihan_jawaban": [
         "A. Pendidikan",
         "B. Kesehatan",
@@ -386,7 +386,7 @@
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Berdasarkan isi artikel ilmiah populer di atas, apa dampak negatif jika anak jarang makan sayur ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Berdasarkan isi artikel ilmiah populer di atas, apa dampak negatif jika anak jarang makan sayur...</b>",
       "pilihan_jawaban": [
         "A. Pertumbuhan anak bisa tidak optimal",
         "B. Mengurangi risiko kegemukan",
@@ -397,7 +397,7 @@
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Berdasarkan isi artikel ilmiah populer di atas, bagaimana cara agar anak tertarik memakan sayur ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Berdasarkan isi artikel ilmiah populer di atas, bagaimana cara agar anak tertarik memakan sayur...</b>",
       "pilihan_jawaban": [
         "A. Menyajikan sayur dalam keadaan yang matang",
         "B. Mengajak anak untuk membeli sayur kesukaannya",
@@ -408,7 +408,7 @@
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Ide pokok paragraf kedua teks artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Ide pokok paragraf kedua teks artikel ilmiah populer di atas adalah.....</b>",
       "pilihan_jawaban": [
         "A. Dampak negatif jika anak tidak mau makan sayuran",
         "B. Manfaat yang didapat jika anak suka memakan sayuran",
@@ -419,7 +419,7 @@
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Pernyataan yang sesuai dengan isi teks artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Pernyataan yang sesuai dengan isi teks artikel ilmiah populer di atas adalah......</b>",
       "pilihan_jawaban": [
         "A. Mengonsumsi sayuran segar dapat membantu membersihkan gigi",
         "B. Sayuran termasuk makanan yang memiliki kandungan serat yang rendah",
@@ -430,7 +430,7 @@
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Arti kata \"obesitas\" dalam teks artikel ilmiah populer di atas adalah ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Arti kata \"obesitas\" dalam teks artikel ilmiah populer di atas adalah….</b>",
       "pilihan_jawaban": [
         "A. Kurangnya konsentrasi seseorang",
         "B. Kondisi tubuh yang susah bergerak",
@@ -441,7 +441,7 @@
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal nomor 34–40!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br>1. Risiko obesitas dan masalah kesehatan lainnya.<br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br>2. Masalah mental dan emosional.<br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br>3. Masalah kesehatan gigi dan mulut.<br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><i>(Sumber: Solopos)</i><br><br><b>Di paragraf kedua teks artikel, cara penulis mengumpulkan data adalah dengan cara ....</b>",
+      "teks_pertanyaan": "Bacaan artikel ilmiah populer berikut digunakan untuk menjawab soal!<br><br><b>Dampak Negatif jika Anak Kurang Makan Sayur</b><br><br>Kurang makan sayur memiliki dampak negatif bagi kesehatan anak. Pertumbuhan dan perkembangan anak bisa tidak optimal jika mereka kurang asupan gizi dari sayur. Orang tua perlu mencukupi kebutuhan gizi anak saat memasuki usia 1 tahun hingga 12 tahun agar dapat mengoptimalkan pertumbuhan dan perkembangan yang sehat pada anak, termasuk memperhatikan asupan sayur. Sayangnya, tidak jarang orang tua menghadapi tantangan di mana anak menjadi susah makan, termasuk tidak mau makan sayur.<br><br>Jenama suplemen VegeBlend 21 Jr, seperti dikutip dari Antara pada Minggu (26/2/2023), menilai ada tiga cara yang bisa dilakukan orang tua supaya anak berselera untuk makan sayur, yaitu menyajikan sayur dalam bentuk yang menarik, membiarkan anak memilih sayur yang disukai saat berbelanja, dan mengajak mereka memasak sayur bersama.<br><br>Ada tiga dampak negatif terhadap kesehatan jika anak kurang makan sayur, yaitu:<br><br><b>1. Risiko obesitas dan masalah kesehatan lainnya.</b><br>Sayur mengandung serat yang bermanfaat untuk menjaga kesehatan pencernaan dan mengurangi risiko obesitas. Jika anak kurang makan sayur, mereka mungkin lebih cenderung mengonsumsi makanan olahan yang tinggi kalori dan rendah serat sehingga dapat meningkatkan risiko obesitas. Dalam jangka panjang, kekurangan makan sayur dapat menimbulkan masalah lain seperti diabetes dan penyakit jantung.<br><br><b>2. Masalah mental dan emosional.</b><br>Dampak lain jika anak kurang makan sayur adalah muncul masalah mental dan emosional. Sayur merupakan sumber nutrisi penting untuk kesehatan mental dan emosional, terutama asam folat yang dikenal dapat meningkatkan suasana hati dan mengurangi risiko depresi. Jika anak kurang makan sayur, mereka mungkin lebih rentan terhadap masalah mental dan emosional.<br><br><b>3. Masalah kesehatan gigi dan mulut.</b><br>Sayur yang dikonsumsi dengan cara dimakan segar atau dikonsumsi dalam bentuk jus juga dapat membantu membersihkan gigi dan mulut serta mencegah masalah seperti plak dan gigi berlubang.<br><br><i>(Sumber Solopos)</i><br><br><b>Diparagraf kedua teks artikel, cara penulis mengumpulkan data adalah dengan cara...</b>",
       "pilihan_jawaban": [
         "A. Meneliti langsung",
         "B. Wawancara langsung",
