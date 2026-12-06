@@ -1,1 +1,252 @@
-
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Makhorijul huruf ح adalah....",
+    "pilihan": [
+      "Tenggorokan atas",
+      "Tenggorokan tengah",
+      "Tenggorokan bawah",
+      "Pangkal lidah"
+    ]
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Makhorijul huruf غ adalah...",
+    "pilihan": [
+      "Tenggorokan atas",
+      "Tenggorokan tengah",
+      "Tenggorokan bawah",
+      "Pangkal lidah"
+    ]
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Makhorijul huruf ا adalah...",
+    "pilihan": [
+      "Tenggorokan atas",
+      "Tenggorokan tengah",
+      "Tenggorokan bawah",
+      "Pangkal lidah"
+    ]
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Makhorijul huruf ك adalah...",
+    "pilihan": [
+      "Pangkal lidah",
+      "Tangah lidah",
+      "Tepi lidah dengan gerakan atas kiri atau kanan",
+      "Ujung lidah dengan langit-langit"
+    ]
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Makhorijul huruf ش adalah...",
+    "pilihan": [
+      "Pangkal lidah",
+      "Tangah lidah",
+      "Tepi lidah dengan gerakan atas kiri atau kanan",
+      "Ujung lidah dengan langit-langit"
+    ]
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Makhorijul huruf ل adalah...",
+    "pilihan": [
+      "Pangkal lidah",
+      "Tangah lidah",
+      "Tepi lidah dengan gerakan atas kiri atau kanan",
+      "Ujung lidah dengan langit-langit"
+    ]
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Makharijul huruf ت adalah...",
+    "pilihan": [
+      "Bibir bawah dan bibir atas",
+      "Ujung lidah dengan ujung gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah",
+      "Ujung lidah dengan pangkal gigi seri atas"
+    ]
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Makhorijul huruf ص adalah...",
+    "pilihan": [
+      "Bibir bawah dan bibir atas",
+      "Ujung lidah dengan ujung gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah",
+      "Ujung lidah dengan pangkal gigi seri atas"
+    ]
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Makhorijul huruf ذ adalah...",
+    "pilihan": [
+      "Bibir bawah dan bibir atas",
+      "Ujung lidah dengan ujung gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah",
+      "Ujung lidah dengan pangkal gigi seri atas"
+    ]
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Makhorijul huruf م adalah...",
+    "pilihan": [
+      "Bibir bawah dan bibir atas",
+      "Ujung lidah dengan ujung gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah",
+      "Ujung lidah dengan pangkal gigi seri atas"
+    ]
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Makhorijul huruf ض adalah...",
+    "pilihan": [
+      "Tepi lidah dengan geraham atas kiri atau kanan",
+      "Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
+      "Ujung lidah dengan pangkal gigi seri atas",
+      "Ujung lidah dengan atasnya gigi seri bawah"
+    ]
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Makhorijul huruf ف adalah...",
+    "pilihan": [
+      "Tepi lidah dengan geraham atas kiri atau kanan",
+      "Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
+      "Ujung lidah dengan pangkal gigi seri atas",
+      "Ujung lidah dengan atasnya gigi seri bawah"
+    ]
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Huruf ج، ش،  dan ي makhorijul hurufnya adalah...",
+    "pilihan": [
+      "Tengah lidah",
+      "Huruf ujung lidah dengan langit-langit",
+      "Ujung lidah dengan pangkal gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah"
+    ]
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Huruf ل، ن dan ر makhorijul hurufnya adalah...",
+    "pilihan": [
+      "Tengah lidah",
+      "Huruf ujung lidah dengan langit-langit",
+      "Ujung lidah dengan pangkal gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah"
+    ]
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Huruf ط، د، dan ت makhorijul hurufnya adalah...",
+    "pilihan": [
+      "Tengah lidah",
+      "Huruf ujung lidah dengan langit-langit",
+      "Ujung lidah dengan pangkal gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah"
+    ]
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Huruf ص، ز، dan س makhorijul hurufnya adalah...",
+    "pilihan": [
+      "Tengah lidah",
+      "Huruf ujung lidah dengan langit-langit",
+      "Ujung lidah dengan pangkal gigi seri atas",
+      "Ujung lidah dan atasnya gigi seri bawah"
+    ]
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Huruf ظ، ذ، ث makhorijul hurufnya adalah...",
+    "pilihan": [
+      "Ujung lidah dengan ujung gigi seri atas",
+      "Paduan bibir bawah dan bibir atas",
+      "Dua ujung gigi seri atas dengan bibir  bawah bagian tengah",
+      "Tenggorokan"
+    ]
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Yang termasuk huruf hams di bawah ini, kecuali...",
+    "pilihan": [
+      "ت",
+      "ث",
+      "ح",
+      "و"
+    ]
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Yang termasuk huruf jahr di bawah ini adalah...",
+    "pilihan": [
+      "س",
+      "ش",
+      "ص",
+      "ض"
+    ]
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Huruf mad tobi'i berjumlah...",
+    "pilihan": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Di bawah ini yang termasuk contoh hukum bacaan mad tobi'i adalah...",
+    "pilihan": [
+      "جَمِيْلٌ",
+      "وَجَعَلَهُ",
+      "هُمَزَةٌ",
+      "يَلْبِسُ"
+    ]
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Di bawah ini yang termasuk huruf mad tobi'i, kecuali...",
+    "pilihan": [
+      "ا",
+      "ن",
+      "و",
+      "ي"
+    ]
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Nama tanda ( ّ ) yaitu...",
+    "pilihan": [
+      "Sukun",
+      "Tasydid",
+      "Dhommah",
+      "Kasroh"
+    ]
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Perhatian kalimat berikut لَاطِفِيْنَ adalah contoh hukum bacaan...",
+    "pilihan": [
+      "Mad Lin",
+      "Mad Iwadz",
+      "Mad Tobi'i",
+      "Mad 'Arid Lissukun"
+    ]
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Di bawah ini yang bukan contoh dari hukum bacaan mad tobi'i adalah...",
+    "pilihan": [
+      "مَالَكَ",
+      "اُمُوْرٌ",
+      "يَمِيْنٌ",
+      "اَسْلَمَ"
+    ]
+  }
+]
