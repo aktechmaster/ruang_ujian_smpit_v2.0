@@ -1,9 +1,9 @@
 {
   "metadata": {
     "mata_pelajaran": "TIK",
-    "jenis_ujian": "SAS_1",
+    "jenis_ujian": "SAS",
     "jumlah_soal": 39,
-    "durasi_menit": 90
+    "durasi_menit": 60
   },
   "bank_soal": [
     {
@@ -239,14 +239,14 @@
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "<b>Program yang menghitung frekuensi kata dalam teks berguna untuk....</b>",
+      "teks_pertanyaan": "<b>jika usia seseorang Adalah 27 tahun, maka nilai MHR yang dihitung dengan rumus MHR =220- umur Adalah....</b>",
       "pilihan_jawaban": [
-        "A. menghitung jumlah kalimat",
-        "B. melihat kata yang paling sering muncul",
-        "C. memeriksa kesalahan ejaan",
-        "D. mengonversi teks ke bentuk lain"
+        "A. 193 bpm",
+        "B. 195 bpm",
+        "C. 200 bpm",
+        "D. 180 bpm"
       ],
-      "kunci_jawaban": "B"
+      "kunci_jawaban": "A"
     },
     {
       "id_soal": 23,
@@ -305,12 +305,12 @@
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "<b>warna hijau sering digunakan dalam konten digital untuk menggambarkan</b>",
+      "teks_pertanyaan": "<b>Dalam pemrosesan teks, istilah normalisasi mengacu pada....</b>",
       "pilihan_jawaban": [
-        "A. semangat dan energi",
-        "B. optimisme dan kecerian",
-        "C. keseimbangan dan Kesehatan",
-        "D. ketenangan dan profesionalisme"
+        "A. menggabungkan semua kalimat dalam satu baris",
+        "B. menghapus spasi pada setiap kata",
+        "C. mengubah teks menjadi format seragam",
+        "D. menambahkan tanda baca pada setia kata"
       ],
       "kunci_jawaban": "C"
     },
@@ -327,14 +327,14 @@
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "<b>Dalam menggunakan rule of thirds, elemen utama pada desain ditempatkan di....</b>",
+      "teks_pertanyaan": "<b>konversi satuan waktu ke jam dalam algoritma menghitung kecepatan rata-rata bertujuan untuk....</b>",
       "pilihan_jawaban": [
-        "A. pusat layar",
-        "B. tepi kanan atas",
-        "C. titik-titik perpotongan garis vertikal dan horizontal",
-        "D. bagian bawah layar untuk keseimbangan"
+        "A. memastikan satuan waktu konsisten dalam satuan jarak",
+        "B. agar hasilnya dalam satuan meter",
+        "C. memudahka pengguna memasukkan data",
+        "D. meningkatkan ketelitian hasil perhitungan"
       ],
-      "kunci_jawaban": "C"
+      "kunci_jawaban": "A"
     },
     {
       "id_soal": 31,
