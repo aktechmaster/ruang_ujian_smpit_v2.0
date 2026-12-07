@@ -140,7 +140,7 @@
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ج، ش،</bdi> dan <bdi>ي</bdi> makhorijul hurufnya adalah...</span>",
+      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ج، ش، dan ي</bdi> makhorijul hurufnya adalah...</span>",
       "pilihan_jawaban": [
         "a. Tengah lidah",
         "b. Huruf ujung lidah dengan langit-langit",
@@ -151,7 +151,7 @@
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ل، ن</bdi> dan <bdi>ر</bdi> makhorijul hurufnya adalah...</span>",
+      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ل، ن dan ر</bdi> makhorijul hurufnya adalah...</span>",
       "pilihan_jawaban": [
         "a. Tengah lidah",
         "b. Huruf ujung lidah dengan langit-langit",
@@ -162,7 +162,7 @@
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ط، د،</bdi> dan <bdi>ت</bdi> makhorijul hurufnya adalah...</span>",
+      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ط، د، dan ت</bdi> makhorijul hurufnya adalah...</span>",
       "pilihan_jawaban": [
         "a. Tengah lidah",
         "b. Huruf ujung lidah dengan langit-langit",
@@ -173,7 +173,7 @@
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ص، ز،</bdi> dan <bdi>س</bdi> makhorijul hurufnya adalah...</span>",
+      "teks_pertanyaan": "<span dir=\"ltr\">Huruf <bdi>ص، ز، dan س</bdi> makhorijul hurufnya adalah...</span>",
       "pilihan_jawaban": [
         "a. Tengah lidah",
         "b. Huruf ujung lidah dengan langit-langit",
@@ -250,7 +250,7 @@
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Nama tanda ( ّ ) yaitu...",
+      "teks_pertanyaan": "<span dir=\"ltr\">Nama tanda ( <bdi>ّ</bdi> ) yaitu...</span>",
       "pilihan_jawaban": [
         "a. Sukun",
         "b. Tasydid",
@@ -283,4 +283,3 @@
     }
   ]
 }
-```[cite: 1]
