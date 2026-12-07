@@ -174,7 +174,7 @@
     {
       "id_soal": 16,
       "teks_pertanyaan": "<b>Gambar di bawah ini tergolong......</b>",
-      "gambar": "Images/SAS_1/images_IND_8/16.png",
+      "gambar": "Images/SAS_1/images_IND_8/16.jpg",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -197,7 +197,7 @@
     {
       "id_soal": 18,
       "teks_pertanyaan": "<b>Gambar di bawah ini tergolong...</b>",
-      "gambar": "Images/SAS_1/images_IND_8/18.png",
+      "gambar": "Images/SAS_1/images_IND_8/18.jpg",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -242,7 +242,7 @@
     {
       "id_soal": 22,
       "teks_pertanyaan": "<b>Gambar di bawah ini tergolong...</b>",
-      "gambar": "Images/SAS_1/images_IND_8/22.png",
+      "gambar": "Images/SAS_1/images_IND_8/22.jpg",
       "pilihan_jawaban": [
         "A. Iklan",
         "B. Poster",
@@ -287,7 +287,7 @@
     {
       "id_soal": 26,
       "teks_pertanyaan": "<b>Isi iklan di bawah ini adalah…</b>",
-      "gambar": "Images/SAS_1/images_IND_8/26.png",
+      "gambar": "Images/SAS_1/images_IND_8/26.jpg",
       "pilihan_jawaban": [
         "A. Penawaran jasa",
         "B. Penawaran barang",
