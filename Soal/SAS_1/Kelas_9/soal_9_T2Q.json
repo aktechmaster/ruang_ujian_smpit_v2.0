@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "mata_pelajaran": "T2Q",
+    "jenis_ujian": "SAS_GANJIL",
+    "jumlah_soal": 25,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Isymam adalah...",
+      "pilihan_jawaban": [
+        "a. Memiringkan bunyi fathah pada kasroh",
+        "b. Bibir monyong (mecucu) di tengah-tengah dengung (setelah men-sukun-kan nun) sebagai isyarat bunyi dhommah",
+        "c. Meringankan bunyi hamzah yang kedua",
+        "d. Berhenti sejenak tanpa bernafas selama 1 alif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<span dir=\"ltr\">Kata yang bergaris bawah merupakan bacaan………….</span>\n<bdi>قَالُوْا يٰٓاَبَانَا مَا لَكَ <u>لَا تَأْمَنَّا</u> عَلٰى يُوْسُفَ</bdi>",
+      "pilihan_jawaban": [
+        "a. Tashil",
+        "b. Imalah",
+        "c. Isymam",
+        "d. Badal/ibdal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Terdapat di surat apakah bacaan isymam………. ",
+      "pilihan_jawaban": [
+        "a. Q.S Hud : 41",
+        "b. Q.S Yusuf : 11",
+        "c. Q.S Fushilat : 44",
+        "d. Q.S Hujurat : 11"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Pengertian IMALAH adalah...",
+      "pilihan_jawaban": [
+        "a. Meringankan bunyi hamzah yang kedua",
+        "b. Memiringkan bunyi fathah pada kasroh",
+        "c. Menambah nun berbunyi 'ni' ketika tanwin bertemu hamzah washol",
+        "d. Mengganti huruf shod dengan huruf sin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<span dir=\"ltr\">Lafadz yang dibaca IMALAH pada ayat tersebut adalah...</span>\n<bdi>وَقَالَ ارْكَبُوْا فِيْهَا بِسْمِ اللّٰهِ مَجْرٰىهَا وَمُرْسٰىهَا</bdi>",
+      "pilihan_jawaban": [
+        "a. مَجْرٰىهَا",
+        "b. قَوْمًا اللّٰهُ",
+        "c. مَنْ رَاقٍ",
+        "d. اَلْمُصَيْطِرُوْنَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Pengertian TASHIL adalah...",
+      "pilihan_jawaban": [
+        "a. Memiringkan bunyi fathah pada kasroh",
+        "b. Bibir monyong sebagai isyarat bunyi dhommah",
+        "c. Meringankan bunyi hamzah yang kedua",
+        "d. Berhenti sejenak tanpa bernafas selama 1 alif"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bacaan TASHIL terdapat pada lafadz...</span>\n<bdi>وَلَوْ جَعَلْنٰهُ قُرْءَانًا اَعْجَمِيًّا لَّقَالُوْا لَوْلَا فُصِّلَتْ اٰيٰتُه ءَاَعْجَمِيٌّ وَّعَرَبِيٌّ</bdi>",
+      "pilihan_jawaban": [
+        "a. لَا تَأْمَنَّا",
+        "b. مَجْرٰىهَا",
+        "c. ءَاَعْجَمِيٌّ",
+        "d. كَلَّا بَلْ رَانَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafadz BI'SAL ISMU, <bdi>بِئْسَ الِاسْمُ</bdi> pada QS. Al-Hujurat ayat 11 dibaca...</span>",
+      "pilihan_jawaban": [
+        "a. Bi'salismu",
+        "b. Bi'sa al-ismu dengan saktah",
+        "c. Bi'sa limsu dengan imalah",
+        "d. Bi'salismu dengan isymam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Pengertian NUN WIQOYAH adalah...",
+      "pilihan_jawaban": [
+        "a. Huruf shod yang dibaca sin ketika washal",
+        "b. Nun tambahan berbunyi 'NI' ketika tanwin bertemu hamzah washol",
+        "c. Berhenti sejenak tanpa bernafas selama 1 alif",
+        "d. Memiringkan bunyi fathah pada kasroh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bagaimana membaca lafadz <bdi>الرَّسُوْلَا۠</bdi> jika dibaca washal dan waqaf ...</span>",
+      "pilihan_jawaban": [
+        "a. Jika washal LA dibaca pendek, jika waqaf LA dibaca panjang",
+        "b. Jika washal LA dibaca panjang, jika waqaf LA dibaca pendek",
+        "c. Jika washal LA dibaca sukun, jika waqaf LA dibaca panjang",
+        "d. Selalu dibaca sukun baik washal maupun waqaf"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafadz <bdi>وَيُطَافُ عَلَيْهِمْ بِاٰنِيَةٍ مِّنْ فِضَّةٍ وَّاَكْوَابٍ كَانَتْ قَوَارِيْرَا۠</bdi> (QS. Al-Insan: 15), aturan bacaan huruf RA adalah...</span>",
+      "pilihan_jawaban": [
+        "a. Jika washal RA dibaca panjang, jika waqaf RA dibaca sukun",
+        "b. Jika washal RA dibaca pendek, jika waqaf RA dibaca panjang",
+        "c. Selalu dibaca panjang dalam segala keadaan",
+        "d. Dibaca dengan isymam bibir monyong"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pengecualian pada lafadz <bdi>اِنَّآ اَعْتَدْنَا لِلْكٰفِرِيْنَ سَلٰسِلَا۟ وَاَغْلٰلًا وَّسَعِيْرًا</bdi> (QS. Al-Insan: 4) menyatakan bahwa jika waqaf, huruf LA-nya dibaca...</span>",
+      "pilihan_jawaban": [
+        "a. Wajib panjang 2 harakat saja",
+        "b. Sukun atau panjang 1 alif",
+        "c. Dengan saktah tanpa bernafas",
+        "d. Dengan memiringkan fathah ke kasroh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafadz <bdi>لِتَتْلُوْا</bdi> aturan bacaan huruf WA adalah...</span>",
+      "pilihan_jawaban": [
+        "a. Jika washal WA dibaca panjang, jika waqaf WA dibaca pendek",
+        "b. Jika washal WA dibaca pendek, jika waqaf WA dibaca sukun",
+        "c. Jika washal WA dibaca sukun, jika waqaf WA dibaca panjang",
+        "d. Selalu dibaca panjang saat washal dan waqaf"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "SAKTAH adalah berhenti sejenak tanpa bernafas selama...",
+      "pilihan_jawaban": [
+        "a. 1 alif",
+        "b. 2 alif",
+        "c. 3 alif",
+        "d. 4 alif"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafadz <bdi>اَمْ عِنْدَهُمْ خَزَاۤىِٕنُ رَبِّكَ اَمْ هُمُ الْمُصَۣيْطِرُوْنَ</bdi> bisa dibaca...</span>",
+      "pilihan_jawaban": [
+        "a. SHOD saja",
+        "b. SIN saja",
+        "c. SHOD atau SIN",
+        "d. ZAI atau SIN"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Tanda bulat lonjong, jika washal dibaca pendek dan jika waqaf dibaca panjang merupakan pengertian dari……",
+      "pilihan_jawaban": [
+        "a. Nun wiqayah",
+        "b. Badal/ibdal",
+        "c. Shifrul mustathil",
+        "d. Shifrul mustadir"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Tanda bulat bundar, jika washal dibaca pendek dan jika waqaf dibaca sukun merupakan pengertian dari….",
+      "pilihan_jawaban": [
+        "a. Nun wiqayah",
+        "b. Badal/ibdal",
+        "c. Shifrul mustathil",
+        "d. Shifrul mustadir"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Apa nama surat yang tidak boleh diawali dengan membaca basmallah…..",
+      "pilihan_jawaban": [
+        "a. Surat Yasin",
+        "b. Surat Al-Qiyamah",
+        "c. Surat At-Taubah",
+        "d. Surat Yunus"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Terdapat di surat apakah bacaan imaalah...",
+      "pilihan_jawaban": [
+        "a. Q.S Hud : 41",
+        "b. Q.S Yusuf : 11",
+        "c. Q.S Fushilat : 44",
+        "d. Q.S Hujurat : 11"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Terdapat di surat apakah bacaan tashil…..",
+      "pilihan_jawaban": [
+        "a. Q.S Hud : 41",
+        "b. Q.S Yusuf : 11",
+        "c. Q.S Fushilat : 44",
+        "d. Q.S Hujurat : 11"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<span dir=\"ltr\">Kalimat <bdi>لٰكِنَّا۠ هُوَ</bdi> ditandai tanda bulat lonjong, bila washol Na-nya dibaca......</span>",
+      "pilihan_jawaban": [
+        "a. Panjang",
+        "b. Pendek",
+        "c. Sukun",
+        "d. Boleh panjang dan pendek"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<bdi>اِذْ قَالَتْ اُمَّةٌ مِّنْهُمْ لِمَ تَعِظُوْنَ <u>قَوْمًاۙ ࣙاللّٰهُ</u> مُهْلِكُهُمْ اَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيْدًاۗ قَالُوْا مَعْذِرَةً اِلٰى رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُوْنَ</bdi>\n<span dir=\"ltr\">Kalimat yang bergaris bawah merupakan contoh bacaan...</span>",
+      "pilihan_jawaban": [
+        "a. Saktah",
+        "b. Badal/ibdal",
+        "c. Nun wiqoyah",
+        "d. Isymam"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<bdi>فَمَآ اٰمَنَ لِمُوْسٰىٓ اِلَّا ذُرِّيَّةٌ مِّنْ قَوْمِهٖ عَلٰى خَوْفٍ مِّنْ فِرْعَوْنَ <u>وَمَلَا۟ىِٕهِمْ</u> اَنْ يَّفْتِنَهُمْۗ وَاِنَّ فِرْعَوْنَ لَعَالٍ فِى الْاَرْضِۚ وَاِنَّهٗ لَمِنَ الْمُسْرِفِيْنَ</bdi>\n<span dir=\"ltr\">Kata yang bergaris bawah jika waqof dibaca....</span>",
+      "pilihan_jawaban": [
+        "a. Panjang",
+        "b. Pendek",
+        "c. Sukun",
+        "d. Boleh panjang dan pendek"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<span dir=\"ltr\"><bdi>وَقِيْلَ مَنْ ۜ رَاقٍۙ ۝٢٧</bdi> merupakan contoh bacaan...</span>",
+      "pilihan_jawaban": [
+        "a. Saktah",
+        "b. Badal/ibdal",
+        "c. Nun wiqoyah",
+        "d. Tashil"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<bdi>كَذٰلِكَ اَرْسَلْنٰكَ فِيْٓ اُمَّةٍ قَدْ خَلَتْ مِنْ قَبْلِهَآ اُمَمٌ لِّتَتْلُوَا۟ عَلَيْهِمُ الَّذِيْٓ اَوْحَيْنَآ اِلَيْكَ وَهُمْ يَكْفُرُوْنَ بِالرَّحْمٰنِۗ قُلْ هُوَ رَبِّيْ لَآ اِلٰهَ اِلَّا هُوَۚ عَلَيْهِ تَوَكَّلْتُ وَاِلَيْهِ مَتَابِ</bdi>\n<span dir=\"ltr\">Kalimat litatluwaa terdapat tanda bulat bundar, jika washal Wa-nya dibaca...</span>",
+      "pilihan_jawaban": [
+        "a. Panjang",
+        "b. Pendek",
+        "c. Sukun",
+        "d. Boleh panjang/pendek"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
