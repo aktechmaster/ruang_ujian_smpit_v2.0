@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Informatika",
+    "jenis_ujian": "SAS",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Tujuan manajemen/pengelolaan anggaran dengan menerapkan Berpikir Komputasional bertujuan....</b>",
+      "pilihan_jawaban": [
+        "A. Menghabiskan semua uang agar tidak tersisa",
+        "B. Menyusun anggaran berdasarkan tebakan dan perkiraan kasar",
+        "C. Mengelompokkan kebutuhan, menyusun rencana belanja, dan memprioritaskan pengeluaran dengan logis dan efisien",
+        "D. Menghindari mencatat pengeluaran agar tidak repot"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Berikut ini yang merupakan contoh penerapan Computational Thinking dalam kehidupan sehari-hari adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Menyelesaikan soal matematika tanpa mengikuti langkah-langkah tertentu",
+        "B. Menghafal jawaban dari soal tanpa memahami prosesnya",
+        "C. Membuat daftar belanja dengan mengelompokkan bahan makanan sesuai kategori",
+        "D. Mencontek pekerjaan teman agar lebih cepat selesai"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Perhatikan tujuan dilakukannya proses subnetting berikut.</b><br>(1) Mengurangi trafik di jaringan.<br>(2) Menjaga kemanan data.<br>(3) Menjaga privasi pengguna ketika beraktivitas di internet.<br><b>Tujuan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Kita dapat menginput gambar dengan perintah....</b>",
+      "pilihan_jawaban": [
+        "A. Pilih Tab Insert -> Pictures",
+        "B. Pilih Tab View -> Pictures",
+        "C. Pilih Tab File -> Pictures",
+        "D. Pilih Tab Design -> Pictures"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Berikut ini merupakan pasangan warna dan kode warna:</b><br>(1) Putih - #FFFF00<br>(2) Hitam - #880000<br>(3) Green - #00FF00<br>(4) Yellow - #FF00FF<br>(5) Merah - #FF0000<br><b>Pasangan kode warna yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1), (2) dan (4)",
+        "B. (3) dan (5)",
+        "C. (1), (2) dan (5)",
+        "D. (2), (3) dan (4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Berikut format file gambar yang sering digunakan dalam industri grafis dan fotografi profesional adalah....</b>",
+      "pilihan_jawaban": [
+        "A. JPG/JPEG",
+        "B. PNG",
+        "C. GIF",
+        "D. TIFF"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Komputer terhubung ke internet menggunakan protokol untuk berkomunikasi yang disebut dengan....</b>",
+      "pilihan_jawaban": [
+        "A. WiFi Address",
+        "B. IP Adress",
+        "C. Server",
+        "D. Paket Data"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Perhatikan alasan penggunaan VPN berikut:</b><br>(1) Menghindari hacker yang suka memata-matai korbannya<br>(2) Menjaga privasi pengguna<br>(3) Menjaga keamanan data perusahaan dari hacker<br><b>Alasan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (2) dan (3)",
+        "C. (1) dan (3)",
+        "D. (1) (2) dan (3)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Pernyataan berikut yang menunjukkan kelebihan backup di penyimpanan cloud dibanding eksternal drive adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Jika file utama terkena malware backup data tetap aman",
+        "B. Jika penyimpanan utama rusak. backup data tetap aman",
+        "C. Jika file utama hilang dicuri maling, backup data tetap aman",
+        "D. File backup dapat diakses dari mana saja"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Kamu melihat sebuah iklan di internet dan karena tertarik, kamu mengeklik iklan tersebut. Tanpa kamu sadari, iklan tersebut telah menginstal program berbahaya di komputer kamu. Teknik serangan ini disebut....</b>",
+      "pilihan_jawaban": [
+        "A. Serangan drive by download",
+        "B. Infeksi javascript",
+        "C. Malvertising",
+        "D. Injeksi URL"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Mengapa kita perlu melakukan pengolahan data?</b>",
+      "pilihan_jawaban": [
+        "A. Untuk membuat data menjadi lebih rumit dan sulit dipahami.",
+        "B. Agar data mentah tersimpan selamanya tanpa guna.",
+        "C. Untuk mengubah data menjadi informasi yang berguna dan mempermudah pengambilan keputusan.",
+        "D. Agar data tidak bisa digunakan kembali oleh orang lain."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Grafik yang efektif digunakan untuk menunjukkan tren atau perubahan data dari waktu ke waktu (misalnya pertumbuhan ekonomi dari tahun ke tahun). Sehingga kita bisa melihat apakah pertumbuhan tersebut naik, turun, atau stabil dengan sangat jelas, adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Garis",
+        "B. Batang Horizontal",
+        "C. Pie",
+        "D. Batang Vertikal"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Alasan kita perlu melakukan visualisasi data Excel adalah sebagai berikut, kecuali....</b>",
+      "pilihan_jawaban": [
+        "A. Mempercepat pemahaman data yang kompleks",
+        "B. Mempermudah identifikasi tren dan pola",
+        "C. Membuat data terlihat lebih rumit dan artistik",
+        "D. Mempermudah pengambilan keputusan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Definisi kecerdasan digital yang tepat adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Kemampuan untuk mengelola alat dan platform digital di tempat kerja",
+        "B. Kemampuan individu untuk memahami, mengelola, dan berpartisipasi dalam lingkungan digital yang semakin kompleks.",
+        "C. Kunci untuk memanfaatkan teknologi dalam mengembangkan bisnis, termasuk pemasaran online dan e-commerce.",
+        "D. Peran dalam memahami keamanan online dan etika digital, termasuk perlindungan data pribadi dan risiko siber."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Kemampuan individu untuk berinovasi, menciptakan, dan berkolaborasi menggunakan teknologi digital disebut sebagai....</b>",
+      "pilihan_jawaban": [
+        "A. Kewarganegaraan digital",
+        "B. Kreativitas digital",
+        "C. Daya saing digital",
+        "D. Literasi digital"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>turtle pada bahasa pemrograman python dignakan untuk....</b>",
+      "pilihan_jawaban": [
+        "A. Melakukan perhitungan matematika",
+        "B. Melakukan perbandingan",
+        "C. Melakukan analisi data",
+        "D. Menggambar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Pernyataan berikut yang menunjukkan kelebihan backup di penyimpanan cloud dibanding eksternal drive adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Jika file utama terkena malware, backup data tetap aman",
+        "B. Jika penyimpanan utama rusak, backup data tetap aman.",
+        "C. Jika file utama hilang dicuri maling, backup data tetap aman.",
+        "D. File backup dapat diakses dari mana saja."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Serangan di mana pengguna diarahkan untuk men-download aplikasi atau file yang berbahaya disebut dengan....</b>",
+      "pilihan_jawaban": [
+        "A. serangan drive by download",
+        "B. infeksi javascript",
+        "C. malvertising",
+        "D. injeksi url"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Jika sebuah menara Hanoi memiliki tiga buah lempeng dan 3 buah tongkat kayu A, B, dan C. Jika menara tersebut ingin dipindah dari A ke C. Maka jumlah langkah minimal yang dibutuhkan adalah....</b>",
+      "pilihan_jawaban": [
+        "A. 7",
+        "B. 8",
+        "C. 9",
+        "D. 10"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Model warna CMYK cocok digunakan....</b>",
+      "pilihan_jawaban": [
+        "A. pada tampilan layar komputer",
+        "B. untuk desain grafis beresolusi tinggi",
+        "C. pada proses pencetakan media fisik",
+        "D. untuk efek transparansi dalam gambar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Kelebihan model warna CMYK dibandingkan dengan RGB adalah....</b>",
+      "pilihan_jawaban": [
+        "A. lebih mudah dipahami",
+        "B. rentang warna yang lebih luas",
+        "C. kualitas gambar tidak rusak saat diperbesar",
+        "D. praktis untuk digunakan dalam percetakan."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Analogi paling cocok untuk teknologi VPN adalah....</b>",
+      "pilihan_jawaban": [
+        "A. jaringan pribadi",
+        "B. terowongan",
+        "C. firewall",
+        "D. enkripsi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Ketika seorang pengguna internet mengeklik sebuah iklan, maka penyerang akan menginstal perangkat lunak berbahaya ke komputer korban. Teknik serangan ini disebut....</b>",
+      "pilihan_jawaban": [
+        "A. drive-by download",
+        "B. infeksi javascript",
+        "C. malvertising",
+        "D. injeksi url"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Perhatikan pernyataan mengenai alamat IP berikut.</b><br>(1) Dapat digunakan untuk menentukan lokasi pengguna.<br>(2) Tidak perlu dijaga kerahasiaannya.<br>(3) Dapat ditampilkan dengan menggunakan Command Prompt.<br><b>Pernyataan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Perhatikan tujuan dilakukannya proses subnetting berikut.</b><br>(1) Mengurangi trafik di jaringan.<br>(2) Menjaga kemanan data.<br>(3) Menjaga privasi pengguna ketika beraktivitas di internet.<br><b>Tujuan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>(HOTS) Perhatikan alasan penggunaan VPN berikut.</b><br>(1) Menghindari hacker yang suka memata-matai korbannya.<br>(2) Menjaga privasi pengguna.<br>(3) Menjaga keamanan data perusahaan dari hacker.<br><b>Alasan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Jika kamu ingin mengembangkan sebuah resep makanan daerahmu, kemudian kamu menyusun langkah-langkah untuk membuat bahan utama dan bumbu, maka prinsip berpikir komputasional yang sedang diterapkan adalah....</b>",
+      "pilihan_jawaban": [
+        "A. abstraksi",
+        "B. algoritma",
+        "C. dekomposisi",
+        "D. pengenalan pola"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Ketika menambahkan rumus ke halaman dokumen, pengetikan rumus tidak dapat dilakukan dengan cara mengetik teks biasa. Hal ini disebabkan oleh beberapa alasan berikut.</b><br>(1) Rumus menggunakan simbol yang berbeda.<br>(2) Rumus memiliki struktur yang berbeda.<br>(3) Rumus memerlukan pengaturan paragraf yang berbeda.<br>(4) Rumus memerlukan pengaturan indentasi yang berbeda.<br><b>Alasan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1), (2), dan (3)",
+        "B. (1), (3), dan (4)",
+        "C. (1) dan (2)",
+        "D. (1) dan (4)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Template slide yang kamu pilih saat membuat presentasi akan secara otomatis mengatur hal berikut ini.</b><br>(1) Warna latar belakang slide.<br>(2) Jenis huruf yang digunakan.<br>(3) Ukuran huruf yang digunakan.<br><b>Jawaban yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1), (2), dan (3)",
+        "B. (2) dan (3)",
+        "C. (1) dan (3)",
+        "D. (1) dan (2)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Pada mobil otonom, kemampuan untuk membedakan dan mengenali objek-objek di jalan raya sangat penting. Mobil otonom harus dapat membedakan objek manusia, kendaraan, hewan, tiang lampu lalu lintas, dan lainnya. Teknologi pemrosesan citra digital yang paling cocok untuk digunakan dalam mobil otonom adalah....</b>",
+      "pilihan_jawaban": [
+        "A. filter kontras",
+        "B. deteksi tepi",
+        "C. filter warna",
+        "D. filter saturasi"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Berikut yang bukan merupakan kelemahan backup data di komputer lokal adalah</b>",
+      "pilihan_jawaban": [
+        "A. Penyimpanan lokal harus besar",
+        "B. Kurang aman dari serangan malware",
+        "C. Jika komputer hilang backup data ikuy hilang",
+        "D. Jika ruang penyimpanan rusak, back up ikut rusak bersama file utama"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Cermatilah pernyataan di bawah ini.</b><br>(1) Alamat IP dapat digunakan untuk menentukan lokasi pengguna<br>(2) Angka yang ada di alamat IPv4 adalah 0 sampai 255.<br>(3) Terdiri dari empat bagian yang masing-masing terdiri dari 8 bit<br><b>Pernyataan yang benar ditunjukkan oleh nomor adalah....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Perhatikan tujuan routing berikut.</b><br>(1) Memilih jalur yang akan dilewati oleh data yang dikirimkan<br>(2) Memastikan ada jalur tersedia untuk setiap paket yang dikirimkan dalam jaringan<br>(3) Menghindari tabrakan antarpaket data<br><b>Tujuan yang tepat ditunjukkan oleh nomor....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Mengukur jumlah data yang ditransmisikan dalam jaringan dilakukan untuk mengukur kecepatan jaringan. Pengujian ini disebut dengan....</b>",
+      "pilihan_jawaban": [
+        "A. uji bandwidth",
+        "B. uji hasil",
+        "C. uji ping",
+        "D. uji latensi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Jika layanan internet yang digunakan memiliki latensi yang tinggi, maka layanan Google berikut yang paling terganggu adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Google Mail",
+        "B. Pencarian Google",
+        "C. Google Meet",
+        "D. Google Drive"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Teknologi berikut yang diterapkan di VPN yang berguna menjaga privasi dan keamanan pengguna adalah....</b><br>(1) Mengubah IP pengguna<br>(2) Melakukan enkripsi<br>(3) Menggunakan sistem terowongan ketika mengirimkan data<br><b>Jawaban yang benar adalah....</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (1), (2), dan (3)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Jika semua warna dasar dicampur dengan saturasi maksimal, akan menghasilkan warna hitam, model warna yang digunakan adalah model warna....</b>",
+      "pilihan_jawaban": [
+        "A. RGB",
+        "B. CMYK",
+        "C. HSL",
+        "D. HSV"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Model warna CMYK akan dipilih dibandingkan dengan model warna RGB ketika....</b>",
+      "pilihan_jawaban": [
+        "A. mendesain logo digital",
+        "B. mendesain halaman web",
+        "C. mendesain game 3D",
+        "D. mendesain kaos"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>(HOTS) Fitur gambar yang tidak dapat diperbaiki menggunakan tools di aplikasi pengolah citra adalah....</b>",
+      "pilihan_jawaban": [
+        "A. kecerahan gambar",
+        "B. kekontrasan gambar",
+        "C. komposisi gambar",
+        "D. tekstur gambar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Jika Gianna bekerja sebagai arsitek, perspektif yang paling sering digunakan oleh Gianna ketika bekerja dengan gambar adalah....</b>",
+      "pilihan_jawaban": [
+        "A. persepektif satu titik (tertulis \"persepektif\" pada buku)",
+        "B. persepektif dua titik",
+        "C. persepektif tiga titik",
+        "D. persepektif empat titik"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
