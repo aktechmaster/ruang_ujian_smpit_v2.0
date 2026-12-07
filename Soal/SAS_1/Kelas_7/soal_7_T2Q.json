@@ -1,259 +1,285 @@
 {
   "metadata": {
-    "mata_pelajaran": "T2Q",
-    "jenis_ujian": "SAS_1",
+    "mata_pelajaran": "Tahsin Tahfidz Al-Qur'an (T2Q)",
+    "jenis_ujian": "SAS",
     "jumlah_soal": 25,
-    "durasi_menit": 90
+    "durasi_menit": 60
   },
-  "bank_soal":[
-  {
-    "nomor": 1,
-    "pertanyaan": "Makhorijul huruf ح adalah....",
-    "pilihan": [
-      "Tenggorokan atas",
-      "Tenggorokan tengah",
-      "Tenggorokan bawah",
-      "Pangkal lidah"
-    ]
-  },
-  {
-    "nomor": 2,
-    "pertanyaan": "Makhorijul huruf غ adalah...",
-    "pilihan": [
-      "Tenggorokan atas",
-      "Tenggorokan tengah",
-      "Tenggorokan bawah",
-      "Pangkal lidah"
-    ]
-  },
-  {
-    "nomor": 3,
-    "pertanyaan": "Makhorijul huruf ا adalah...",
-    "pilihan": [
-      "Tenggorokan atas",
-      "Tenggorokan tengah",
-      "Tenggorokan bawah",
-      "Pangkal lidah"
-    ]
-  },
-  {
-    "nomor": 4,
-    "pertanyaan": "Makhorijul huruf ك adalah...",
-    "pilihan": [
-      "Pangkal lidah",
-      "Tangah lidah",
-      "Tepi lidah dengan gerakan atas kiri atau kanan",
-      "Ujung lidah dengan langit-langit"
-    ]
-  },
-  {
-    "nomor": 5,
-    "pertanyaan": "Makhorijul huruf ش adalah...",
-    "pilihan": [
-      "Pangkal lidah",
-      "Tangah lidah",
-      "Tepi lidah dengan gerakan atas kiri atau kanan",
-      "Ujung lidah dengan langit-langit"
-    ]
-  },
-  {
-    "nomor": 6,
-    "pertanyaan": "Makhorijul huruf ل adalah...",
-    "pilihan": [
-      "Pangkal lidah",
-      "Tangah lidah",
-      "Tepi lidah dengan gerakan atas kiri atau kanan",
-      "Ujung lidah dengan langit-langit"
-    ]
-  },
-  {
-    "nomor": 7,
-    "pertanyaan": "Makharijul huruf ت adalah...",
-    "pilihan": [
-      "Bibir bawah dan bibir atas",
-      "Ujung lidah dengan ujung gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah",
-      "Ujung lidah dengan pangkal gigi seri atas"
-    ]
-  },
-  {
-    "nomor": 8,
-    "pertanyaan": "Makhorijul huruf ص adalah...",
-    "pilihan": [
-      "Bibir bawah dan bibir atas",
-      "Ujung lidah dengan ujung gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah",
-      "Ujung lidah dengan pangkal gigi seri atas"
-    ]
-  },
-  {
-    "nomor": 9,
-    "pertanyaan": "Makhorijul huruf ذ adalah...",
-    "pilihan": [
-      "Bibir bawah dan bibir atas",
-      "Ujung lidah dengan ujung gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah",
-      "Ujung lidah dengan pangkal gigi seri atas"
-    ]
-  },
-  {
-    "nomor": 10,
-    "pertanyaan": "Makhorijul huruf م adalah...",
-    "pilihan": [
-      "Bibir bawah dan bibir atas",
-      "Ujung lidah dengan ujung gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah",
-      "Ujung lidah dengan pangkal gigi seri atas"
-    ]
-  },
-  {
-    "nomor": 11,
-    "pertanyaan": "Makhorijul huruf ض adalah...",
-    "pilihan": [
-      "Tepi lidah dengan geraham atas kiri atau kanan",
-      "Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
-      "Ujung lidah dengan pangkal gigi seri atas",
-      "Ujung lidah dengan atasnya gigi seri bawah"
-    ]
-  },
-  {
-    "nomor": 12,
-    "pertanyaan": "Makhorijul huruf ف adalah...",
-    "pilihan": [
-      "Tepi lidah dengan geraham atas kiri atau kanan",
-      "Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
-      "Ujung lidah dengan pangkal gigi seri atas",
-      "Ujung lidah dengan atasnya gigi seri bawah"
-    ]
-  },
-  {
-    "nomor": 13,
-    "pertanyaan": "Huruf ج، ش،  dan ي makhorijul hurufnya adalah...",
-    "pilihan": [
-      "Tengah lidah",
-      "Huruf ujung lidah dengan langit-langit",
-      "Ujung lidah dengan pangkal gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah"
-    ]
-  },
-  {
-    "nomor": 14,
-    "pertanyaan": "Huruf ل، ن dan ر makhorijul hurufnya adalah...",
-    "pilihan": [
-      "Tengah lidah",
-      "Huruf ujung lidah dengan langit-langit",
-      "Ujung lidah dengan pangkal gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah"
-    ]
-  },
-  {
-    "nomor": 15,
-    "pertanyaan": "Huruf ط، د، dan ت makhorijul hurufnya adalah...",
-    "pilihan": [
-      "Tengah lidah",
-      "Huruf ujung lidah dengan langit-langit",
-      "Ujung lidah dengan pangkal gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah"
-    ]
-  },
-  {
-    "nomor": 16,
-    "pertanyaan": "Huruf ص، ز، dan س makhorijul hurufnya adalah...",
-    "pilihan": [
-      "Tengah lidah",
-      "Huruf ujung lidah dengan langit-langit",
-      "Ujung lidah dengan pangkal gigi seri atas",
-      "Ujung lidah dan atasnya gigi seri bawah"
-    ]
-  },
-  {
-    "nomor": 17,
-    "pertanyaan": "Huruf ظ، ذ، ث makhorijul hurufnya adalah...",
-    "pilihan": [
-      "Ujung lidah dengan ujung gigi seri atas",
-      "Paduan bibir bawah dan bibir atas",
-      "Dua ujung gigi seri atas dengan bibir  bawah bagian tengah",
-      "Tenggorokan"
-    ]
-  },
-  {
-    "nomor": 18,
-    "pertanyaan": "Yang termasuk huruf hams di bawah ini, kecuali...",
-    "pilihan": [
-      "ت",
-      "ث",
-      "ح",
-      "و"
-    ]
-  },
-  {
-    "nomor": 19,
-    "pertanyaan": "Yang termasuk huruf jahr di bawah ini adalah...",
-    "pilihan": [
-      "س",
-      "ش",
-      "ص",
-      "ض"
-    ]
-  },
-  {
-    "nomor": 20,
-    "pertanyaan": "Huruf mad tobi'i berjumlah...",
-    "pilihan": [
-      "2",
-      "3",
-      "4",
-      "5"
-    ]
-  },
-  {
-    "nomor": 21,
-    "pertanyaan": "Di bawah ini yang termasuk contoh hukum bacaan mad tobi'i adalah...",
-    "pilihan": [
-      "جَمِيْلٌ",
-      "وَجَعَلَهُ",
-      "هُمَزَةٌ",
-      "يَلْبِسُ"
-    ]
-  },
-  {
-    "nomor": 22,
-    "pertanyaan": "Di bawah ini yang termasuk huruf mad tobi'i, kecuali...",
-    "pilihan": [
-      "ا",
-      "ن",
-      "و",
-      "ي"
-    ]
-  },
-  {
-    "nomor": 23,
-    "pertanyaan": "Nama tanda ( ّ ) yaitu...",
-    "pilihan": [
-      "Sukun",
-      "Tasydid",
-      "Dhommah",
-      "Kasroh"
-    ]
-  },
-  {
-    "nomor": 24,
-    "pertanyaan": "Perhatian kalimat berikut لَاطِفِيْنَ adalah contoh hukum bacaan...",
-    "pilihan": [
-      "Mad Lin",
-      "Mad Iwadz",
-      "Mad Tobi'i",
-      "Mad 'Arid Lissukun"
-    ]
-  },
-  {
-    "nomor": 25,
-    "pertanyaan": "Di bawah ini yang bukan contoh dari hukum bacaan mad tobi'i adalah...",
-    "pilihan": [
-      "مَالَكَ",
-      "اُمُوْرٌ",
-      "يَمِيْنٌ",
-      "اَسْلَمَ"
-    ]
-  }
-]
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Makhorijul huruf ح adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Tenggorokan atas",
+        "B. Tenggorokan tengah",
+        "C. Tenggorokan bawah",
+        "D. Pangkal lidah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Makhorijul huruf غ adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tenggorokan atas",
+        "B. Tenggorokan tengah",
+        "C. Tenggorokan bawah",
+        "D. Pangkal lidah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Makhorijul huruf ا adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tenggorokan atas",
+        "B. Tenggorokan tengah",
+        "C. Tenggorokan bawah",
+        "D. Pangkal lidah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Makhorijul huruf ك adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Pangkal lidah",
+        "B. Tengah lidah",
+        "C. Tepi lidah dengan geraham atas kiri atau kanan",
+        "D. Ujung lidah dengan langit-langit"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Makhorijul huruf ش adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Pangkal lidah",
+        "B. Tengah lidah",
+        "C. Tepi lidah dengan geraham atas kiri atau kanan",
+        "D. Ujung lidah dengan langit-langit"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Makhorijul huruf ل adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Pangkal lidah",
+        "B. Tengah lidah",
+        "C. Tepi lidah dengan geraham atas kiri atau kanan",
+        "D. Ujung lidah dengan langit-langit"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Makharijul huruf ت adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Bibir bawah dan bibir atas",
+        "B. Ujung lidah dengan ujung gigi seri atas",
+        "C. Ujung lidah dan atasnya gigi seri bawah",
+        "D. Ujung lidah dengan pangkal gigi seri atas"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Makhorijul huruf ص adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Bibir bawah dan bibir atas",
+        "B. Ujung lidah dengan ujung gigi seri atas",
+        "C. Ujung lidah dan atasnya gigi seri bawah",
+        "D. Ujung lidah dengan pangkal gigi seri atas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Makhorijul huruf ذ adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Bibir bawah dan bibir atas",
+        "B. Ujung lidah dengan ujung gigi seri atas",
+        "C. Ujung lidah dan atasnya gigi seri bawah",
+        "D. Ujung lidah dengan pangkal gigi seri atas"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Makhorijul huruf م adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Bibir bawah dan bibir atas",
+        "B. Ujung lidah dengan ujung gigi seri atas",
+        "C. Ujung lidah dan atasnya gigi seri bawah",
+        "D. Ujung lidah dengan pangkal gigi seri atas"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Makhorijul huruf ض adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tepi lidah dengan geraham atas kiri atau kanan",
+        "B. Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
+        "C. Ujung lidah dengan pangkal gigi seri atas",
+        "D. Ujung lidah dengan atasnya gigi seri bawah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Makhorijul huruf ف adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tepi lidah dengan geraham atas kiri atau kanan",
+        "B. Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
+        "C. Ujung lidah dengan pangkal gigi seri atas",
+        "D. Ujung lidah dengan atasnya gigi seri bawah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Huruf ج، ش، dan ي makhorijul hurufnya adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tengah lidah",
+        "B. Huruf ujung lidah dengan langit-langit",
+        "C. Ujung lidah dengan pangkal gigi seri atas",
+        "D. Ujung lidah dan atasnya gigi seri bawah"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Huruf ل، ن dan ر makhorijul hurufnya adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tengah lidah",
+        "B. Huruf ujung lidah dengan langit-langit",
+        "C. Ujung lidah dengan pangkal gigi seri atas",
+        "D. Ujung lidah dan atasnya gigi seri bawah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Huruf ط، د، dan ت makhorijul hurufnya adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tengah lidah",
+        "B. Huruf ujung lidah dengan langit-langit",
+        "C. Ujung lidah dengan pangkal gigi seri atas",
+        "D. Ujung lidah dan atasnya gigi seri bawah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Huruf ص، ز، dan س makhorijul hurufnya adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Tengah lidah",
+        "B. Huruf ujung lidah dengan langit-langit",
+        "C. Ujung lidah dengan pangkal gigi seri atas",
+        "D. Ujung lidah dan atasnya gigi seri bawah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Huruf ظ، ذ، ث makhorijul hurufnya adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Ujung lidah dengan ujung gigi seri atas",
+        "B. Paduan bibir bawah dan bibir atas",
+        "C. Dua ujung gigi seri atas dengan bibir bawah bagian tengah",
+        "D. Tenggorokan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Yang termasuk huruf hams di bawah ini, kecuali...</b>",
+      "pilihan_jawaban": [
+        "A. ت",
+        "B. ث",
+        "C. ح",
+        "D. و"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Yang termasuk huruf jahr di bawah ini adalah...</b>",
+      "pilihan_jawaban": [
+        "A. س",
+        "B. ش",
+        "C. ص",
+        "D. ض"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Huruf mad tobi'i berjumlah...</b>",
+      "pilihan_jawaban": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Di bawah ini yang termasuk contoh hukum bacaan mad tobi'i adalah...</b>",
+      "pilihan_jawaban": [
+        "A. جَمِيْلٌ",
+        "B. وَجَعَلَهُ",
+        "C. هُمَزَةٌ",
+        "D. يَلْبِسُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Di bawah ini yang termasuk huruf mad tobi'i, kecuali...</b>",
+      "pilihan_jawaban": [
+        "A. ا",
+        "B. ن",
+        "C. و",
+        "D. ي"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Nama tanda ( ّ ) yaitu...</b>",
+      "pilihan_jawaban": [
+        "A. Sukun",
+        "B. Tasydid",
+        "C. Dhommah",
+        "D. Kasroh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Perhatian kalimat berikut لَاطِفِيْنَ adalah contoh hukum bacaan...</b>",
+      "pilihan_jawaban": [
+        "A. Mad Lin",
+        "B. Mad Iwadz",
+        "C. Mad Tobi'i",
+        "D. Mad 'Arid Lissukun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Di bawah ini yang bukan contoh dari hukum bacaan mad tobi'i adalah...</b>",
+      "pilihan_jawaban": [
+        "A. مَالَكَ",
+        "B. اُمُوْرٌ",
+        "C. يَمِيْنٌ",
+        "D. اَسْلَمَ"
+      ],
+      "kunci_jawaban": "D"
+    }
+  ]
+}
