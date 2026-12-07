@@ -1,1 +1,285 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "T2Q",
+    "jenis_ujian": "SAS_GANJIL",
+    "jumlah_soal": 25,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Secara istilah ilmu tajwid, pengertian ghunnah adalah ....",
+      "pilihan_jawaban": [
+        "a. huruf nun sukun atau tanwin yang bertemu dengan huruf halqi",
+        "b. huruf nun atau mim yang bertasydid dan dibaca mendengung",
+        "c. huruf mim sukun yang bertemu dengan huruf ba’ dan dibaca samar",
+        "d. huruf nun atau mim sukun yang dibaca jelas tanpa dengung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<span dir=\"ltr\">Hukum bacaan nun sukun (<bdi>نْ</bdi>) atau tanwin (<bdi>ـً ـٍ ـٌ</bdi>) apabila bertemu dengan huruf hijaiyah terbagi menjadi ....</span>",
+      "pilihan_jawaban": [
+        "a. 6 bagian",
+        "b. 3 bagian",
+        "c. 4 bagian",
+        "d. 5 bagian"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<span dir=\"ltr\">Apabila nun sukun atau tanwin bertemu dengan salah satu huruf <bdi>ء ح خ ع غ هـ</bdi>, maka cara membacanya adalah ....</span>",
+      "pilihan_jawaban": [
+        "a. samar-samar disertai dengung",
+        "b. melebur ke huruf berikutnya tanpa dengung",
+        "c. diganti menjadi bunyi mim sukun",
+        "d. Jelas tanpa mendengung"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Perbedaan utama antara Idghom Bighunnah dan Idghom Bilaghunnah terletak pada ....",
+      "pilihan_jawaban": [
+        "a. ada atau tidak adanya dengung saat meleburkan bunyi",
+        "b. jelas atau samarnya bunyi mim sukun",
+        "c. perubahan bunyi nun sukun menjadi mim sukun",
+        "d. panjang pendeknya bacaan mad thabi’i"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Cara membaca hukum Iqlab yang tepat adalah ....",
+      "pilihan_jawaban": [
+        "a. bunyi nun sukun/tanwin dibaca jelas di tenggorokan",
+        "b. bunyi nun sukun/tanwin dileburkan tanpa dengung",
+        "c. bunyi nun sukun/tanwin diganti menjadi bunyi mim sukun disertai dengung",
+        "d. bunyi mim sukun dibaca jelas dengan merapatkan bibir"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<span dir=\"ltr\">Hukum bacaan idhar halqi terjadi apabila nun sukun (<bdi>نْ</bdi>) atau tanwin bertemu dengan salah satu huruf halqi. Kelompok huruf berikut yang semuanya termasuk huruf idhar halqi adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. ا، ح، خ، ع، غ، هـ",
+        "b. ن، م، و، ل، ر",
+        "c. ت، ث، ج، د، ذ",
+        "d. ظ، ف، ق، ك، ص"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Manakah pasangan huruf dan syarat yang tepat untuk bacaan idgham bighunnah?",
+      "pilihan_jawaban": [
+        "a. Nun sukun atau tanwin bertemu ل atau ر",
+        "b. Nun sukun atau tanwin bertemu ي، ن، م، atau و",
+        "c. Mim sukun bertemu ب di lain kata",
+        "d. Nun sukun bertemu ب lalu berubah menjadi mim"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Contoh bacaan idgham bighunnah pada potongan ayat berikut terdapat pada ...",
+      "pilihan_jawaban": [
+        "a. مِنْ لَدُنْهُ",
+        "b. مِنْ بَعْدِ",
+        "c. مَنْ يَعْمَلْ",
+        "d. عَلَيْهِمْ بِحِجَارَةٍ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Huruf idgham bilaghunnah terdiri atas dua huruf hijaiyah, yaitu ...",
+      "pilihan_jawaban": [
+        "a. م dan ن",
+        "b. و dan ي",
+        "c. ل dan ر",
+        "d. ق dan ك"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<span dir=\"ltr\">Bagaimana cara membaca lafal \"<bdi>غَفُوْرٌ رَحِيْمٌ</bdi>\" (ghafuurur rahiim) sesuai kaidah idgham bilaghunnah?</span>",
+      "pilihan_jawaban": [
+        "a. Tanwin dileburkan ke huruf ر dengan dengung panjang",
+        "b. Tanwin dibaca jelas terpisah dari huruf ر",
+        "c. Tanwin dileburkan ke huruf ر tanpa dengung",
+        "d. Tanwin diubah menjadi bunyi mim yang didengungkan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<span dir=\"ltr\">Hukum bacaan iqlab terjadi ketika nun sukun (<bdi>نْ</bdi>) atau tanwin bertemu dengan huruf ...</span>",
+      "pilihan_jawaban": [
+        "a. ب",
+        "b. م",
+        "c. ف",
+        "d. و"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafal \"<bdi>سَمِيْعٌ بَصِيْرٌ</bdi>\" (samii'un bashiir), bunyi tanwin pada kata samii'un berubah menjadi bunyi ...</span>",
+      "pilihan_jawaban": [
+        "a. Nun sukun yang jelas",
+        "b. Mim disertai dengung",
+        "c. Lam yang ditasydidkan",
+        "d. Wau sukun tanpa dengung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<span dir=\"ltr\">Idhar syafawi terjadi apabila mim sukun (<bdi>مْ</bdi>) bertemu dengan huruf hijaiyah selain ...</span>",
+      "pilihan_jawaban": [
+        "a. ل dan ر",
+        "b. ء dan هـ",
+        "c. م dan ب",
+        "d. ت dan ث"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<span dir=\"ltr\">Lafal \"<bdi>لَهُمْ دِيْنُهُمْ</bdi>\" lahum diinuhum hukum bacaan dari potongan ayat berikut adalah?</span>",
+      "pilihan_jawaban": [
+        "a. Idhar halqi",
+        "b. Ikhfa syafawi",
+        "c. Idhar syafawi",
+        "d. Idghom mitsli"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafal \"<bdi>كُمْ مَا</bdi>\" (kum maa), cara membaca pertemuan mim sukun dengan huruf <bdi>م</bdi> adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Jelas tanpa dengung",
+        "b. Samar di bibir dengan dengung tipis",
+        "c. Dileburkan menjadi satu mim bertasydid dengan dengung",
+        "d. Dibaca pantulan seperti qalqalah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Contoh bacaan ikhfa syafawi pada ayat Al-Qur'an terdapat pada lafal ...",
+      "pilihan_jawaban": [
+        "a. تَرْمِيْهِمْ بِحِجَارَةٍ",
+        "b. أَنْعَمْتَ عَلَيْهِمْ",
+        "c. فِيْ قُلُوْبِهِمْ مَرَضٌ",
+        "d. وَلَمْ يَكُنْ لَهُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<span dir=\"ltr\">Ciri utama bacaan idhar qamariyah pada <bdi>ال</bdi> (alif lam ta'rif) adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Huruf lam dibaca jelas dan tidak ditasydidkan",
+        "b. Huruf lam lebur ke huruf setelahnya yang bertasydid",
+        "c. Huruf alif dan lam dibaca dengung dua harakat",
+        "d. Huruf lam diubah menjadi bunyi nun sukun"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Manakah kata berikut yang mengandung bacaan idhar qamariyah?",
+      "pilihan_jawaban": [
+        "a. الشَّمْسُ",
+        "b. الرَّحْمٰنُ",
+        "c. الْقَمَرُ",
+        "d. النَّاسُ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Contoh bacaan idgham mutamatsilain terdapat pada lafal ...",
+      "pilihan_jawaban": [
+        "a. قَدْ تَبَيَّنَ",
+        "b. اِضْرِبْ بِعَصَاكَ",
+        "c. اَلْحَمْد",
+        "d. فَقُلْ رَبُّكُمْ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafal \"<bdi>قُلْ رَبِّ</bdi>\" (qur rabbi), huruf <bdi>ل</bdi> sukun bertemu dengan huruf <bdi>ر</bdi> sehingga termasuk hokum bacaan ...</span>",
+      "pilihan_jawaban": [
+        "a. Idghom Mutamatsilain",
+        "b. Idghom Mutaqoribain",
+        "c. Idghom Mutajanisain",
+        "d. Idghom Mitsli"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Idgham mutajanisain terjadi apabila dua huruf yang bertemu memiliki ...",
+      "pilihan_jawaban": [
+        "a. Makhraj yang sama tetapi sifat yang berbeda",
+        "b. Makhraj dan sifat yang sama persis",
+        "c. Makhraj yang berjauhan dan sifat sama",
+        "d. Bunyi dengung dua harakat pada huruf kedua"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<span dir=\"ltr\">Mengapa bacaan pada kata \"<bdi>الدُّنْيَا</bdi>\" (ad-dunyaa) disebut idhar wajib?</span>",
+      "pilihan_jawaban": [
+        "a. Karena nun sukun bertemu ي dalam satu kata sehingga tidak diidghamkan",
+        "b. Karena nun sukun bertemu د yang merupakan huruf halqi",
+        "c. Karena huruf ي berharakat sukun setelah kasrah",
+        "d. Karena huruf nun bertasydid di tengah kata"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<span dir=\"ltr\">Cara membaca <bdi>ال</bdi> (alif lam ta'rif) pada bacaan idgham syamsiyah adalah ...</span>",
+      "pilihan_jawaban": [
+        "a. Huruf lam dibaca jelas dan terang",
+        "b. Huruf lam dileburkan ke huruf berikutnya yang bertasydid",
+        "c. Huruf lam dibaca samar dengan dengung tipis",
+        "d. Huruf lam dipanjangkan empat harakat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<span dir=\"ltr\">Lafadz Jalalah (<bdi>اللّٰه</bdi>) dibaca tafkhim (tebal) apabila didahului oleh harakat ...</span>",
+      "pilihan_jawaban": [
+        "a. Kasrah asli",
+        "b. Fathah atau dhammah",
+        "c. Sukun setelah kasrah",
+        "d. Tanwin kasrah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<span dir=\"ltr\">Pada lafal \"<bdi>بِسْمِ اللّٰهِ</bdi>\" (bismillaah), lafadz Jalalah dibaca tarqiq (tipis) karena didahului oleh harakat ...</span>",
+      "pilihan_jawaban": [
+        "a. Fathah",
+        "b. Dhammah",
+        "c. Kasrah",
+        "d. Fathatain"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
