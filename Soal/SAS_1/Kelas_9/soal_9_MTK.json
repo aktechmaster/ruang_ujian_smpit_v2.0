@@ -8,7 +8,7 @@
   "bank_soal": [
     {
       "id_soal": 1,
-      "teks_pertanyaan": "<b>Hasil dari 16<sup>3/4</sup> adalah . . . .</b>",
+      "teks_pertanyaan": "Hasil dari \\(16^{\\frac{3}{4}}\\) adalah...",
       "pilihan_jawaban": [
         "A. 256",
         "B. 32",
@@ -19,40 +19,40 @@
     },
     {
       "id_soal": 2,
-      "teks_pertanyaan": "<b>Hasil pembagian 7<sup>-10</sup> : 7<sup>-8</sup> adalah . . . .</b>",
+      "teks_pertanyaan": "Hasil pembagian \\(7^{-10} : 7^{-8}\\) adalah...",
       "pilihan_jawaban": [
-        "A. -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">49</span></span>",
-        "B. -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">14</span></span>",
-        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">49</span></span>",
-        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">14</span></span>"
+        "A. -\\(\\frac{1}{49}\\)",
+        "B. -\\(\\frac{1}{14}\\)",
+        "C. \\(\\frac{1}{49}\\)",
+        "D. \\(\\frac{1}{14}\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 3,
-      "teks_pertanyaan": "<b>Hasil pemangkatan dari (-5a<sup>2</sup>)<sup>-3</sup> adalah . . . .</b>",
+      "teks_pertanyaan": "Hasil pemangkatan dari \\((-5a^2)^{-3}\\) adalah...",
       "pilihan_jawaban": [
-        "A. -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">125a<sup>5</sup></span></span>",
-        "B. -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">125a<sup>6</sup></span></span>",
-        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">125a<sup>5</sup></span></span>",
-        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">125a<sup>6</sup></span></span>"
+        "A. -\\(\\frac{1}{125a^5}\\)",
+        "B. -\\(\\frac{1}{125a^6}\\)",
+        "C. \\(\\frac{1}{125a^5}\\)",
+        "D. \\(\\frac{1}{125a^6}\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 4,
-      "teks_pertanyaan": "<b>Bentuk <sup>9</sup>√b<sup>4</sup> dinyatakan dalam bentuk eksponen pecahan adalah…</b>",
+      "teks_pertanyaan": "Bentuk \\(\\sqrt[9]{b^4}\\) dinyatakan dalam bentuk eksponen pecahan adalah...",
       "pilihan_jawaban": [
-        "A. 9<sup>4/b</sup>",
-        "B. 4<sup>b/9</sup>",
-        "C. b<sup>4/9</sup>",
-        "D. b<sup>9/4</sup>"
+        "A. \\(9^{\\frac{4}{b}}\\)",
+        "B. \\(4^{\\frac{b}{9}}\\)",
+        "C. \\(b^{\\frac{4}{9}}\\)",
+        "D. \\(b^{\\frac{9}{4}}\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 5,
-      "teks_pertanyaan": "<b>Hasil dari (27)<sup>2/3</sup> + (16)<sup>1/4</sup> - 32<sup>3/5</sup> adalah . . .</b>",
+      "teks_pertanyaan": "Hasil dari \\((27)^{\\frac{2}{3}} + (16)^{\\frac{1}{4}} - 32^{\\frac{3}{5}}\\) adalah...",
       "pilihan_jawaban": [
         "A. 9",
         "B. 7",
@@ -63,18 +63,18 @@
     },
     {
       "id_soal": 6,
-      "teks_pertanyaan": "<b>Susunan bilangan <sup>4</sup>√256, √64, <sup>3</sup>√125 dari besar ke kecil adalah....</b>",
+      "teks_pertanyaan": "Susunan bilangan \\(\\sqrt[4]{256}\\), \\(\\sqrt{64}\\), \\(\\sqrt[3]{125}\\) dari besar ke kecil adalah...",
       "pilihan_jawaban": [
-        "A. √64, <sup>4</sup>√256, <sup>3</sup>√125",
-        "B. <sup>3</sup>√125, <sup>4</sup>√256, √64",
-        "C. √64, <sup>3</sup>√125, <sup>4</sup>√256",
-        "D. <sup>3</sup>√125, √64, <sup>4</sup>√256"
+        "A. \\(\\sqrt{64}\\), \\(\\sqrt[4]{256}\\), \\(\\sqrt[3]{125}\\)",
+        "B. \\(\\sqrt[3]{125}\\), \\(\\sqrt[4]{256}\\), \\(\\sqrt{64}\\)",
+        "C. \\(\\sqrt{64}\\), \\(\\sqrt[3]{125}\\), \\(\\sqrt[4]{256}\\)",
+        "D. \\(\\sqrt[3]{125}\\), \\(\\sqrt{64}\\), \\(\\sqrt[4]{256}\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 7,
-      "teks_pertanyaan": "<b>Hasil pemangkatan dari bilangan 8<sup>7/6</sup> : 8<sup>3/6</sup> adalah…</b>",
+      "teks_pertanyaan": "Hasil pemangkatan dari bilangan \\(8^{\\frac{7}{6}} : 8^{\\frac{3}{6}}\\) adalah...",
       "pilihan_jawaban": [
         "A. 4",
         "B. 6",
@@ -85,216 +85,216 @@
     },
     {
       "id_soal": 8,
-      "teks_pertanyaan": "<b>Bentuk paling sederhana dari akar bilangan √180 adalah….</b>",
+      "teks_pertanyaan": "Bentuk paling sederhana dari akar bilangan \\(\\sqrt{180}\\) adalah...",
       "pilihan_jawaban": [
-        "A. 7√5",
-        "B. 6√5",
-        "C. 5√5",
-        "D. 4√5"
+        "A. \\(7\\sqrt{5}\\)",
+        "B. \\(6\\sqrt{5}\\)",
+        "C. \\(5\\sqrt{5}\\)",
+        "D. \\(4\\sqrt{5}\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "<b>Hasil dari √98 - √32 + √50 adalah….</b>",
+      "teks_pertanyaan": "Hasil dari \\(\\sqrt{98} - \\sqrt{32} + \\sqrt{50}\\) adalah...",
       "pilihan_jawaban": [
-        "A. 8√2",
-        "B. -3√2",
-        "C. 6√3",
-        "D. 8√3"
+        "A. \\(8\\sqrt{2}\\)",
+        "B. \\(-3\\sqrt{2}\\)",
+        "C. \\(6\\sqrt{3}\\)",
+        "D. \\(8\\sqrt{3}\\)"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "<b>Hasil operasi akar bilangan dari 7√10 × √8 adalah....</b>",
+      "teks_pertanyaan": "Hasil operasi akar bilangan dari \\(7\\sqrt{10} \\times \\sqrt{8}\\) adalah...",
       "pilihan_jawaban": [
-        "A. 6√5",
-        "B. 10√5",
-        "C. 16√5",
-        "D. 28√5"
+        "A. \\(6\\sqrt{5}\\)",
+        "B. \\(10\\sqrt{5}\\)",
+        "C. \\(16\\sqrt{5}\\)",
+        "D. \\(28\\sqrt{5}\\)"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 11,
-      "teks_pertanyaan": "<b>Hasil pembagian dari akar bilangan √108 : √2 adalah….</b>",
+      "teks_pertanyaan": "Hasil pembagian dari akar bilangan \\(\\sqrt{108} : \\sqrt{2}\\) adalah...",
       "pilihan_jawaban": [
         "A. 6",
         "B. 9",
-        "C. 3√6",
-        "D. 3√8"
+        "C. \\(3\\sqrt{6}\\)",
+        "D. \\(3\\sqrt{8}\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 12,
-      "teks_pertanyaan": "<b>Hasil penguadratan (4 - √5)<sup>2</sup> adalah . . . .</b>",
+      "teks_pertanyaan": "Hasil penguadratan \\((4 - \\sqrt{5})^2\\) adalah...",
       "pilihan_jawaban": [
-        "A. 19 - 8√5",
-        "B. 21 - 8√5",
-        "C. 19 - 8√15",
-        "D. 21 - 8√15"
+        "A. \\(19 - 8\\sqrt{5}\\)",
+        "B. \\(21 - 8\\sqrt{5}\\)",
+        "C. \\(19 - 8\\sqrt{15}\\)",
+        "D. \\(21 - 8\\sqrt{15}\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "<b>Pecahan <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">4</span><span style=\"padding:0 2px;\">6 - √5</span></span> dirasionalkan penyebutnya menjadi . . . .</b>",
+      "teks_pertanyaan": "Pecahan \\(\\frac{4}{6 - \\sqrt{5}}\\) dirasionalkan penyebutnya menjadi...",
       "pilihan_jawaban": [
-        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">24 - 4√5</span><span style=\"padding:0 2px;\">7</span></span>",
-        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">24 + 4√5</span><span style=\"padding:0 2px;\">7</span></span>",
-        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">24 - 4√5</span><span style=\"padding:0 2px;\">31</span></span>",
-        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">24 + 4√5</span><span style=\"padding:0 2px;\">31</span></span>"
+        "A. \\(\\frac{24 - 4\\sqrt{5}}{7}\\)",
+        "B. \\(\\frac{24 + 4\\sqrt{5}}{7}\\)",
+        "C. \\(\\frac{24 - 4\\sqrt{5}}{31}\\)",
+        "D. \\(\\frac{24 + 4\\sqrt{5}}{31}\\)"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "<b>√(13 - 2√42) dapat disederhanakan menjadi . . . .</b>",
+      "teks_pertanyaan": "\\(\\sqrt{13 - 2\\sqrt{42}}\\) dapat disederhanakan menjadi...",
       "pilihan_jawaban": [
-        "A. √7 - √6",
-        "B. √2 - √21",
-        "C. √6 - √10",
-        "D. √8 - √5"
+        "A. \\(\\sqrt{7} - \\sqrt{6}\\)",
+        "B. \\(\\sqrt{2} - \\sqrt{21}\\)",
+        "C. \\(\\sqrt{6} - \\sqrt{10}\\)",
+        "D. \\(\\sqrt{8} - \\sqrt{5}\\)"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "<b>Bentuk √(14 + 6√5) dapat disederhanakan menjadi . . . .</b>",
+      "teks_pertanyaan": "Bentuk \\(\\sqrt{14 + 6\\sqrt{5}}\\) dapat disederhanakan menjadi...",
       "pilihan_jawaban": [
-        "A. 4 + √5",
-        "B. 3 + √5",
-        "C. 8 + √7",
-        "D. 9 + √5"
+        "A. \\(4 + \\sqrt{5}\\)",
+        "B. \\(3 + \\sqrt{5}\\)",
+        "C. \\(8 + \\sqrt{7}\\)",
+        "D. \\(9 + \\sqrt{5}\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 16,
-      "teks_pertanyaan": "<b>Koordinat bayangan hasil translasi titik A(-2, 5) → A’(-2 + 3, 5 – 2) adalah ....</b>",
+      "teks_pertanyaan": "Koordinat bayangan hasil translasi titik \\(A(-2, 5) \\rightarrow A'(-2 + 3, 5 - 2)\\) adalah...",
       "pilihan_jawaban": [
-        "A. A’(1, -3)",
-        "B. A’(1, 3)",
-        "C. A’(-1, -3)",
-        "D. A’(-1, 3)"
+        "A. \\(A'(1, -3)\\)",
+        "B. \\(A'(1, 3)\\)",
+        "C. \\(A'(-1, -3)\\)",
+        "D. \\(A'(-1, 3)\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 17,
-      "teks_pertanyaan": "<b>Pada translasi <span style=\"display:inline-flex;align-items:center;vertical-align:middle;margin:0 3px;\"><span style=\"font-size:1.8em;font-weight:normal;line-height:1;\">(</span><span style=\"display:inline-flex;flex-direction:column;text-align:center;line-height:1.1;padding:0 3px;\"><span>4</span><span>-7</span></span><span style=\"font-size:1.8em;font-weight:normal;line-height:1;\">)</span></span> titik P(3a, 4b) dipetakan menjadi P'(16, 5 – 2b), nilai a dan b adalah.....</b>",
+      "teks_pertanyaan": "Pada translasi \\(\\begin{pmatrix} 4 \\\\ -7 \\end{pmatrix}\\) titik \\(P(3a, 4b)\\) dipetakan menjadi \\(P'(16, 5 - 2b)\\), nilai \\(a\\) dan \\(b\\) adalah...",
       "pilihan_jawaban": [
-        "A. a = 5 dan b = 2",
-        "B. a = 4 dan b = 2",
-        "C. a = 2 dan b = 5",
-        "D. a = 2 dan b = 4"
+        "A. \\(a = 5\\) dan \\(b = 2\\)",
+        "B. \\(a = 4\\) dan \\(b = 2\\)",
+        "C. \\(a = 2\\) dan \\(b = 5\\)",
+        "D. \\(a = 2\\) dan \\(b = 4\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 18,
-      "teks_pertanyaan": "<b>Bayangan titik S(-5, 6) oleh translasi <span style=\"display:inline-flex;align-items:center;vertical-align:middle;margin:0 3px;\"><span style=\"font-size:1.8em;font-weight:normal;line-height:1;\">[</span><span style=\"display:inline-flex;flex-direction:column;text-align:center;line-height:1.1;padding:0 3px;\"><span>3</span><span>-2</span></span><span style=\"font-size:1.8em;font-weight:normal;line-height:1;\">]</span></span> adalah.....</b>",
+      "teks_pertanyaan": "Bayangan titik \\(S(-5, 6)\\) oleh translasi \\(\\begin{bmatrix} 3 \\\\ -2 \\end{bmatrix}\\) adalah...",
       "pilihan_jawaban": [
-        "A. S’(-2, 4)",
-        "B. S’(-9, 7)",
-        "C. S’(-4, 9)",
-        "D. S’(-6, 5)"
+        "A. \\(S'(-2, 4)\\)",
+        "B. \\(S'(-9, 7)\\)",
+        "C. \\(S'(-4, 9)\\)",
+        "D. \\(S'(-6, 5)\\)"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 19,
-      "teks_pertanyaan": "<b>Bayangan dari garis dengan persamaan 3x + 2y = 4 oleh translasi <span style=\"display:inline-flex;align-items:center;vertical-align:middle;margin:0 3px;\"><span style=\"font-size:1.8em;font-weight:normal;line-height:1;\">[</span><span style=\"display:inline-flex;flex-direction:column;text-align:center;line-height:1.1;padding:0 3px;\"><span>-5</span><span>4</span></span><span style=\"font-size:1.8em;font-weight:normal;line-height:1;\">]</span></span> adalah garis dengan persamaan ….</b>",
+      "teks_pertanyaan": "Bayangan dari garis dengan persamaan \\(3x + 2y = 4\\) oleh translasi \\(\\begin{bmatrix} -5 \\\\ 4 \\end{bmatrix}\\) adalah garis dengan persamaan...",
       "pilihan_jawaban": [
-        "A. 3x' – 2y' = –3",
-        "B. 3x' – 2y' = –27",
-        "C. 3x' + 2y' = –3",
-        "D. 3x' + 2y' = –27"
+        "A. \\(3x' - 2y' = -3\\)",
+        "B. \\(3x' - 2y' = -27\\)",
+        "C. \\(3x' + 2y' = -3\\)",
+        "D. \\(3x' + 2y' = -27\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 20,
-      "teks_pertanyaan": "<b>Koordinat bayangan titik P(3, 4), hasil refleksi terhadap garis x = -1 adalah ....</b>",
+      "teks_pertanyaan": "Koordinat bayangan titik \\(P(3, 4)\\), hasil refleksi terhadap garis \\(x = -1\\) adalah...",
       "pilihan_jawaban": [
-        "A. P’(-5, 4)",
-        "B. P’(5, 4)",
-        "C. P’(-5, -4)",
-        "D. P’(5, -4)"
+        "A. \\(P'(-5, 4)\\)",
+        "B. \\(P'(5, 4)\\)",
+        "C. \\(P'(-5, -4)\\)",
+        "D. \\(P'(5, -4)\\)"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 21,
-      "teks_pertanyaan": "<b>Titik P’(8, -14) adalah bayangan dari titik P pada refleksi terhadap garis y = -10. Koordinat titik P adalah . . .</b>",
+      "teks_pertanyaan": "Titik \\(P'(8, -14)\\) adalah bayangan dari titik \\(P\\) pada refleksi terhadap garis \\(y = -10\\). Koordinat titik \\(P\\) adalah...",
       "pilihan_jawaban": [
-        "A. (8, -38)",
-        "B. (8, -6)",
-        "C. (6, -14)",
-        "D. (-14, -14)"
+        "A. \\((8, -38)\\)",
+        "B. \\((8, -6)\\)",
+        "C. \\((6, -14)\\)",
+        "D. \\((-14, -14)\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 22,
-      "teks_pertanyaan": "<b>Koordinat bayangan dari titik K(-12, 15) pada rotasi dengan pusat O(0, 0) dan sudut rotasi -90° adalah ….</b>",
+      "teks_pertanyaan": "Koordinat bayangan dari titik \\(K(-12, 15)\\) pada rotasi dengan pusat \\(O(0, 0)\\) dan sudut rotasi \\(-90^\\circ\\) adalah...",
       "pilihan_jawaban": [
-        "A. (-15, 12)",
-        "B. (15, 12)",
-        "C. (12, -15)",
-        "D. (-12, -15)"
+        "A. \\((-15, 12)\\)",
+        "B. \\((15, 12)\\)",
+        "C. \\((12, -15)\\)",
+        "D. \\((-12, -15)\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "<b>Koordinat bayangan dari titik R(-16, 18) pada rotasi dengan pusat pangkal koordinat dan sudut rotasi 180° adalah ….</b>",
+      "teks_pertanyaan": "Koordinat bayangan dari titik \\(R(-16, 18)\\) pada rotasi dengan pusat pangkal koordinat dan sudut rotasi \\(180^\\circ\\) adalah...",
       "pilihan_jawaban": [
-        "A. R’(18, 16)",
-        "B. R’(16, -18)",
-        "C. R’(-18, 16)",
-        "D. R’(-18, -16)"
+        "A. \\(R'(18, 16)\\)",
+        "B. \\(R'(16, -18)\\)",
+        "C. \\(R'(-18, 16)\\)",
+        "D. \\(R'(-18, -16)\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 24,
-      "teks_pertanyaan": "<b>Bayangan titik P oleh dilatasi [O, 2] adalah P’(-4, 6). Koordinat titik P adalah . . . .</b>",
+      "teks_pertanyaan": "Bayangan titik \\(P\\) oleh dilatasi \\([O, 2]\\) adalah \\(P'(-4, 6)\\). Koordinat titik \\(P\\) adalah...",
       "pilihan_jawaban": [
-        "A. (8, -12)",
-        "B. (-8, 12)",
-        "C. (2, -3)",
-        "D. (-2, 3)"
+        "A. \\((8, -12)\\)",
+        "B. \\((-8, 12)\\)",
+        "C. \\((2, -3)\\)",
+        "D. \\((-2, 3)\\)"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 25,
-      "teks_pertanyaan": "<b>Bayangan dari titik L(9, -5) pada dilatasi dengan pusat S(7, -4) dan faktor skala 3 adalah . . .</b>",
+      "teks_pertanyaan": "Bayangan dari titik \\(L(9, -5)\\) pada dilatasi dengan pusat \\(S(7, -4)\\) dan faktor skala \\(3\\) adalah...",
       "pilihan_jawaban": [
-        "A. S’(13, -7)",
-        "B. S’(13, -19)",
-        "C. S’(34, -7)",
-        "D. S’(34, -19)"
+        "A. \\(S'(13, -7)\\)",
+        "B. \\(S'(13, -19)\\)",
+        "C. \\(S'(34, -7)\\)",
+        "D. \\(S'(34, -19)\\)"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "<b>Bentuk umum persamaan kuadrat adalah…</b>",
+      "teks_pertanyaan": "Bentuk umum persamaan kuadrat adalah...",
       "pilihan_jawaban": [
-        "A. ax<sup>2</sup> + bx + c = 0, a = 0",
-        "B. ax<sup>2</sup> + bx – c = 0, a ≠ 0",
-        "C. ax<sup>2</sup> + bx + c = 0, a ≠ 0",
-        "D. ax<sup>2</sup> + bx – c = 0, a = 0"
+        "A. \\(ax^2 + bx + c = 0\\), \\(a = 0\\)",
+        "B. \\(ax^2 + bx - c = 0\\), \\(a \\neq 0\\)",
+        "C. \\(ax^2 + bx + c = 0\\), \\(a \\neq 0\\)",
+        "D. \\(ax^2 + bx - c = 0\\), \\(a = 0\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 27,
-      "teks_pertanyaan": "<b>Diketahui persamaan-persamaan berikut:\n(i) 2x(x + 3) = 15\n(ii) 8x<sup>2</sup> – 4x(2x – 5) = 12\n(iii) 7x<sup>2</sup> – 2x<sup>2</sup> + 6x = 10\nDi antara persamaan-persamaan di atas, yang merupakan persamaan kuadrat adalah...</b>",
+      "teks_pertanyaan": "Diketahui persamaan-persamaan berikut:\n(i) \\(2x(x + 3) = 15\\)\n(ii) \\(8x^2 - 4x(2x - 5) = 12\\)\n(iii) \\(7x^2 - 2x^2 + 6x = 10\\)\nDi antara persamaan-persamaan di atas, yang merupakan persamaan kuadrat adalah...",
       "pilihan_jawaban": [
         "A. Hanya (i) dan (ii)",
         "B. Hanya (i) dan (iii)",
@@ -305,106 +305,106 @@
     },
     {
       "id_soal": 28,
-      "teks_pertanyaan": "<b>Pada persamaan 3x<sup>2</sup> + 5x = 20 nilai a, b, dan c adalah....</b>",
+      "teks_pertanyaan": "Pada persamaan \\(3x^2 + 5x = 20\\) nilai \\(a\\), \\(b\\), dan \\(c\\) adalah...",
       "pilihan_jawaban": [
-        "A. a = 3, b = -5 dan c = 20",
-        "B. a = 3, b = 5 dan c = 20",
-        "C. a = 3, b = 5 dan c = -20",
-        "D. a = 3, b = -5 dan c = -20"
+        "A. \\(a = 3\\), \\(b = -5\\) dan \\(c = 20\\)",
+        "B. \\(a = 3\\), \\(b = 5\\) dan \\(c = 20\\)",
+        "C. \\(a = 3\\), \\(b = 5\\) dan \\(c = -20\\)",
+        "D. \\(a = 3\\), \\(b = -5\\) dan \\(c = -20\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 29,
-      "teks_pertanyaan": "<b>Penyelesaian dari persamaan 8x<sup>2</sup> + 12x = 0 adalah.....</b>",
+      "teks_pertanyaan": "Penyelesaian dari persamaan \\(8x^2 + 12x = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. x<sub>1</sub> = 0 atau x<sub>2</sub> = <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">2</span><span style=\"padding:0 2px;\">3</span></span>",
-        "B. x<sub>1</sub> = 0 atau x<sub>2</sub> = -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">2</span><span style=\"padding:0 2px;\">3</span></span>",
-        "C. x<sub>1</sub> = 0 atau x<sub>2</sub> = -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">2</span></span>",
-        "D. x<sub>1</sub> = 0 atau x<sub>2</sub> = <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">2</span></span>"
+        "A. \\(x_1 = 0\\) atau \\(x_2 = \\frac{2}{3}\\)",
+        "B. \\(x_1 = 0\\) atau \\(x_2 = -\\frac{2}{3}\\)",
+        "C. \\(x_1 = 0\\) atau \\(x_2 = -\\frac{3}{2}\\)",
+        "D. \\(x_1 = 0\\) atau \\(x_2 = \\frac{3}{2}\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 30,
-      "teks_pertanyaan": "<b>Penyelesaian dari persamaan x<sup>2</sup> - 81 = 0 adalah ...</b>",
+      "teks_pertanyaan": "Penyelesaian dari persamaan \\(x^2 - 81 = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. x<sub>1</sub> = 7 atau x<sub>2</sub> = -7",
-        "B. x<sub>1</sub> = -9 atau x<sub>2</sub> = 9",
-        "C. x<sub>1</sub> = 7 atau x<sub>2</sub> = -9",
-        "D. x<sub>1</sub> = 9 atau x<sub>2</sub> = -7"
+        "A. \\(x_1 = 7\\) atau \\(x_2 = -7\\)",
+        "B. \\(x_1 = -9\\) atau \\(x_2 = 9\\)",
+        "C. \\(x_1 = 7\\) atau \\(x_2 = -9\\)",
+        "D. \\(x_1 = 9\\) atau \\(x_2 = -7\\)"
       ],
       "kunci_jawaban": "B"
     },
     {
       "id_soal": 31,
-      "teks_pertanyaan": "<b>Hasil pemfaktoran dari persamaan kuadrat x<sup>2</sup> + 13x – 48 = 0 adalah….</b>",
+      "teks_pertanyaan": "Hasil pemfaktoran dari persamaan kuadrat \\(x^2 + 13x - 48 = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. (x – 16)(x + 3) = 0",
-        "B. (x + 5)(x + 8) = 0",
-        "C. (x – 3)(x – 16) = 0",
-        "D. (x – 3)(x + 16) = 0"
+        "A. \\((x - 16)(x + 3) = 0\\)",
+        "B. \\((x + 5)(x + 8) = 0\\)",
+        "C. \\((x - 3)(x - 16) = 0\\)",
+        "D. \\((x - 3)(x + 16) = 0\\)"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 32,
-      "teks_pertanyaan": "<b>Akar-akar persamaan kuadrat dari x<sup>2</sup> + 7x + 10 = 0 adalah ....</b>",
+      "teks_pertanyaan": "Akar-akar persamaan kuadrat dari \\(x^2 + 7x + 10 = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. x<sub>1</sub> = -2 atau x<sub>2</sub> = -5",
-        "B. x<sub>1</sub> = 2 atau x<sub>2</sub> = -5",
-        "C. x<sub>1</sub> = -2 atau x<sub>2</sub> = 5",
-        "D. x<sub>1</sub> = 2 atau x<sub>2</sub> = 5"
+        "A. \\(x_1 = -2\\) atau \\(x_2 = -5\\)",
+        "B. \\(x_1 = 2\\) atau \\(x_2 = -5\\)",
+        "C. \\(x_1 = -2\\) atau \\(x_2 = 5\\)",
+        "D. \\(x_1 = 2\\) atau \\(x_2 = 5\\)"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 33,
-      "teks_pertanyaan": "<b>Akar-akar persamaan kuadrat dari x<sup>2</sup> – 10x + 24 = 0 adalah ...</b>",
+      "teks_pertanyaan": "Akar-akar persamaan kuadrat dari \\(x^2 - 10x + 24 = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. x<sub>1</sub> = -4 atau x<sub>2</sub> = -6",
-        "B. x<sub>1</sub> = 4 atau x<sub>2</sub> = -6",
-        "C. x<sub>1</sub> = -4 atau x<sub>2</sub> = 6",
-        "D. x<sub>1</sub> = 4 atau x<sub>2</sub> = 6"
+        "A. \\(x_1 = -4\\) atau \\(x_2 = -6\\)",
+        "B. \\(x_1 = 4\\) atau \\(x_2 = -6\\)",
+        "C. \\(x_1 = -4\\) atau \\(x_2 = 6\\)",
+        "D. \\(x_1 = 4\\) atau \\(x_2 = 6\\)"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 34,
-      "teks_pertanyaan": "<b>Dengan menggunakan rumus a, b, c maka akar-akar persamaan kuadrat dari 2x<sup>2</sup> + 9x + 4 = 0 adalah ...</b>",
+      "teks_pertanyaan": "Dengan menggunakan rumus \\(a, b, c\\) maka akar-akar persamaan kuadrat dari \\(2x^2 + 9x + 4 = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. x<sub>1</sub> = 4 atau x<sub>2</sub> = <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">2</span></span>",
-        "B. x<sub>1</sub> = -4 atau x<sub>2</sub> = <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">2</span></span>",
-        "C. x<sub>1</sub> = 4 atau x<sub>2</sub> = -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">2</span></span>",
-        "D. x<sub>1</sub> = -4 atau x<sub>2</sub> = -<span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">2</span></span>"
+        "A. \\(x_1 = 4\\) atau \\(x_2 = \\frac{1}{2}\\)",
+        "B. \\(x_1 = -4\\) atau \\(x_2 = \\frac{1}{2}\\)",
+        "C. \\(x_1 = 4\\) atau \\(x_2 = -\\frac{1}{2}\\)",
+        "D. \\(x_1 = -4\\) atau \\(x_2 = -\\frac{1}{2}\\)"
       ],
       "kunci_jawaban": "D"
     },
     {
       "id_soal": 35,
-      "teks_pertanyaan": "<b>Nilai diskriminan persamaan kuadrat x<sup>2</sup> - 3x - 5 = 0 adalah….</b>",
+      "teks_pertanyaan": "Nilai diskriminan persamaan kuadrat \\(x^2 - 3x - 5 = 0\\) adalah...",
       "pilihan_jawaban": [
         "A. 29",
         "B. 11",
-        "C. –11",
-        "D. –29"
+        "C. -11",
+        "D. -29"
       ],
       "kunci_jawaban": "A"
     },
     {
       "id_soal": 36,
-      "teks_pertanyaan": "<b>Kesimpulan dari nilai diskriminan pada persamaan kuadrat y<sup>2</sup> - 8y + 4 = 0 adalah….</b>",
+      "teks_pertanyaan": "Kesimpulan dari nilai diskriminan pada persamaan kuadrat \\(y^2 - 8y + 4 = 0\\) adalah...",
       "pilihan_jawaban": [
-        "A. D < 0",
-        "B. D = 0",
-        "C. D > 0",
-        "D. D ≤ 0"
+        "A. \\(D < 0\\)",
+        "B. \\(D = 0\\)",
+        "C. \\(D > 0\\)",
+        "D. \\(D \\leq 0\\)"
       ],
       "kunci_jawaban": "C"
     },
     {
       "id_soal": 37,
-      "teks_pertanyaan": "<b>Sifat dari persamaan kuadrat x<sup>2</sup> + 6x + 9 = 0 adalah….</b>",
+      "teks_pertanyaan": "Sifat dari persamaan kuadrat \\(x^2 + 6x + 9 = 0\\) adalah...",
       "pilihan_jawaban": [
         "A. Akar penyelesaian (AP) kembar",
         "B. Tidak ada akar penyelesaiannya (AP)",
@@ -415,7 +415,7 @@
     },
     {
       "id_soal": 38,
-      "teks_pertanyaan": "<b>Jika x<sub>1</sub> dan x<sub>2</sub> merupakan akar-akar persamaan x<sup>2</sup> + 2x – 15 = 0, maka nilai dari x<sub>1</sub> + x<sub>2</sub> = ....</b>",
+      "teks_pertanyaan": "Jika \\(x_1\\) dan \\(x_2\\) merupakan akar-akar persamaan \\(x^2 + 2x - 15 = 0\\), maka nilai dari \\(x_1 + x_2\\) adalah...",
       "pilihan_jawaban": [
         "A. 8",
         "B. 2",
@@ -426,7 +426,7 @@
     },
     {
       "id_soal": 39,
-      "teks_pertanyaan": "<b>Jika x<sub>1</sub> dan x<sub>2</sub> merupakan akar-akar persamaan 3x<sup>2</sup> + 4x – 21 = 0, maka nilai dari x<sub>1</sub> . x<sub>2</sub> = ....</b>",
+      "teks_pertanyaan": "Jika \\(x_1\\) dan \\(x_2\\) merupakan akar-akar persamaan \\(3x^2 + 4x - 21 = 0\\), maka nilai dari \\(x_1 \\cdot x_2\\) adalah...",
       "pilihan_jawaban": [
         "A. 7",
         "B. 3",
@@ -437,12 +437,12 @@
     },
     {
       "id_soal": 40,
-      "teks_pertanyaan": "<b>Jika x<sub>1</sub> dan x<sub>2</sub> merupakan akar-akar persamaan 2x<sup>2</sup> – 16x + 24 = 0, maka nilai dari <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">x<sub>1</sub></span></span> + <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">1</span><span style=\"padding:0 2px;\">x<sub>2</sub></span></span> = ....</b>",
+      "teks_pertanyaan": "Jika \\(x_1\\) dan \\(x_2\\) merupakan akar-akar persamaan \\(2x^2 - 16x + 24 = 0\\), maka nilai dari \\(\\frac{1}{x_1} + \\frac{1}{x_2}\\) adalah...",
       "pilihan_jawaban": [
-        "A. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">2</span><span style=\"padding:0 2px;\">3</span></span>",
-        "B. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">3</span><span style=\"padding:0 2px;\">4</span></span>",
-        "C. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">5</span><span style=\"padding:0 2px;\">6</span></span>",
-        "D. <span style=\"display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px;\"><span style=\"border-bottom:1px solid currentColor;padding:0 2px;\">7</span><span style=\"padding:0 2px;\">8</span></span>"
+        "A. \\(\\frac{2}{3}\\)",
+        "B. \\(\\frac{3}{4}\\)",
+        "C. \\(\\frac{5}{6}\\)",
+        "D. \\(\\frac{7}{8}\\)"
       ],
       "kunci_jawaban": "A"
     }
