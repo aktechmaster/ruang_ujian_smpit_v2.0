@@ -185,6 +185,7 @@
     },
     {
       "id_soal": 17,
+      "gambar": "Images/SAS_1/images_IND_8/16.jpg",
       "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah...</b>",
       "pilihan_jawaban": [
         "A. Menjadi tidakbisa",
@@ -208,6 +209,7 @@
     },
     {
       "id_soal": 19,
+      "gambar": "Images/SAS_1/images_IND_8/18.jpg",
       "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah….</b>",
       "pilihan_jawaban": [
         "A. Gunakan air semaunya",
@@ -253,6 +255,7 @@
     },
     {
       "id_soal": 23,
+      "gambar": "Images/SAS_1/images_IND_8/22.jpg",
       "teks_pertanyaan": "<b>Pesan yang ingin disampaikan dalam kalimat tersebut adalah...</b>",
       "pilihan_jawaban": [
         "A. Lestarikan lingkungan dengan menjaga kebersihan",
