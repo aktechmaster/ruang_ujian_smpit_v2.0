@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Arab",
+    "jenis_ujian": "SAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<bdi>أُسْرَةُ عَائِشَة\nأَنَا تِلْمِيْذَةٌ فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ اْلإِسْلَامِيَّهِ الْحُكُمِيَّةِ. إِسْمِي سِتِي عَائِشَةٌ، سَكَنْتُ فِي مَدِيْنَةِ سُوْرَاكَرْتَا مَعَ أُسْرَتِي الْكَبِيْرَةِ الْمَحْبُوْبَةِ. وَقَعَ بَيْتِي فِي شَارِعِ مَاسْ مَنْصُوْرُ رَقْمِ ٢١، أَبِي إِسْمُهُ أَحْمَدُ يُوْنُس وَ أُمِّي إِسْمُهَا نُوْرُ الْعَيْنِي، كَلَاهُمَا مُدَرِّسَانِ فِي اْلمَدْرَسَةِ. يُدَرِّسُ أَبِي فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ وَ تُدَرِّسُ أُمِّي فِي رَوْضَةِ اْلأَطْفَالِ. لِأَبِي ثَلَاثَةُ أَوْلَادٍ، اِثْنَانِ رَجُلَانِ هُمَا أَخَوَيَّ اْلكَبِيْرَانِ وَ وَاحِدَةٌ بِنْتٌ وَ هِيَ أَنَا.\n\nأَيْنَ سَكَنَتْ عَائِشَة مَعَ عَائِلَتِهَا ؟ ……</bdi>",
+      "pilihan_jawaban": [
+        "a. فِي جَاكَرْتَا",
+        "b. فِي سُورَابَايَا",
+        "c. فِي سُورَاكَرْتَا",
+        "d. فِي سُوْلُو"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<bdi>أُسْرَةُ عَائِشَة\nأَنَا تِلْمِيْذَةٌ فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ اْلإِسْلَامِيَّهِ الْحُكُمِيَّةِ. إِسْمِي سِتِي عَائِشَةٌ، سَكَنْتُ فِي مَدِيْنَةِ سُوْرَاكَرْتَا مَعَ أُسْرَتِي الْكَبِيْرَةِ الْمَحْبُوْبَةِ. وَقَعَ بَيْتِي فِي شَارِعِ مَاسْ مَنْصُوْرُ رَقْمِ ٢١، أَبِي إِسْمُهُ أَحْمَدُ يُوْنُس وَ أُمِّي إِسْمُهَا نُوْرُ الْعَيْنِي، كَلَاهُمَا مُدَرِّسَانِ فِي اْلمَدْرَسَةِ. يُدَرِّسُ أَبِي فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ وَ تُدَرِّسُ أُمِّي فِي رَوْضَةِ اْلأَطْفَالِ. لِأَبِي ثَلَاثَةُ أَوْلَادٍ، اِثْنَانِ رَجُلَانِ هُمَا أَخَوَيَّ اْلكَبِيْرَانِ وَ وَاحِدَةٌ بِنْتٌ وَ هِيَ أَنَا.\n\nكَمْ اَوْلَاد تَتَكَوَّنُ عَائِشَة أُسْرَةُ ؟ ….</bdi>",
+      "pilihan_jawaban": [
+        "a. ثَلاَثَةُ اَوْلَادٍ",
+        "b. اَرْبَعَةُ اَوْلَادٍ",
+        "c. تِسْعَةُ اَوْلَادٍ",
+        "d. خَمْسَةُ اَوْلَادٍ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<bdi>أُسْرَةُ عَائِشَة\nأَنَا تِلْمِيْذَةٌ فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ اْلإِسْلَامِيَّهِ الْحُكُمِيَّةِ. إِسْمِي سِتِي عَائِشَةٌ، سَكَنْتُ فِي مَدِيْنَةِ سُوْرَاكَرْتَا مَعَ أُسْرَتِي الْكَبِيْرَةِ الْمَحْبُوْبَةِ. وَقَعَ بَيْتِي فِي شَارِعِ مَاسْ مَنْصُوْرُ رَقْمِ ٢١، أَبِي إِسْمُهُ أَحْمَدُ يُوْنُس وَ أُمِّي إِسْمُهَا نُوْرُ الْعَيْنِي، كَلَاهُمَا مُدَرِّسَانِ فِي اْلمَدْرَسَةِ. يُدَرِّسُ أَبِي فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ وَ تُدَرِّسُ أُمِّي فِي رَوْضَةِ اْلأَطْفَالِ. لِأَبِي ثَلَاثَةُ أَوْلَادٍ، اِثْنَانِ رَجُلَانِ هُمَا أَخَوَيَّ اْلكَبِيْرَانِ وَ وَاحِدَةٌ بِنْتٌ وَ هِيَ أَنَا.\n\nمَااسْمُ أَبٌ عَائِشَة ؟ .….</bdi>",
+      "pilihan_jawaban": [
+        "a. أَحْمَدُ يُوْنُس",
+        "b. حَنِيْفٌ مَرْحَبًا",
+        "c. عَائِشَة",
+        "d. إِلْهَامٌ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<bdi>أُسْرَةُ عَائِشَة\nأَنَا تِلْمِيْذَةٌ فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ اْلإِسْلَامِيَّهِ الْحُكُمِيَّةِ. إِسْمِي سِتِي عَائِشَةٌ، سَكَنْتُ فِي مَدِيْنَةِ سُوْرَاكَرْتَا مَعَ أُسْرَتِي الْكَبِيْرَةِ الْمَحْبُوْبَةِ. وَقَعَ بَيْتِي فِي شَارِعِ مَاسْ مَنْصُوْرُ رَقْمِ ٢١، أَبِي إِسْمُهُ أَحْمَدُ يُوْنُس وَ أُمِّي إِسْمُهَا نُوْرُ الْعَيْنِي، كَلَاهُمَا مُدَرِّسَانِ فِي اْلمَدْرَسَةِ. يُدَرِّسُ أَبِي فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ وَ تُدَرِّسُ أُمِّي فِي رَوْضَةِ اْلأَطْفَالِ. لِأَبِي ثَلَاثَةُ أَوْلَادٍ، اِثْنَانِ رَجُلَانِ هُمَا أَخَوَيَّ اْلكَبِيْرَانِ وَ وَاحِدَةٌ بِنْتٌ وَ هِيَ أَنَا.\n\nأَيْنَ تُدَرِّسُ أُمُّ عَائِشَة ؟ …….</bdi>",
+      "pilihan_jawaban": [
+        "a. فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+        "b. فِي الْمَدْرَسَةِ الْعَالِيَةِ",
+        "c. فِي الْمَدْرَسَةِ الثَّانَوِيَةِ",
+        "d. فِي رَوْضَةِ الْأَطْفَالِ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<bdi>أُسْرَةُ عَائِشَة\nأَنَا تِلْمِيْذَةٌ فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ اْلإِسْلَامِيَّهِ الْحُكُمِيَّةِ. إِسْمِي سِتِي عَائِشَةٌ، سَكَنْتُ فِي مَدِيْنَةِ سُوْرَاكَرْتَا مَعَ أُسْرَتِي الْكَبِيْرَةِ الْمَحْبُوْبَةِ. وَقَعَ بَيْتِي فِي شَارِعِ مَاسْ مَنْصُوْرُ رَقْمِ ٢١، أَبِي إِسْمُهُ أَحْمَدُ يُوْنُس وَ أُمِّي إِسْمُهَا نُوْرُ الْعَيْنِي، كَلَاهُمَا مُدَرِّسَانِ فِي اْلمَدْرَسَةِ. يُدَرِّسُ أَبِي فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ وَ تُدَرِّسُ أُمِّي فِي رَوْضَةِ اْلأَطْفَالِ. لِأَبِي ثَلَاثَةُ أَوْلَادٍ، اِثْنَانِ رَجُلَانِ هُمَا أَخَوَيَّ اْلكَبِيْرَانِ وَ وَاحِدَةٌ بِنْتٌ وَ هِيَ أَنَا.\n\nأَيْنَ يُدَرِّسُ أَبُ عَائِشَة ؟ ….</bdi>",
+      "pilihan_jawaban": [
+        "a. فيِ الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+        "b. فِي رَوْضَةِ الْأَطْفَالِ",
+        "c. فِي الْمَدْرَسَةِ الْعَالِيَةِ",
+        "d. فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Yang termasuk contoh isim mufrod ialah…",
+      "pilihan_jawaban": [
+        "a. وَلَدٌ",
+        "b. مُدَرِّسُوْنَ",
+        "c. اَقْلاَمٌ",
+        "d. كِتَابَانِ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Yang termasuk contoh isim musanna ialah…",
+      "pilihan_jawaban": [
+        "a. قَلَمٌ",
+        "b. اَوْلاَدٌ",
+        "c. كِتَابَانِ",
+        "d. مُدَرِّسُوْنَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Yang termasuk contoh isim jamak adalah…",
+      "pilihan_jawaban": [
+        "a. قَلَمٌ",
+        "b. اَوْلاَدٌ",
+        "c. كِتَابَانِ",
+        "d. كُرْسِيٌّ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "[Gambar Arah Mata Angin: 1 = Atas, 2 = Kanan, 3 = Bawah, 4 = Kiri]\nAngka nomer 1 menunjukkan arah….",
+      "pilihan_jawaban": [
+        "a. جَنُوبٌ",
+        "b. غَرْبٌ",
+        "c. شَرْقٌ",
+        "d. شَمَالٌ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "[Gambar Arah Mata Angin: 1 = Atas, 2 = Kanan, 3 = Bawah, 4 = Kiri]\nAngka nomer 3 menunjukkan arah……",
+      "pilihan_jawaban": [
+        "a. جَنُوبٌ",
+        "b. غَرْبٌ",
+        "c. شَرْقٌ",
+        "d. شَمَالٌ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<bdi>ذَهَبْنَا إِلَى جَاكَرْنَا بِاطَّائِرَةِ</bdi>",
+      "pilihan_jawaban": [
+        "a. Saya pergi ke Jakarta menggunakan pesawat",
+        "b. Kita pergi ke Jakarta menggunakan kereta",
+        "c. Saya pergi ke Jakarta menggunakan kereta",
+        "d. Kita pergi ke Jakarta menggunakan pesawat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<bdi>بَعْدَ أَرْبَعَةِ أَيَّامٍ رَجَعْنَا بِالْقِطَارِ</bdi>",
+      "pilihan_jawaban": [
+        "a. Setelah empat hari kita pulang menggunakan kereta",
+        "b. Setelah empat hari kita pulang menggunakan pesawat",
+        "c. Setelah empat belas hari saya pulang menggunakan kereta",
+        "d. Setelah empat hari saya pulang menggunakan kereta"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<span dir=\"ltr\">[Gambar Denah Arah Mata Angin: Tengah = <bdi>مَدْرَسَةٌ</bdi>, Atas = <bdi>مَلْعَبٌ</bdi>, Bawah = <bdi>مَطَارٌ</bdi>, Kanan = <bdi>مُسْتَشْفَى</bdi>, Kiri = <bdi>مَسْجِدٌ</bdi>]</span>\n<bdi>المَطَارُ ............... المَدْرسةَ</bdi>",
+      "pilihan_jawaban": [
+        "a. جَنُوْبٌ",
+        "b. شَرْقٌ",
+        "c. شَمَالٌ",
+        "d. غَرْبٌ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<span dir=\"ltr\">[Gambar Denah Arah Mata Angin: Tengah = <bdi>مَدْرَسَةٌ</bdi>, Atas = <bdi>مَلْعَبٌ</bdi>, Bawah = <bdi>مَطَارٌ</bdi>, Kanan = <bdi>مُسْتَشْفَى</bdi>, Kiri = <bdi>مَسْجِدٌ</bdi>]</span>\n<bdi>المَدْرَسَةُ .......... الَمَسْجِدُ</bdi>",
+      "pilihan_jawaban": [
+        "a. جَنُوْبٌ",
+        "b. شَرْقٌ",
+        "c. شَمَالٌ",
+        "d. غَرْبٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<span dir=\"ltr\">[Gambar Denah Arah Mata Angin: Tengah = <bdi>مَدْرَسَةٌ</bdi>, Atas = <bdi>مَلْعَبٌ</bdi>, Bawah = <bdi>مَطَارٌ</bdi>, Kanan = <bdi>مُسْتَشْفَى</bdi>, Kiri = <bdi>مَسْجِدٌ</bdi>]</span>\n<bdi>المَسْجِدُ .......... المَدْرَسَةُ</bdi>",
+      "pilihan_jawaban": [
+        "a. جَنُوْبٌ",
+        "b. شَرْقٌ",
+        "c. شَمَالٌ",
+        "d. غَرْبٌ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "5 meja",
+      "pilihan_jawaban": [
+        "a. مَكْتَبٌ خَمْسَةٌ",
+        "b. خَمْسَةٌ مَكْتَبٌ",
+        "c. خَمْسَةُ مَكَاتِبٍ",
+        "d. مَكَاتِبٍ خَمْسَةُ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "2 bulan",
+      "pilihan_jawaban": [
+        "a. شَهْرٌ اثْنَانِ",
+        "b. شَهْرَانِ اثْنَانِ",
+        "c. شَهْرَانِ اثْنَتَانِ",
+        "d. اثْنَانِ شَهْرَانِ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "4 mobil",
+      "pilihan_jawaban": [
+        "a. اَرْبَعُ سَيَّارَاتٍ",
+        "b. اَرْبَعَةُ سَيَّارَاتٍ",
+        "c. سَيَّارَاتٍ اَرْبَعُ",
+        "d. سَيَّارَاتٍ اَرْبَعَةُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "2 buku",
+      "pilihan_jawaban": [
+        "a. كِتَبَانِ اثْنَانِ",
+        "b. اِثْنَانِ كِتَبَانِ",
+        "c. كِتَبٌ اِثْتَانِ",
+        "d. اِثْنَانِ كِتَابٌ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "1 Hari",
+      "pilihan_jawaban": [
+        "a. وَاحِدٌ يَوْمٌ",
+        "b. وَاحِدَةٌ يَوْمٌ",
+        "c. يَوْمٌ وَاحِدَةٌ",
+        "d. يَوْمٌ وَاحِدٌ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<bdi>مَطَارٌ</bdi>",
+      "pilihan_jawaban": [
+        "a. Sekolah",
+        "b. Pasar",
+        "c. Bandara",
+        "d. Rumah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<bdi>زُرْنَا كَثِيْرًا مِنَ لاَمَاكِنِ السِّيَاحِيَةِ</bdi>",
+      "pilihan_jawaban": [
+        "a. Aku mengunjungi banyak tempat-tempat wisata",
+        "b. Kami mengunjungi banyak tempat-tempat wisata",
+        "c. Aku melihat banyak tempat-tempat wisata",
+        "d. Kami melihat banyak tempat-tempat wisata"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<bdi>اَقَمْنَا فِي فُنْدُوقٍ ثَلاَثَةَ اَيَّامٍ</bdi>",
+      "pilihan_jawaban": [
+        "a. Aku tinggal di penginapan selama tiga hari",
+        "b. Kami tinggal di penginapan selama tiga hari",
+        "c. Aku tinggal di penginapan jauh dari bandara selama tiga hari",
+        "d. Kami tinggal di penginapan dekat dari bandara selama tiga hari"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<bdi>تَزْكِرَةٌ</bdi>",
+      "pilihan_jawaban": [
+        "a. Memesan",
+        "b. Membeli",
+        "c. Tiket",
+        "d. Paspor"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<bdi>قِطَارٌ</bdi>",
+      "pilihan_jawaban": [
+        "a. Pesawat",
+        "b. Kereta",
+        "c. Bandara",
+        "d. Penginapan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<bdi>كَمْ شَوْطًا يَطُوْفُوْنَ حَوْلَ الْكَعْبَةِ؟</bdi>",
+      "pilihan_jawaban": [
+        "a. اَرْبَعَةَ اَشْوَاط",
+        "b. ثَلَاثَةَ اَشْوَاط",
+        "c. خَمْسَةَ اَشْوَاط",
+        "d. سَبْعَةَ اَشْوَاط"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<bdi>أَيِّ تَارِيخ يُأَدُّوْنَ الْوُقُوْفَ بِعَرَفَةٍ؟</bdi>",
+      "pilihan_jawaban": [
+        "a. الثَمَانُ مِنْ ذِى الحِجَة",
+        "b. التَاسِعْ مِنْ ذِى الحِجَة",
+        "c. العَاشِرْ مِنْ ذِى الحِجَة",
+        "d. الحَادِى عَشَرَ من ذِى الحِجَة"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<bdi>فِي أَي تَارِيخِ يَبِيتُونَ فِي الْمُزْدَلِفَةِ؟</bdi>",
+      "pilihan_jawaban": [
+        "a. الثَمَانُ مِنْ ذِى الحِجَة",
+        "b. التَاسِعْ مِنْ ذِى الحِجَة",
+        "c. العَاشِرْ مِنْ ذِى الحِجَة",
+        "d. الحَادِى عَشَرَ من ذِى الحِجَة"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<bdi>إِلَى أَيْنَ يَذْهَبُوْنَ بَعْدَ الْوُقُوفِ بِعَرَفَةٍ؟</bdi>",
+      "pilihan_jawaban": [
+        "a. المَكَة",
+        "b. مِنَى",
+        "c. مَدِيْنَةُ",
+        "d. مُزْدَلِفَة"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Isim mutsanna adalah…..",
+      "pilihan_jawaban": [
+        "a. Isim yang berjumlah tunggal",
+        "b. Isim yang berjumlah dua",
+        "c. Isim yang berjumlah banyak",
+        "d. Isim yang berjumlah lebih dari dua"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<span dir=\"ltr\">Isim istifham <bdi>كَيْفَ</bdi> digunakan untuk ……</span>",
+      "pilihan_jawaban": [
+        "a. Menanyakan kondisi atau keadaan",
+        "b. Menanyakan waktu dilakukannya sebuah kegiatan",
+        "c. Menanyakan keadaan atau cara suatu kegiatan yang dilakukan",
+        "d. Menanyakan ‘adad atau bilangan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<span dir=\"ltr\">Isim istifham <bdi>مَتَى</bdi> digunakan untuk ……</span>",
+      "pilihan_jawaban": [
+        "a. Menanyakan kondisi atau keadaan",
+        "b. Menanyakan waktu dilakukannya sebuah kegiatan",
+        "c. Menanyakan keadaan atau cara suatu kegiatan yang dilakukan",
+        "d. Menanyakan ‘adad atau bilangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<bdi>فِى الفَصْلِ ثَلاَثَةُ عَشَر........</bdi>",
+      "pilihan_jawaban": [
+        "a. وَلَدًا",
+        "b. وَلَدٌ",
+        "c. اَوْلاَدٍ",
+        "d. اَوْلَادًا"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<bdi>فِي الفَصْلِ اَرْبَعُوْنَ............</bdi>",
+      "pilihan_jawaban": [
+        "a. وَلَدٌ",
+        "b. وَلَدًا",
+        "c. اَوْلاَدٍ",
+        "d. اَوْلَادًا"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<bdi>اَيْنَ يُاَدُوْنَ الحَجَ وَ العُمْرَةَ ؟......</bdi>",
+      "pilihan_jawaban": [
+        "a. مَدِيْنَةٌ",
+        "b. مَكَةُ",
+        "c. ذُو الحِجَةُ",
+        "d. شَوَلٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<bdi>خَمْسَةٌ وَ ثَلاَثُوْنَ</bdi>",
+      "pilihan_jawaban": [
+        "a. 53",
+        "b. 35",
+        "c. 15",
+        "d. 13"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<bdi>خَمْسَةَ عَشَرَ قَلَمًا</bdi>",
+      "pilihan_jawaban": [
+        "a. 15 hari",
+        "b. 15 pena",
+        "c. 16 hari",
+        "d. 16 pena"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "11 pena",
+      "pilihan_jawaban": [
+        "a. وَاحِدٌ عَشَرَ قَلَمًا",
+        "b. وَاحِدَةٌ عَشَرَ قَلَمًا",
+        "c. اَحَدَ عَشَرَ قَلَمًا",
+        "d. اَحَدَ عَشَرَ قَلَمً"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<bdi>فِي المَزْرَعَةِ خَمْسَةَ عَشَرَ...........</bdi>",
+      "pilihan_jawaban": [
+        "a. رَجُلٌ",
+        "b. رَجُلاَنِ",
+        "c. رِجَالا",
+        "d. رَجُلاً"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<bdi>عَلىَ الرَفِ .......... كُوْبًا</bdi>",
+      "pilihan_jawaban": [
+        "a. ثَلاَثَةَ عَشَرَ",
+        "b. عَشَرَةٌ",
+        "c. ثَلاَثَةٌ",
+        "d. اَرْبَعَةٌ"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
