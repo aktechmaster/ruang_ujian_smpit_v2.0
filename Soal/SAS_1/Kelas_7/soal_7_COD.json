@@ -1,1 +1,450 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Informatika",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Perhatikan tabel berikut.<br>[Gambar Tabel Data dan Informasi]<br><b>Berdasarkan tabel di atas, pernyataan yang tepat adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Data adalah hasil pengolahan informasi untuk mengambil keputusan.",
+        "B. Informasi berasal dari data yang sudah diolah dan memiliki makna.",
+        "C. Informasi merupakan angka-angka yang belum memiliki arti.",
+        "D. Data dan informasi memiliki arti yang sama."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut.<br>(1) Data berupa huruf<br>(2) Data yang dapat dihitung<br>(3) Nama, alamat, dan hobi<br>(4) Umur, tinggi badan dan jumlah buku<br><b>Pernyataan berikut yang menunjukkan ciri-ciri utama dari data numerik ditunjukkan oleh nomor</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (4)",
+        "C. (2) dan (3)",
+        "D. (2) dan (4)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Data belum memiliki arti dan konteks tertentu jika belum diubah menjadi informasi. Data dapat berubah menjadi informasi dengan cara..</b>",
+      "pilihan_jawaban": [
+        "A. disimpan dalam komputer",
+        "B. diolah dan dipahami",
+        "C. dibagikan ke teman",
+        "D. diubah jadi angka"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Data sekunder merupakan data yang diambil dari sumber yang ada. Data berikut yang merupakan data sekunder adalah</b>",
+      "pilihan_jawaban": [
+        "A. jawaban kuesioner langsung",
+        "B. pengamatan sendiri",
+        "C. hasil wawancara",
+        "D. data dari buku"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Pengenalan pola merupakan salah satu langkah dalam berpikir komputasional. Cara yang dapat dilakukan untuk mengenali pola adalah...</b>",
+      "pilihan_jawaban": [
+        "A. mencatat suara",
+        "B. menyusun algoritma",
+        "C. mengabaikan informasi",
+        "D. mengamati pengulangan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Algoritma merupakan bagian dari berpikir komputasional. Algoritma dalam berpikir komputasional adalah</b>",
+      "pilihan_jawaban": [
+        "A. langkah-langkah logis dan berurutan",
+        "B. pola berpikir cepat",
+        "C. gambar grafik",
+        "D. data teks"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Berpikir komputasional sangat dibutuhkan dalam hidup kita. Manfaat berpikir komputasional dalam kehidupan sehari-hari adalah..</b>",
+      "pilihan_jawaban": [
+        "A. meningkatkan kemampuan menggunakan perangkat lunak dan aplikasi komputer",
+        "B. memudahkan kita dalam menghafal berbagai macam informasi dan data yang kompleks",
+        "C. mempercepat kemampuan kita dalam mengetik dan menggunakan media sosial",
+        "D. membantu kita memecahkan masalah sehari-hari secara sistematis dan efisien"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Pseudocode merupakan instruksi yang digunakan oleh pemrogram. Alasan pentingnya membuat pseudocode adalah</b>",
+      "pilihan_jawaban": [
+        "A. bermain game",
+        "B. mengubah angka",
+        "C. membuat algoritma jadi indah",
+        "D. menyusun langkah dengan jelas"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Perhatikan langkah-langkah berikut.<br>(1) Tambahkan irisan keju di atas roti yang sudah diolesi selai<br>(2) Potong sandwich menjadi dua bagian<br>(3) Oleskan selai pada salah satu roti<br>(4) Tutup dengan roti yang satu lagi<br>(5) Ambil dua lembar roti tawar<br><b>Urutkan langkah-langkah cara membuat sandwich yang benar adalah</b>",
+      "pilihan_jawaban": [
+        "A. (1)-(3)-(2)- (4) - (5)",
+        "B. (2) (3)-(5)-(1)-(4)",
+        "C. (3)-(5)-(4) - (1) - (2)",
+        "D. (5)-(3)-(1) - (4) - (2)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Perhatikan pseudocode berikut.<br>Mulai<br>Memasukkan waktu sekarang<br>Jika waktu sekarang lebih dari atau sama dengan jam 19.00 maka<br>Tampilkan \"Saatnya belajar\"<br>Jika tidak maka<br>Tampilkan \"Belum waktunya belajar\"<br>Selesai<br><b>Jika sekarang waktu menunjukkan pukul 21.00, maka output yang akan ditampilkan adalah..</b>",
+      "pilihan_jawaban": [
+        "A. belum waktunya belajar",
+        "B. waktu istirahat",
+        "C. saatnya belajar",
+        "D. waktu tidur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Enkripsi adalah proses mengacak data atau informasi. Tujuan utama dari enkripsi data adalah…</b>",
+      "pilihan_jawaban": [
+        "A. menyimpan file dengan ukuran lebih kecil",
+        "B. menyembunyikan file agar tidak terlihat",
+        "C. melindungi informasi agar tidak bisa dibaca oleh pihak tak berwenang",
+        "D. membuat data lebih mudah dibagikan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Perhatikan data pribadi berikut.<br>(1) Wajah<br>(2) Sidik jari<br>(3) Nomor telepon<br>(4) Alamat rumah<br><b>Berdasarkan data pribadi di atas yang termasuk data identitas ditunjukkan oleh nomor</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (4)",
+        "C. (2) dan (3)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Saat membuat kata sandi harus menggunakan sandi yang kuat agar tidak mudah dicuri. Kata sandi yang kuat sebaiknya terdiri dari…</b>",
+      "pilihan_jawaban": [
+        "A. nama sendiri dan tanggal lahir",
+        "B. huruf, angka, dan simbol acak",
+        "C. kata yang mudah diingat seperti \"password\"",
+        "D. satu jenis huruf saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Saat ini, banyak ditemukan email phishing yang masuk ke kotak surat elektronik. Salah satu cara untuk mengenali email phishing adalah...</b>",
+      "pilihan_jawaban": [
+        "A. email dikirim dari teman",
+        "B. email menawarkan hadiah dengan meminta data pribadi",
+        "C. email tanpa lampiran",
+        "D. email tidak berisi tautan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Penggunaan perangkat lunak bajakan sebaiknya dihindari. Menggunakan perangkat lunak bajakan bisa berisiko karena ....</b>",
+      "pilihan_jawaban": [
+        "A. harganya terlalu mahal",
+        "B. sering tidak dapat digunakan",
+        "C. bisa membawa virus dan malware",
+        "D. tidak tersedia dalam bahasa Indonesia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Sebelum membagikan informasi di internet sebaiknya kamu memeriksa ulang informasi tersebut. Alasan pentingnya untuk memeriksa ulang informasi sebelum membagikannya di internet adalah</b>",
+      "pilihan_jawaban": [
+        "A. supaya memiliki banyak koneksi",
+        "B. untuk menghindari pelanggaran hak cipta",
+        "C. untuk mencegah penyebaran hoaks yang bisa berdampak negatif",
+        "D. karena semua orang melakukannya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Saat ini, banyak terjadi penipuan di dunia maya. Salah satunya \"phishing\". Pengertian dari \"phishing\" adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Penangkapan",
+        "B. usaha mencuri data pribadi melalui email palsu",
+        "C. menghapus virus",
+        "D. menyebarkan informasi positif"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Jika menemukan konten yang tidak pantas di internet, hal yang sebaiknya kita lakukan adalah.</b>",
+      "pilihan_jawaban": [
+        "A. menyebarkannya agar orang tahu",
+        "B. Mengabaikannya",
+        "C. melaporkannya ke pihak berwenang",
+        "D. memberi komentar kasar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Keamanan digital sangat berfungsi untuk melindungi data. Berikut yang bukan merupakan bentuk keamanan digital adalah</b>",
+      "pilihan_jawaban": [
+        "A. Firewall",
+        "B. VPN",
+        "C. Antivirus",
+        "D. spam"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Dampak jangka panjang jika seseorang terus membagikan informasi pribadi secara sembarangan di internet adalah....</b>",
+      "pilihan_jawaban": [
+        "A. akunnya akan terkenal",
+        "B. akan mendapatkan banyak iklan",
+        "C. privasi terancam dan bisa menjadi korban kejahatan digital",
+        "D. bisa mendapatkan hadiah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Konten digital dibuat untuk tujuan tertentu. Tujuan utama membuat konten digital adalah untuk.</b>",
+      "pilihan_jawaban": [
+        "A. menyimpan data pribadi",
+        "B. menarik perhatian teman",
+        "C. menyampaikan pesan atau informasi secara menarik",
+        "D. menggunakan kuota internet"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Konten digital yang baik memiliki ciri-ciri tertentu. Ciri utama dari konten digital yang baik adalah</b>",
+      "pilihan_jawaban": [
+        "A. banyak animasi dan efek",
+        "B. informatif, menarik, dan mudah dipahami",
+        "C. hanya berisi gambar",
+        "D. ditulis dalam bahasa asing"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Saat membuat konten digital perlu memperhatikan etika. Salah satu etika dalam membuat konten digital adalah</b>",
+      "pilihan_jawaban": [
+        "A. meniru karya orang lain",
+        "B. mengunggah konten yang menyinggung pihak lain",
+        "C. menggunakan gambar tanpa izin",
+        "D. menghormati hak cipta dan bersikap sopan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Pembuatan konten digital memberikan banyak manfaat. Salah satu manfaat membuat konten digital bagi siswa adalah</b>",
+      "pilihan_jawaban": [
+        "A. menjadi terkenal",
+        "B. melatih keterampilan berpikir kreatif dan kritis",
+        "C. mendapat banyak like",
+        "D. menjadi gamer"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Seorang siswa ingin membuat konten digital edukatif. Langkah awal yang paling tepat adalah</b>",
+      "pilihan_jawaban": [
+        "A. membuat video secara spontan",
+        "B. menyalin konten orang lain",
+        "C. menyusun tujuan dan pesan yang ingin disampaikan",
+        "D. menggunakan aplikasi edit video terlebih dahulu"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Perhatikan pengertian masing-masing bentuk cerita digital berikut.<br>[Gambar Tabel Bentuk Cerita Digital]<br><b>Berdasarkan pengertian bentuk cerita digital di atas, pengertian yang benar ditunjukkan oleh nomor</b>",
+      "pilihan_jawaban": [
+        "A. (1) dan (2)",
+        "B. (1) dan (3)",
+        "C. (2) dan (3)",
+        "D. (3) dan (4)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut.<br>(1) Pilih gambar yang sesuai dan mendukung isi pesan.<br>(2) Gunakan gambar dengan resolusi yang cukup agar tidak pecah atau buram.<br>(3) Hindari penggunaan gambar terlalu ramai atau membingungkan agar pesan tetap fokus dan mudah dipahami.<br><b>Pernyataan di atas merupakan salah satu tips elemen dasar tata letak visual, yaitu elemen....</b>",
+      "pilihan_jawaban": [
+        "A. Teks",
+        "B. ruang kosong",
+        "C. Gambar",
+        "D. garis dan bentuk"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Perhatikan prinsip dasar tata letak berikut!<br>[Gambar Tabel Prinsip Dasar Tata Letak]<br><b>Berdasarkan prinsip dasar tata letak di atas, hubungan prinsip dasar dan pengertian yang sesuai adalah.</b>",
+      "pilihan_jawaban": [
+        "A. 1-b, 2-d, 3-c, 4-a",
+        "B. 1-c, 2-a, 3-b, 4-d",
+        "C. 1-d, 2-b, 3-c, 4-a",
+        "D. 1-c, 2-b, 3-a, 4-d"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Jika kamu melihat temanmu menyebarkan konten digital yang memuat hoaks, tindakan paling tepat yang dapat kamu lakukan adalah</b>",
+      "pilihan_jawaban": [
+        "A. Membiarkannya",
+        "B. ikut menyebarkannya",
+        "C. memberi tahu teman tersebut bahwa kontennya tidak benar",
+        "D. membalas dengan konten lain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Konten digital menggunakan gambar agar terlihat lebih menarik. Gambar yang digunakan dalam konten digital sebaiknya</b>",
+      "pilihan_jawaban": [
+        "A. punya banyak warna",
+        "B. memiliki lisensi bebas pakai atau izin penggunaan",
+        "C. berwarna hitam putih",
+        "D. diambil dari media sosial"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Kumpulan fakta atau bahan mentah yang bisa berupa kata, angka, gambar, suara, atau simbol disebut sebagai…</b>",
+      "pilihan_jawaban": [
+        "A. Informasi",
+        "B. Data",
+        "C. Algoritma",
+        "D. Pengetahuan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Berdasarkan sifatnya, data dikelompokkan menjadi…</b>",
+      "pilihan_jawaban": [
+        "A. Data primer dan data sekunder",
+        "B. Data internal dan data eksternal",
+        "C. Data kualitatif dan data kuantitatif",
+        "D. Data statis dan data dinamis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Berdasarkan sumbernya, data dikelompokkan menjadi…</b>",
+      "pilihan_jawaban": [
+        "A. Primer dan sekunder",
+        "B. Kualitatif dan kuantitatif",
+        "C. Terstruktur dan tidak terstruktur",
+        "D. Diskrit dan kontinu"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Serangkaian perintah atau langkah-langkah yang diberikan untuk menyelesaikan suatu tugas disebut…</b>",
+      "pilihan_jawaban": [
+        "A. Data",
+        "B. Variabel",
+        "C. Instruksi",
+        "D. Informasi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Mesin pencarian disebut juga dengan nama…</b>",
+      "pilihan_jawaban": [
+        "A. Search engine",
+        "B. Machine learning",
+        "C. Computer vision",
+        "D. Artificial intellegence"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Kemampuan untuk mengakses informasi digital, memahami dan menilai informasi tersebut dengan kritis serta menggunakannya secara tepat dan bertanggung jawab disebut…</b>",
+      "pilihan_jawaban": [
+        "A. Literasi digital",
+        "B. Keamanan digital",
+        "C. Kemampuan digital",
+        "D. Etika digital"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Berikut ini adalah cara-cara yang dapat dilakukan untuk melindungi data pribadi di dunia digital, kecuali…</b>",
+      "pilihan_jawaban": [
+        "A. Menggunakan kata sandi yang kuat dan unik untuk setiap akun",
+        "B. Mengaktifkan fitur otentikasi dua faktor (2FA)",
+        "C. Membagikan informasi pribadi secara terbuka di media sosial agar mudah dikenal",
+        "D. Mewaspadai tautan dan lampiran mencurigakan dari pengirim tidak dikenal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Berikut ini yang bukan merupakan ancaman umum dalam dunia digital adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Hacking",
+        "B. Phishing dan malware",
+        "C. Cyberbullying",
+        "D. Enkripsi data"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Berikut ini yang bukan merupakan etika dalam membuat konten digital adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Jujur dan bertanggung jawab atas informasi yang dibagikan",
+        "B. Menghargai hak cipta dan memperhatikan privasi orang lain",
+        "C. Menyalin karya orang lain tanpa izin agar cepat viral",
+        "D. Menggunakan bahasa yang sopan serta bermanfaat dan mendidik"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Segala bentuk informasi atau karya yang dibuat dan disebarkan melalui media digital, seperti internet, komputer, dan perangkat mobile disebut…</b>",
+      "pilihan_jawaban": [
+        "A. Konten digital",
+        "B. Literasi digital",
+        "C. Etika digital",
+        "D. Media digital"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
