@@ -1,1 +1,248 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "PJOK",
+    "jenis_ujian": "SAS_1",
+    "kelas": 8,
+    "tahun_ajaran": "2026/2027",
+    "jumlah_soal": 39,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Permainan badminton termasuk dalam permainan…</b>",
+      "pilihan_jawaban": ["A. Bola besar", "B. Bola kecil", "C. Permainan berkelompok", "D. Semua benar"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Nama lain dari permainan badminton adalah…</b>",
+      "pilihan_jawaban": ["A. Bulutangkis", "B. Raket", "C. Cock", "D. Badmin"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Ada berapa type permainan badminton...</b>",
+      "pilihan_jawaban": ["A. 1 type ganda saja", "B. 3 type ganda, Tunggal dan Trio", "C. 2 type Ganda dan Tunggal", "D. campuran"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Nama bola yang dimainkan dalam permainan badminton adalah…</b>",
+      "pilihan_jawaban": ["A. Takraw", "B. Minotte", "C. Cock", "D. Sambaru"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Yang dimaksud Permainan ganda dalam permainan badminton adalah ....</b>",
+      "pilihan_jawaban": ["A. Campuran", "B. 1 vs 1", "C. 4 vs 4", "D. 2 vs 2"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Berapakah game (selesai) dalam sebuah permainan badminton..</b>",
+      "pilihan_jawaban": ["A. 21 point", "B. 22 point", "C. 23 point", "D. 24 point"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Yang bukan termasuk teknik dasar dalam permainan badminton adalah..</b>",
+      "pilihan_jawaban": ["A. Service", "B. Pukulan", "C. Smash", "D. Passing"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Ada berapa pukulan dalam permainan badminton...</b>",
+      "pilihan_jawaban": ["A. 2 pukulan forhand dan backhand", "B. 1 pukulan forhand", "C. 3 pukulan forhand, backhand dan smash", "D. Banyak dan semua boleh"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "gambar": "Images/SAS_1/images_PJOK_8/9.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut!<br><br><b>Nama pukulan yang digunakan dalam gambar diatas adalah…</b>",
+      "pilihan_jawaban": ["A. Forhand", "B. Backhand", "C. Smash", "D. Semua benar"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Teknik service pendek menggunakan pukulan…</b>",
+      "pilihan_jawaban": ["A. Lob panjang", "B. Forehand", "C. Backhand", "D. Semua benar"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Teknik service panjang mengunakan pukulan..</b>",
+      "pilihan_jawaban": ["A. Forehand", "B. Lob panjang", "C. Backhand", "D. Semua benar"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 12,
+      "gambar": "Images/SAS_1/images_PJOK_8/12.png",
+      "teks_pertanyaan": "Perhatikan gambar diatas!<br><br><b>Nama service tersebut adalah…</b>",
+      "pilihan_jawaban": ["A. Service Longg", "B. Service biasa", "C. Service panjang", "D. Service pendek"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Permainan bola bakar adalah permainan beregu, berapa satu tim dalam permainan tersebut …</b>",
+      "pilihan_jawaban": ["A. 5 pemain inti dan 5 cadangan", "B. 15 pemain inti dan 2 cadangan", "C. 12 pemain inti dan 3 cadangan", "D. 20 pemain inti dan 3 cadangan"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Ada 2 jenis tim dalam permainan bola bakar …</b>",
+      "pilihan_jawaban": ["A. Penyerang dan pembunuh", "B. Penyerang dan bertahan", "C. Pembakar dan bertahan", "D. Semua benar"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Berapa point yang didapatkan ketika berhasil membakar lawan…</b>",
+      "pilihan_jawaban": ["A. 3 point", "B. 5 point", "C. 2 point", "D. 4 point"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Berapa jatah pukulan untuk tim penyerang dalam permainan bola bakar…</b>",
+      "pilihan_jawaban": ["A. 6 pukulan", "B. 3 pukulan", "C. 5 pukulan", "D. 6 pukulan"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Apa yang terjadi untuk tim penyerang jika gagal semua dalam memukul bola…</b>",
+      "pilihan_jawaban": ["A. Terjadi pergantian posisi", "B. Tidak terjadi apa-apa", "C. Tim penyerang akan dihukum", "D. Tim penyerang otomatis kalah"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Jika pemain berhasil mendapatkan point strike berapakah point yang diperoleh oleh tim tersebut …</b>",
+      "pilihan_jawaban": ["A. 60 point", "B. 10 point", "C. 30 point", "D. 20 point"],
+      "kunci_jawaban": "20"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Pemain yang memukul bola sampai out akan diberi sanksi berupa....</b>",
+      "pilihan_jawaban": ["A. Tidak terjadi apa-apa", "B. Jatah pukulannya dikurangi satu", "C. Tidak boleh bermain", "D. Semua benar"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Hukuman yang didapatkan oleh pemain yang terbakar adalah…</b>",
+      "pilihan_jawaban": ["A. Tidak boleh bermain lagi", "B. Tidak boleh bermain satu putaran", "C. Tidak boleh bermain sampai diselamatkan", "D. Boleh bermain lagi"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Berapa point yang diperoleh oleh tim jika pemain berhasil selamat dengan cara berhenti-henti..</b>",
+      "pilihan_jawaban": ["A. 20 point", "B. 15 point", "C. 10 point", "D. 5 point"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Berapa post yang digunakan dalam permainan bola bakar..</b>",
+      "pilihan_jawaban": ["A. 3 post", "B. 6 post", "C. 5 post", "D. 4 post"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Dalam satu post berapakah maksimal orang yang boleh diisi..</b>",
+      "pilihan_jawaban": ["A. 3 orang", "B. 5 orang", "C. 4 orang", "D. 7 orang"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Didalam permainan bola bakar diperlukan…</b>",
+      "pilihan_jawaban": ["A. Kekompakan", "B. Skill individu", "C. Orang-orang hebat saja", "D. Kecurangan"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Untuk tim penyerang didalam permainan bola bakar, skill yang paling diperlukan adalah…</b>",
+      "pilihan_jawaban": ["A. Kelenturan", "B. Kekuatan", "C. Kecepatan", "D. Kelincahan"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Gerak berirama adalah gerakan tubuh yang dilakukan dengan mengikuti ....</b>",
+      "pilihan_jawaban": ["A. Kecepatan lari", "B. Irama musik atau hitungan", "C. Gerakan bebas tanpa aturan", "D. Suara kendaraan"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Dibawah ini yang termasuk indikator Gerak berirama adalah…</b>",
+      "pilihan_jawaban": ["A. Ritme", "B. Passing", "C. Scarring", "D. Fouling"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Hal wajib ada didalam gerak berirama adalah..</b>",
+      "pilihan_jawaban": ["A. Gerakan pendinginan dan pemanasan", "B. Gerakan pemanasan, inti dan pendinginan", "C. Yang penting bergerak", "D. Gerakan inti pendinginan dan istirahat"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Istilah lain dari gerak berirama adalah ....</b>",
+      "pilihan_jawaban": ["A. Senam lantai", "B. Senam irama", "C. Senam artistik", "D. Senam ketangkasan"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Salah satu indikator utama yang harus diperhatikan dalam gerak berirama adalah ....</b>",
+      "pilihan_jawaban": ["A. Kekuatan dan kecepatan", "B. Keberanian dan kekuatan", "C. Kecepatan dan daya tahan saja", "D. Kelenturan, keseimbangan, dan irama"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Apa itu transisi didalam istilah gerak berirama..</b>",
+      "pilihan_jawaban": ["A. Kecocokan antara gerakan dan music", "B. Gerakan tubuh yang sesuai", "C. Perpindahan atau pergantian gerakan", "D. Semua benar"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Gerakan senam irama biasanya dilakukan dengan iringan …</b>",
+      "pilihan_jawaban": ["A. Musik atau lagu", "B. Suara kendaraan", "C. Suara alam", "D. Tanpa irama"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Apa itu repetisi didalam gerak berirama..</b>",
+      "pilihan_jawaban": ["A. Kecocokan gerakan dengan music", "B. Pengulangan gerakan", "C. Gerakan tubuh yang sesuai", "D. Perpindahan atau pergantian gerakan"],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Pengertian gerak berirama yang benar dibawah ini adalah..</b>",
+      "pilihan_jawaban": ["A. Gerak yang diikuti musik dan asik", "B. Gerakan yang diikutii musik dengan gerakan bebas", "C. Gerakan khas yang diikuti musik untuk dapat meningkatkan kesehatna", "D. Gerakan yang teratur dan terstruktur dan diikuti music"],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Kemampuan tubuh untuk melakukan gerakan dengan luas dan leluasa disebut ....</b>",
+      "pilihan_jawaban": ["A. Kecepatan", "B. Kekuatan", "C. Kelenturan", "D. Ketepatan"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Apa itu ritme didalam gerak berirama..</b>",
+      "pilihan_jawaban": ["A. Kecocokan gerakan dengan music", "B. Pengulangan gerakan", "C. Perpindahan gerakan", "D. Semua benar"],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Dalam gerak berirama, gerakan tangan dan kaki harus…</b>",
+      "pilihan_jawaban": ["A. Dilakukan secara sembarangan", "B. Bebas sesuka hati", "C. Selaras dengan irama", "D. Selalu bergerak cepat"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Hal yang harus diperhatikan agar gerak berirama terlihat indah adalah ....</b>",
+      "pilihan_jawaban": ["A. Gerakan kaku dan cepat", "B. Gerakan tidak teratur", "C. Keserasian gerakan dengan irama", "D. Gerakan dilakukan sesuka hati"],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Gerak berirama dapat dilakukan secara ....</b>",
+      "pilihan_jawaban": ["A. Individu saja", "B. Berkelompok saja", "C. Individu maupun berkelompok", "D. Semua benar"],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
