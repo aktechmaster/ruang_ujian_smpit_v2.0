@@ -1,429 +1,473 @@
 {
   "metadata": {
-    "mata_pelajaran": "Pendidikan Jasmani Olahraga",
-    "jenis_ujian": "SAS_1",
-    "jumlah_soal": 40,
-    "durasi_menit": 90
+    "mata_pelajaran": "PJOK",
+    "jenis_ujian": "SAS",
+    "jumlah_soal": 42,
+    "durasi_menit": 60
   },
-  "bank_soal":[
-  {
-    "nomor": "1",
-    "pertanyaan": "Apa itu Atletik...",
-    "pilihan": [
-      "Olahraga yang banyak penomorannya",
-      "Olahraga yang melibatkan kekuatan tangan",
-      "Olahraga yang menggunakan net",
-      "Semua benar"
-    ]
-  },
-  {
-    "nomor": "2",
-    "pertanyaan": "Dibawah ini yang bukan termasuk olahraga atletik adalah...",
-    "pilihan": [
-      "Lompat jauh",
-      "Lompat indah",
-      "Lompat tinggi",
-      "Lempar cakram"
-    ]
-  },
-  {
-    "nomor": "3",
-    "pertanyaan": "Lari jarak pendek 100m termasuk olahraga...",
-    "pilihan": [
-      "Bola besar",
-      "Bola kecil",
-      "Permainan net",
-      "Atletik"
-    ]
-  },
-  {
-    "nomor": "4",
-    "pertanyaan": "Star yang digunakan dalam melaksanakan lari jarak pendek 100m adalah..",
-    "pilihan": [
-      "Star Berdiri",
-      "Star Melayang",
-      "Star Jongkok",
-      "Semua benar"
-    ]
-  },
-  {
-    "nomor": "5",
-    "pertanyaan": "Pilihlah aba-aba yang benar dibawah ini saat melakukan lari jarak 100m..",
-    "pilihan": [
-      "Bersiap-bersedia-mulai",
-      "Bersedia-siap-mulai",
-      "Mulai-bersedia-ya",
-      "Bersiap-siap-mulai"
-    ]
-  },
-  {
-    "nomor": "6",
-    "pertanyaan": "Lari jarak jauh merupakan salah satu cabang olahraga yang membutuhkan kemampuan utama berupa ...",
-    "pilihan": [
-      "Daya tahan",
-      "Lompatan",
-      "Kekuatan",
-      "Kecepatan"
-    ]
-  },
-  {
-    "nomor": "6b",
-    "pertanyaan": "Sikap badan saat melakukan lari jarak jauh sebaiknya",
-    "pilihan": [
-      "Tegak kaku",
-      "Sedikit condong kedepan",
-      "Membukuk berlebihan",
-      "Condong kebelakang"
-    ]
-  },
-  {
-    "nomor": "7",
-    "pertanyaan": "Berikut ini yang termasuk perlengkapan yang tepat untuk lari adalah...",
-    "pilihan": [
-      "Sepatu hak tinggi",
-      "Sepatu pantofel",
-      "Sepatu Olahraga",
-      "Tidak menggunakan alas kaki"
-    ]
-  },
-  {
-    "nomor": "8",
-    "pertanyaan": "pada gambar berikut ! Aba-aba yang pas untuk start jongkok diatas adalah",
-    "pilihan": [
-      "Ya",
-      "Mulai",
-      "Siap",
-      "Bersedia"
-    ]
-  },
-  {
-    "nomor": "9",
-    "pertanyaan": "Tujuan melakukan pemanasan sebelum lari adalah",
-    "pilihan": [
-      "Membuat tubuh cepat lelah",
-      "Mengurangi resiko cidera",
-      "Memperlambat gerakan",
-      "Mengurangi daya tahan tubuh"
-    ]
-  },
-  {
-    "nomor": "10",
-    "pertanyaan": "Dalam lari jarak jauh, seorang pelari sebaiknya mengatur",
-    "pilihan": [
-      "Warna sepatu",
-      "Siapa lawannya",
-      "Panjang lintasannya",
-      "Irama dan kecepatan lari"
-    ]
-  },
-  {
-    "nomor": "11",
-    "pertanyaan": "Dibawah ini yang bukan termasuk bola besar adalah..",
-    "pilihan": [
-      "Bola takraw",
-      "Bola basket",
-      "Bola kaki",
-      "Bola volley"
-    ]
-  },
-  {
-    "nomor": "12",
-    "pertanyaan": "Siapakah nama pencipta permainan bola volley...",
-    "pilihan": [
-      "Dr. James Naismith",
-      "William G.Morgan",
-      "Blackbeard",
-      "The Jack Sparrow"
-    ]
-  },
-  {
-    "nomor": "13",
-    "pertanyaan": "Pada tahun berapakah bola volley diciptakan..",
-    "pilihan": [
-      "1896",
-      "1892",
-      "1891",
-      "1895"
-    ]
-  },
-  {
-    "nomor": "14",
-    "pertanyaan": "Apa referensi (ide) penemu saat menciptakan permainan bola volley...",
-    "pilihan": [
-      "Permaian takraw",
-      "Permainan basket",
-      "Permainan sepak bola",
-      "Permainan badminton"
-    ]
-  },
-  {
-    "nomor": "15",
-    "pertanyaan": "Apa nama awal permainan volley...",
-    "pilihan": [
-      "Poli",
-      "Mintonette",
-      "Rugby",
-      "Senciaco"
-    ]
-  },
-  {
-    "nomor": "16",
-    "pertanyaan": "Pada tahun berapakah permainan volley berkembang...",
-    "pilihan": [
-      "1896",
-      "1895",
-      "1897",
-      "1899"
-    ]
-  },
-  {
-    "nomor": "17",
-    "pertanyaan": "Apa nama organisasi dunia permainan bola volley...",
-    "pilihan": [
-      "FIST",
-      "FIBA",
-      "FIFA",
-      "FIVB"
-    ]
-  },
-  {
-    "nomor": "18",
-    "pertanyaan": "Berapakah jumlah pemain 1 tim dalam permainan bola volley..",
-    "pilihan": [
-      "5 pemain",
-      "3 Pemain",
-      "6 pemain",
-      "10 pemain"
-    ]
-  },
-  {
-    "nomor": "19",
-    "pertanyaan": "Berapakah panjang dan lebar lapangan bola volley...",
-    "pilihan": [
-      "P. 20 M X L.10 M",
-      "P. 19M XL. 9 M",
-      "P. 10 M XL. 15 M",
-      "P. 30 M X L. 36 M"
-    ]
-  },
-  {
-    "nomor": "20",
-    "pertanyaan": "Berapa game (tamat) permainan bola volley...",
-    "pilihan": [
-      "21 pont",
-      "22 point",
-      "23 point",
-      "25 point"
-    ]
-  },
-  {
-    "nomor": "21",
-    "pertanyaan": "Nama posisi pemain volley yang 3 didepan adalah...",
-    "pilihan": [
-      "Right spike-Tosser-Left spike",
-      "Defender-Libero-Service",
-      "Libero-Right spike-Left spike",
-      "Defende-Tosser-Service"
-    ]
-  },
-  {
-    "nomor": "22",
-    "pertanyaan": "Tugas utama dari Tosser adalah...",
-    "pilihan": [
-      "Smash sebelah kanan",
-      "Smash sebelah kiri",
-      "Memulaikan pertandingan",
-      "Mengumpan"
-    ]
-  },
-  {
-    "nomor": "23",
-    "pertanyaan": "Didalam permainan bola volley pemain yang tidak dapat rotasi adalah...",
-    "pilihan": [
-      "Libero dan Service",
-      "Tosser dan Libero",
-      "Right spike dan Left spike",
-      "Defender dan Tosser"
-    ]
-  },
-  {
-    "nomor": "24",
-    "pertanyaan": "Teknik yang paling penting dalam permainan bola volley adalah...",
-    "pilihan": [
-      "Service",
-      "Smash",
-      "Block",
-      "Passing"
-    ]
-  },
-  {
-    "nomor": "25",
-    "pertanyaan": "Tugas dari Libero dalam permainan bola volley adalah...",
-    "pilihan": [
-      "Menyerang sebelah kanan",
-      "Bertahan sebelah kiri",
-      "Mempertahankan area serang",
-      "Semua benar"
-    ]
-  },
-  {
-    "nomor": "26",
-    "pertanyaan": "Siapakah nama penemu permainan bola basket..",
-    "pilihan": [
-      "Wiliam G Morgan",
-      "Dr. James Naismith",
-      "Arthur Naigbord",
-      "Thomas Alva Edison"
-    ]
-  },
-  {
-    "nomor": "27",
-    "pertanyaan": "Pada tahun berapakah bola basket ditemukan...",
-    "pilihan": [
-      "1893",
-      "1895",
-      "1899",
-      "1891"
-    ]
-  },
-  {
-    "nomor": "28",
-    "pertanyaan": "Dibawah ini nama organisasi terbersar bola basket adalah..",
-    "pilihan": [
-      "FIFA",
-      "FIVB",
-      "FIBA",
-      "FICA"
-    ]
-  },
-  {
-    "nomor": "29",
-    "pertanyaan": "Dibawah ini yang merupakan teknik dasar bola basket yang benar adalah..",
-    "pilihan": [
-      "Dribble, shooting dan heading",
-      "Lay-up, heading dan passing",
-      "Passing atas, shooting dan passing",
-      "Dribble,passing dan lay-up"
-    ]
-  },
-  {
-    "nomor": "30",
-    "pertanyaan": "Teknik hantaran melayang kearah ring dalam bola basket dinamakan teknik...",
-    "pilihan": [
-      "Lay-up",
-      "Passing",
-      "Shooting",
-      "Dribble"
-    ]
-  },
-  {
-    "nomor": "31",
-    "pertanyaan": "Operan yang cocok digunakan untuk melawan orang yang lebih tinggi dari kita dalam permainan bola basket adalah...",
-    "pilihan": [
-      "Cheest Pass",
-      "Bounce pass",
-      "Overhead pass",
-      "Pass Break"
-    ]
-  },
-  {
-    "nomor": "31b",
-    "pertanyaan": "Berapakah Jumlah pemain bola basket ketika bermain menggunakan 2 ring..",
-    "pilihan": [
-      "3 pemain",
-      "1 pemain",
-      "5 pemain",
-      "6 pemain"
-    ]
-  },
-  {
-    "nomor": "32",
-    "pertanyaan": "Dikota manakah sepak bola modern dibentuk..",
-    "pilihan": [
-      "Inggris",
-      "Argentina",
-      "Uruguay",
-      "Nepal"
-    ]
-  },
-  {
-    "nomor": "33",
-    "pertanyaan": "Pada tahun berapakah sepak bola modern dibentuk...",
-    "pilihan": [
-      "1894",
-      "1853",
-      "1877",
-      "1863"
-    ]
-  },
-  {
-    "nomor": "34",
-    "pertanyaan": "Berapakah jumlah pemain sepak bola..",
-    "pilihan": [
-      "10 pemain",
-      "11 pemain",
-      "12 pemain",
-      "13 pemain"
-    ]
-  },
-  {
-    "nomor": "35",
-    "pertanyaan": "Berapakah panjang ukuran lapangan sepak bola..",
-    "pilihan": [
-      "90-120 M",
-      "25-50 M",
-      "31-80 M",
-      "110-50 м"
-    ]
-  },
-  {
-    "nomor": "36",
-    "pertanyaan": "Kartu pelanggaran yang digunakan dalam permainan sepak bola adalah..",
-    "pilihan": [
-      "Merah dan Biru",
-      "Kuning dan Putih",
-      "Merah dan Kuning",
-      "Semua benar"
-    ]
-  },
-  {
-    "nomor": "37",
-    "pertanyaan": "Pemain sepak bola yang tugasnya mengeksekusi bola mempunyai kode pemain...",
-    "pilihan": [
-      "GK",
-      "ST",
-      "CB",
-      "RW"
-    ]
-  },
-  {
-    "nomor": "38",
-    "pertanyaan": "Pemain khusus dalam sepak bola yang mempunyai hak dapat menggunakan tangan dan kaki dalam permainan adalah..",
-    "pilihan": [
-      "Central Back",
-      "Wingers",
-      "Midfielder",
-      "Goal Keeper"
-    ]
-  },
-  {
-    "nomor": "39",
-    "pertanyaan": "Teknik dribble dalam bola basket ada 2 yaitu..",
-    "pilihan": [
-      "Menggunakan kaki bagian luar dan punggung kaki",
-      "Menggunakan tonjol kaki dan punggung kaki",
-      "Kaki bagian mana saja yang penting area kaki",
-      "Menggunakan mata kaki dan jari jari kaki bagian luar"
-    ]
-  },
-  {
-    "nomor": "40",
-    "pertanyaan": "Berapakah total waktu normal dalam permainan sepak bola..",
-    "pilihan": [
-      "100 menit",
-      "120 menit",
-      "90 menit",
-      "85 menit"
-    ]
-  }
-]
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Apa itu Atletik...</b>",
+      "pilihan_jawaban": [
+        "A. Olahraga yang banyak penomorannya",
+        "B. Olahraga yang melibatkan kekuatan tangan",
+        "C. Olahraga yang menggunakan net",
+        "D. Semua benar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>Dibawah ini yang bukan termasuk olahraga atletik adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Lompat jauh",
+        "B. Lompat indah",
+        "C. Lompat tinggi",
+        "D. Lempar cakram"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Lari jarak pendek 100m termasuk olahraga...</b>",
+      "pilihan_jawaban": [
+        "A. Bola besar",
+        "B. Bola kecil",
+        "C. Permainan net",
+        "D. Atletik"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>Star yang digunakan dalam melaksanakan lari jarak pendek 100m adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Star Berdiri",
+        "B. Star Melayang",
+        "C. Star Jongkok",
+        "D. Semua benar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Pilihlah aba-aba yang benar dibawah ini saat melakukan lari jarak 100m..</b>",
+      "pilihan_jawaban": [
+        "A. Bersiap-bersedia-mulai",
+        "B. Bersedia-siap-mulai",
+        "C. Mulai-bersedia-ya",
+        "D. Bersiap-siap-mulai"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>Lari jarak jauh merupakan salah satu cabang olahraga yang membutuhkan kemampuan utama berupa ...</b>",
+      "pilihan_jawaban": [
+        "A. Daya tahan",
+        "B. Lompatan",
+        "C. Kekuatan",
+        "D. Kecepatan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Sikap badan saat melakukan lari jarak jauh sebaiknya</b>",
+      "pilihan_jawaban": [
+        "A. Tegak kaku",
+        "B. Sedikit condong kedepan",
+        "C. Membukuk berlebihan",
+        "D. Condong kebelakang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Berikut ini yang termasuk perlengkapan yang tepat untuk lari adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Sepatu hak tinggi",
+        "B. Sepatu pantofel",
+        "C. Sepatu Olahraga",
+        "D. Tidak menggunakan alas kaki"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>pada gambar berikut ! Aba-aba yang pas untuk start jongkok diatas adalah</b>",
+      "";
+      "pilihan_jawaban": [
+        "A. Ya",
+        "B. Mulai",
+        "C. Siap",
+        "D. Bersedia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>Tujuan melakukan pemanasan sebelum lari adalah</b>",
+      "pilihan_jawaban": [
+        "A. Membuat tubuh cepat lelah",
+        "B. Mengurangi resiko cidera",
+        "C. Memperlambat gerakan",
+        "D. Mengurangi daya tahan tubuh"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Dalam lari jarak jauh, seorang pelari sebaiknya mengatur</b>",
+      "pilihan_jawaban": [
+        "A. Warna sepatu",
+        "B. Siapa lawannya",
+        "C. Panjang lintasannya",
+        "D. Irama dan kecepatan lari"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Dibawah ini yang bukan termasuk bola besar adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Bola takraw",
+        "B. Bola basket",
+        "C. Bola kaki",
+        "D. Bola volley"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Siapakah nama pencipta permainan bola volley...</b>",
+      "pilihan_jawaban": [
+        "A. Dr. James Naismith",
+        "B. William G.Morgan",
+        "C. Blackbeard",
+        "D. The Jack Sparrow"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Pada tahun berapakah bola volley diciptakan..</b>",
+      "pilihan_jawaban": [
+        "A. 1896",
+        "B. 1892",
+        "C. 1891",
+        "D. 1895"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Apa referensi (ide) penemu saat menciptakan permainan bola volley...</b>",
+      "pilihan_jawaban": [
+        "A. Permaian takraw",
+        "B. Permainan basket",
+        "C. Permainan sepak bola",
+        "D. Permainan badminton"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Apa nama awal permainan volley...</b>",
+      "pilihan_jawaban": [
+        "A. Poli",
+        "B. Mintonette",
+        "C. Rugby",
+        "D. Senciaco"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Pada tahun berapakah permainan volley berkembang...</b>",
+      "pilihan_jawaban": [
+        "A. 1896",
+        "B. 1895",
+        "C. 1897",
+        "D. 1899"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Apa nama organisasi dunia permainan bola volley...</b>",
+      "pilihan_jawaban": [
+        "A. FIST",
+        "B. FIBA",
+        "C. FIFA",
+        "D. FIVB"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Berapakah jumlah pemain 1 tim dalam permainan bola volley..</b>",
+      "pilihan_jawaban": [
+        "A. 5 pemain",
+        "B. 3 Pemain",
+        "C. 6 pemain",
+        "D. 10 pemain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Berapakah panjang dan lebar lapangan bola volley...</b>",
+      "pilihan_jawaban": [
+        "A. P. 20 M X L.10 M",
+        "B. P. 19M XL. 9 M",
+        "C. P. 10 M XL. 15 M",
+        "D. P. 30 M X L. 36 M"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Berapa game (tamat) permainan bola volley...</b>",
+      "pilihan_jawaban": [
+        "A. 21 pont",
+        "B. 22 point",
+        "C. 23 point",
+        "D. 25 point"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Nama posisi pemain volley yang 3 didepan adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Right spike-Tosser-Left spike",
+        "B. Defender-Libero-Service",
+        "C. Libero-Right spike-Left spike",
+        "D. Defende-Tosser-Service"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Tugas utama dari Tosser adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Smash sebelah kanan",
+        "B. Smash sebelah kiri",
+        "C. Memulaikan pertandingan",
+        "D. Mengumpan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Didalam permainan bola volley pemain yang tidak dapat rotasi adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Libero dan Service",
+        "B. Tosser dan Libero",
+        "C. Right spike dan Left spike",
+        "D. Defender dan Tosser"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Teknik yang paling penting dalam permainan bola volley adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Service",
+        "B. Smash",
+        "C. Block",
+        "D. Passing"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Tugas dari Libero dalam permainan bola volley adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Menyerang sebelah kanan",
+        "B. Bertahan sebelah kiri",
+        "C. Mempertahankan area serang",
+        "D. Semua benar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Siapakah nama penemu permainan bola basket..</b>",
+      "pilihan_jawaban": [
+        "A. Wiliam G Morgan",
+        "B. Dr. James Naismith",
+        "C. Arthur Naigbord",
+        "D. Thomas Alva Edison"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Pada tahun berapakah bola basket ditemukan...</b>",
+      "pilihan_jawaban": [
+        "A. 1893",
+        "B. 1895",
+        "C. 1899",
+        "D. 1891"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>Dibawah ini nama organisasi terbersar bola basket adalah..</b>",
+      "pilihan_jawaban": [
+        "A. FIFA",
+        "B. FIVB",
+        "C. FIBA",
+        "D. FICA"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Dibawah ini yang merupakan teknik dasar bola basket yang benar adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Dribble, shooting dan heading",
+        "B. Lay-up, heading dan passing",
+        "C. Passing atas, shooting dan passing",
+        "D. Dribble,passing dan lay-up"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Teknik hantaran melayang kearah ring dalam bola basket dinamakan teknik...</b>",
+      "pilihan_jawaban": [
+        "A. Lay-up",
+        "B. Passing",
+        "C. Shooting",
+        "D. Dribble"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Operan yang cocok digunakan untuk melawan orang yang lebih tinggi dari kita dalam permainan bola basket adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Cheest Pass",
+        "B. Bounce pass",
+        "C. Overhead pass",
+        "D. Pass Break"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Berapakah Jumlah pemain bola basket ketika bermain menggunakan 2 ring..</b>",
+      "pilihan_jawaban": [
+        "A. 3 pemain",
+        "B. 1 pemain",
+        "C. 5 pemain",
+        "D. 6 pemain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Dikota manakah sepak bola modern dibentuk..</b>",
+      "pilihan_jawaban": [
+        "A. Inggris",
+        "B. Argentina",
+        "C. Uruguay",
+        "D. Nepal"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Pada tahun berapakah sepak bola modern dibentuk...</b>",
+      "pilihan_jawaban": [
+        "A. 1894",
+        "B. 1853",
+        "C. 1877",
+        "D. 1863"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Berapakah jumlah pemain sepak bola..</b>",
+      "pilihan_jawaban": [
+        "A. 10 pemain",
+        "B. 11 pemain",
+        "C. 12 pemain",
+        "D. 13 pemain"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Berapakah panjang ukuran lapangan sepak bola..</b>",
+      "pilihan_jawaban": [
+        "A. 90-120 M",
+        "B. 25-50 M",
+        "C. 31-80 M",
+        "D. 110-50 M"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Kartu pelanggaran yang digunakan dalam permainan sepak bola adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Merah dan Biru",
+        "B. Kuning dan Putih",
+        "C. Merah dan Kuning",
+        "D. Semua benar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Pemain sepak bola yang tugasnya mengeksekusi bola mempunyai kode pemain...</b>",
+      "pilihan_jawaban": [
+        "A. GK",
+        "B. ST",
+        "C. CB",
+        "D. RW"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Pemain khusus dalam sepak bola yang mempunyai hak dapat menggunakan tangan dan kaki dalam permainan adalah..</b>",
+      "pilihan_jawaban": [
+        "A. Central Back",
+        "B. Wingers",
+        "C. Midfielder",
+        "D. Goal Keeper"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 41,
+      "teks_pertanyaan": "<b>Teknik dribble dalam bola basket ada 2 yaitu..</b>",
+      "pilihan_jawaban": [
+        "A. Menggunakan kaki bagian luar dan punggung kaki",
+        "B. Menggunakan tonjol kaki dan punggung kaki",
+        "C. Kaki bagian mana saja yang penting area kaki",
+        "D. Menggunakan mata kaki dan jari jari kaki bagian luar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 42,
+      "teks_pertanyaan": "<b>Berapakah total waktu normal dalam permainan sepak bola..</b>",
+      "pilihan_jawaban": [
+        "A. 100 menit",
+        "B. 120 menit",
+        "C. 90 menit",
+        "D. 85 menit"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
