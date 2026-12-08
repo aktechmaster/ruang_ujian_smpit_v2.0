@@ -1,1 +1,452 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Arab",
+    "jenis_ujian": "SAS_1",
+    "kelas": 7,
+    "tahun_ajaran": "2026/2027",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>عُمَرُ : مَا اسْمُكَ؟<br>عِيْسَى : .......... عِيْسَى</b>",
+      "pilihan_jawaban": [
+        "A. اسْمِي",
+        "B. اسْمُكَ",
+        "C. اسْمُهَا",
+        "D. اسْمُهُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>لَيْلَى : مِنْ أَيْنَ أَنْتِ يَا مَرْيَمُ؟<br>مَرْيَمُ : .......... مِنْ جَاكَرْتَا</b>",
+      "pilihan_jawaban": [
+        "A. أَنَا",
+        "B. أَنْتِ",
+        "C. هُوَ",
+        "D. هِيَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>لَيْلَى : مِنْ أَيْنَ … يَا مَرْيَمُ؟<br>مَرْيَمُ : أَنَا مِنْ جَاكَرْتَا</b>",
+      "pilihan_jawaban": [
+        "A. أَنَا",
+        "B. أَنْتِ",
+        "C. هُوَ",
+        "D. هِيَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>عِيْسَى : كَيْفَ …؟<br>مَرْيَمُ : أَنَا بِخَيْرٍ وَالْحَمْدُ لِلّٰهِ</b>",
+      "pilihan_jawaban": [
+        "A. حَالُكَ",
+        "B. حَالُكِ",
+        "C. حَالُهُ",
+        "D. حَالُهَا"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>عِيْسَى : هَلْ مُحَمَّدٌ مِنْ سُورَابَايَا؟<br>عُمَرُ : نَعَمْ، .......... مِنْ سُورَابَايَا</b>",
+      "pilihan_jawaban": [
+        "A. أَنَا",
+        "B. أَنْتَ",
+        "C. هُوَ",
+        "D. هِيَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>عِيْسَى : هَلْ لَيْلَى مُدَرِّسَةٌ؟<br>مَرْيَمُ : لَا، .......... تِلْمِيذَةٌ</b>",
+      "pilihan_jawaban": [
+        "A. أَنَا",
+        "B. أَنْتَ",
+        "C. هُوَ",
+        "D. هِيَ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>عِيْسَى : مَا هٰذَا؟<br>عُمَرُ : .......... كِتَابٌ</b>",
+      "pilihan_jawaban": [
+        "A. تِلْكَ",
+        "B. هٰذَا",
+        "C. هٰذِهِ",
+        "D. ذٰلِكَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>هٰذَا تِلْمِيذٌ. .......... إِيَاسٌ</b>",
+      "pilihan_jawaban": [
+        "A. اسْمُكِ",
+        "B. اسْمُكَ",
+        "C. اسْمُهَا",
+        "D. اسْمُهُ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>عِيْسَى : .......... هٰذَا؟<br>حَسَنٌ : هٰذَا كِتَابٌ</b>",
+      "pilihan_jawaban": [
+        "A. مَنْ",
+        "B. مَا",
+        "C. هَلْ",
+        "D. مَاذَا"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>تِلْكَ سَاحَةٌ.....</b>",
+      "pilihan_jawaban": [
+        "A. وَاسِعٌ",
+        "B. وَاسِعَةٌ",
+        "C. كَبِيْرٌ",
+        "D. صَغِيرٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>وَرَاءَ البَيْتِ بُسْتَانٌ.....</b>",
+      "pilihan_jawaban": [
+        "A. كَبِيْرَةٌ",
+        "B. وَاسِعَةٌ",
+        "C. كَبِيْرٌ",
+        "D. صَغِيْرَةٌ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>هَلْ هٰذَا أَبُوكَ؟<br>..... هَذَا جَدِّى</b>",
+      "pilihan_jawaban": [
+        "A. هَلْ",
+        "B. لَا",
+        "C. نَعَمْ",
+        "D. مَنْ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>هَلْ هٰذِهِ أُمُّكَ؟<br>..... هَذَهِ أُمِّى</b>",
+      "pilihan_jawaban": [
+        "A. هَلْ",
+        "B. لَا",
+        "C. نَعَمْ",
+        "D. مَنْ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>........ عُنْوانُكَ؟<br>عُنْوَانِي فِي الْمَدِيْنَةِ</b>",
+      "pilihan_jawaban": [
+        "A. هَلْ",
+        "B. مَنْ",
+        "C. مَا",
+        "D. مَاذَا"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>بَيْتِي قَرِيْبٌ .......... الْمَسْجِدِ</b>",
+      "pilihan_jawaban": [
+        "A. أَمَامَ",
+        "B. مِنْ",
+        "C. وَرَاءَ",
+        "D. فَوْقَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>السَّاحَةُ .......... الْبَيْتِ</b>",
+      "pilihan_jawaban": [
+        "A. أَمَامَ",
+        "B. مِنْ",
+        "C. فِي",
+        "D. عَنْ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>هٰذَا .......... كَبِيْرٌ</b>",
+      "pilihan_jawaban": [
+        "A. مَدْرَسَةٌ",
+        "B. مَسْجِدٌ",
+        "C. سَاحَةٌ",
+        "D. مِسْطَرَةٌ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>هٰذِهِ .......... جَمِيْلَةٌ</b>",
+      "pilihan_jawaban": [
+        "A. بَيْتٌ",
+        "B. مَسْجِدٌ",
+        "C. مَدْرَسَةٌ",
+        "D. مَلْعَبٌ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>الْكِتَابُ .......... الْمَكْتَبِ</b>",
+      "pilihan_jawaban": [
+        "A. عَلَى",
+        "B. مِنْ",
+        "C. إِلَى",
+        "D. عَنْ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>......... أَنْتَ؟<br>أَنَا مِنْ بَالِمْبَانْج</b>",
+      "pilihan_jawaban": [
+        "A. مِنْ أَيْنَ",
+        "B. مَنْ",
+        "C. مَا",
+        "D. كَيْفَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ (مَدْرَسَةٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Rumah",
+        "B. Masjid",
+        "C. Sekolah",
+        "D. Kebun"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ (مُدَرِّسٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Pasar",
+        "B. Pedagang perempuan",
+        "C. Dokter",
+        "D. Guru laki-laki"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ (مَلْعَبٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Lapangan/tempat bermain",
+        "B. Rumah",
+        "C. Sekolah",
+        "D. Pasar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ (شَارِعٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Kebun",
+        "B. Masjid",
+        "C. Jalan",
+        "D. Kelas"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ (بُسْتَانٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Sekolah",
+        "B. Taman/kebun",
+        "C. Rumah",
+        "D. Masjid"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (مِصْبَاحٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Lampu",
+        "B. Sendok",
+        "C. Pena",
+        "D. Penghapus"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (طَبِيْبٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Pedagang",
+        "B. Guru",
+        "C. Polisi",
+        "D. Dokter laki-laki"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (مِرْحَاضٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Rumah",
+        "B. Sekolah",
+        "C. Toilet",
+        "D. Lapangan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (رَبَّةُ البَيْتُ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Polisi",
+        "B. Ibu Rumah tangga",
+        "C. Dokter perempuan",
+        "D. Guru"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (تَاجِرَةٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Pedagang perempuan",
+        "B. IRT",
+        "C. Guru",
+        "D. Pegawai"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (مُوَظَّفٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Chef",
+        "B. Guru perempuan",
+        "C. Karyawan/pegawai",
+        "D. Polisi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (قَرْيَةٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Kantor",
+        "B. Rumah",
+        "C. Lapangan",
+        "D. Desa"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (مُدَرِّسَةٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Dokter",
+        "B. Pegawai",
+        "C. Guru perempuan",
+        "D. Pengawal"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (الأُسْرَةٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Paman",
+        "B. Keluarga",
+        "C. Bibi",
+        "D. Kakek"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (طَبِيْبَةٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Pedagang",
+        "B. Guru",
+        "C. Polisi",
+        "D. Dokter perempuan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (هَاتِفٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Tas",
+        "B. Sepatu",
+        "C. HP",
+        "D. Buku"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (مُنَاظِرٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Kantor",
+        "B. Udara",
+        "C. Lapangan",
+        "D. Pemandangan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (فَلَّاحٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Petani",
+        "B. Guru",
+        "C. Polisi",
+        "D. Dokter laki-laki"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (عُنْوَانٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Kantor",
+        "B. Alamat",
+        "C. Lapangan",
+        "D. Pemandangan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>مَا مَعْنٰى كَلِمَةِ (مَكْتَبٌ)؟</b>",
+      "pilihan_jawaban": [
+        "A. Tas",
+        "B. Sepatu",
+        "C. Meja",
+        "D. Buku"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
