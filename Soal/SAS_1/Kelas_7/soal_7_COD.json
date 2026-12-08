@@ -8,6 +8,7 @@
   "bank_soal": [
     {
       "id_soal": 1,
+       "gambar": "Images/SAS_1/images_COD_7/1.jpg",
       "teks_pertanyaan": "Perhatikan tabel berikut.<br>[Gambar Tabel Data dan Informasi]<br><b>Berdasarkan tabel di atas, pernyataan yang tepat adalah…</b>",
       "pilihan_jawaban": [
         "A. Data adalah hasil pengolahan informasi untuk mengambil keputusan.",
@@ -283,6 +284,7 @@
     },
     {
       "id_soal": 26,
+      "gambar": "Images/SAS_1/images_COD_7/29.jpg",
       "teks_pertanyaan": "Perhatikan pengertian masing-masing bentuk cerita digital berikut.<br>[Gambar Tabel Bentuk Cerita Digital]<br><b>Berdasarkan pengertian bentuk cerita digital di atas, pengertian yang benar ditunjukkan oleh nomor</b>",
       "pilihan_jawaban": [
         "A. (1) dan (2)",
@@ -305,6 +307,7 @@
     },
     {
       "id_soal": 28,
+      "gambar": "Images/SAS_1/images_COD_7/28.jpg",
       "teks_pertanyaan": "Perhatikan prinsip dasar tata letak berikut!<br>[Gambar Tabel Prinsip Dasar Tata Letak]<br><b>Berdasarkan prinsip dasar tata letak di atas, hubungan prinsip dasar dan pengertian yang sesuai adalah.</b>",
       "pilihan_jawaban": [
         "A. 1-b, 2-d, 3-c, 4-a",
