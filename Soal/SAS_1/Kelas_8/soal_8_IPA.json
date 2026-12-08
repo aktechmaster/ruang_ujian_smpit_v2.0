@@ -1,1 +1,454 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "IPA",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>Urutan tingkatan organisasi kehidupan dari yang paling sederhana hingga yang paling kompleks adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Organisme → Sistem Organ → Organ → Jaringan → Sel",
+        "B. Sel → Organ → Jaringan → Sistem Organ → Organisme",
+        "C. Jaringan → Sel → Organ → Sistem Organ → Organisme",
+        "D. Sel → Jaringan → Organ → Sistem Organ → Organisme"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Perhatikan organel-organel sel berikut:<br><br>1. Kloroplas<br>2. Lisosom<br>3. Dinding sel<br>4. Mitokondria<br>5. Sentriol<br><br><b>Organel yang hanya ditemukan pada sel tumbuhan ditunjukkan oleh nomor...</b>",
+      "pilihan_jawaban": [
+        "A. 1 dan 2",
+        "B. 1 dan 3",
+        "C. 2 dan 5",
+        "D. 3 dan 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>Kumpulan dari beberapa jaringan yang berbeda dan bekerja sama untuk melakukan fungsi tertentu dalam tubuh organisme disebut...</b>",
+      "pilihan_jawaban": [
+        "A. Sel",
+        "B. Organ",
+        "C. Sistem organ",
+        "D. Organisme"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>wortel, kunyit,dan daun suji adalah contoh zat aditif alami yang berfungsi sebagai ...</b>",
+      "pilihan_jawaban": [
+        "A. pemanis",
+        "B. pengawet",
+        "C. pewarna",
+        "D. Penambah aroma"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>Bahan pewarna yang disarankan untuk dipakai dalam produk makanan dan minuman adalah....</b>",
+      "pilihan_jawaban": [
+        "A. pewarna alami karena lebih mudah diperoleh dari pewarna buatan",
+        "B. pewarna buatan karena pewarna buatan lebih mudah dibeli di took",
+        "C. pewarna alami karena tidak memiliki efek samping dalam penggunaan dengan skala besar",
+        "D. pewarna buatan karena tidak akan menimbulkan penyakit apapun meski dipakai dalam jumlah banyak"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>suatu zat yang ditambahkan kedalam makanan untuk keperluan tertentu disebut zat...</b>",
+      "pilihan_jawaban": [
+        "A. adisi",
+        "B. adiktif",
+        "C. aditif",
+        "D. Sintetis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>Urutan organ saluran pencernaan makanan pada manusia yang benar adalah....</b>",
+      "pilihan_jawaban": [
+        "A. Mulut – kerongkongan – lambung – usus besar – usus halus – anus",
+        "B. Mulut – kerongkongan – lambung – usus halus – usus besar – anus",
+        "C. Mulut – tenggorokan – lambung – usus halus – usus besar – anus",
+        "D. Mulut – tenggorokan – lambung - usus besar – usus halus – anus"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>Enzim yang terdapat di bagian mulut adalah….</b>",
+      "pilihan_jawaban": [
+        "A. Enzim Amilase",
+        "B. Getah empedu",
+        "C. Asam Klorida (HCL)",
+        "D. Enzim Tripsin"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>Kelompok vitamin yang dapat larut dalam LEMAK adalah...</b>",
+      "pilihan_jawaban": [
+        "A. A,B,C,D",
+        "B. B,C",
+        "C. A,K",
+        "D. A,D,E,K"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>gerak yang dilakukan kerongkongan sehingga makanan masuk kedalam lambung disebut gerak...</b>",
+      "pilihan_jawaban": [
+        "A. brown",
+        "B. melebar dan mengecil",
+        "C. peristaltik",
+        "D. membuka dan menutup"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>Pembuluh darah yang mengalirkan darah keluar dari jantung disebut…</b>",
+      "pilihan_jawaban": [
+        "A. Vena",
+        "B. Arteri",
+        "C. Aorta",
+        "D. Kapiler"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>Leukosit yang menghasilkan antibodi untuk membunuh kuman-kuman yang masuk Bersama makanan adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Limfosit",
+        "B. Monosit",
+        "C. Eosinophil",
+        "D. Basofil"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>Kelainan pada darah, yang disebabkan produksi leukosit terlalu banyakatau tidak normal disebut…</b>",
+      "pilihan_jawaban": [
+        "A. Anemia",
+        "B. Hemofilia",
+        "C. Leukimia",
+        "D. Polisitemia"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>Golongan darah yang dapat mendonorkan darahnya ke resipien yang bergolongan darah AB adalah golongan darah….</b>",
+      "pilihan_jawaban": [
+        "A. A saja",
+        "B. A,B,AB,dan O",
+        "C. A,B, dan AB",
+        "D. AB dan O"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>Organ berikut yang berperan dalam system pertahanan tubuh saat kuman masuk dan terletak dibelakang lambung adalah…</b>",
+      "pilihan_jawaban": [
+        "A. Limpa",
+        "B. tonsil",
+        "C. Pankereas",
+        "D. limfa"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>Urutan aliran darah pada sistem peredaran darah kecil yang benar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Bilik kiri → seluruh tubuh → serambi kanan",
+        "B. Bilik kanan → paru-paru → serambi kiri",
+        "C. Bilik kanan → seluruh tubuh → serambi kiri",
+        "D. Bilik kiri → paru-paru → serambi kanan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>Urutan jalannya darah pada sistem peredaran darah besar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Jantung (bilik kiri) → arteri → seluruh tubuh → vena → jantung (serambi kanan)",
+        "B. Jantung (bilik kanan) → arteri → paru-paru → vena → jantung (serambi kiri)",
+        "C. Jantung (serambi kiri) → arteri → seluruh tubuh → vena → jantung (bilik kanan)",
+        "D. Jantung (bilik kiri) → vena → seluruh tubuh → arteri → jantung (serambi kanan)"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>Ruang jantung yang berfungsi menerima darah kotor (kaya karbon dioksida) dari seluruh tubuh setelah menyelesaikan siklus peredaran darah besar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Serambi kanan",
+        "B. Serambi kiri",
+        "C. Bilik kanan",
+        "D. Bilik kiri"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>Ketika jari tangan teriris pisau, darah akan segera berhenti mengalir setelah beberapa saat. Komponen darah yang berperan langsung dalam proses penutupan luka tersebut adalah ...</b>",
+      "pilihan_jawaban": [
+        "A. Serum darah",
+        "B. Sel darah putih (leukosit)",
+        "C. Sel darah merah (eritrosit)",
+        "D. Keping darah (trombosit)"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>Bagian darah yang berbentuk cair dan berfungsi mengangkut sari-sari makanan, hormon, serta zat sisa metabolisme ke seluruh tubuh adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Eritrosit",
+        "B. Leukosit",
+        "C. Trombosit",
+        "D. Plasma darah"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>Terjadinya inspirasi pada proses pernapasan manusia adalah karena ....</b>",
+      "pilihan_jawaban": [
+        "A. Diafragma berelaksasi,tulang rusuk berkontraksi dan rongga dada membesar.",
+        "B. Diafragma dan tulang rusuk berelaksasi, rongga dada mengecil",
+        "C. Diafragma dan tulang rusuk berelaksasi, rongga dada membesar",
+        "D. Diafragma dan tulang rusuk berkontraksi, rongga dada membesar"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>Fungsi selaput lendir hidung adalah untuk...</b>",
+      "pilihan_jawaban": [
+        "A. Menyesuaikan kelembapan udara",
+        "B. Menetralkan racun yang masuk",
+        "C. Membunuh kuman yang terbawa",
+        "D. Memilih gas-gas yang masuk"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>Tempat pertukaran udara O<sub>2</sub> dan CO<sub>2</sub> terdapat pada...</b>",
+      "pilihan_jawaban": [
+        "A. Rongga Hidung",
+        "B. Trakea",
+        "C. Alveolus",
+        "D. Epiglotis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>Gangguan pada paru-paru yang disebabkan oleh bakteri <i>Bacillus tuberculosis</i> disebut penyakit...</b>",
+      "pilihan_jawaban": [
+        "A. TBC",
+        "B. Asma",
+        "C. Bronkitis",
+        "D. Kanker Paru-paru"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>Urutan organ pernapasan manusia yang benar adalah ....</b>",
+      "pilihan_jawaban": [
+        "A. Hidung – tenggorokan – bronkus – trakea – paru-paru",
+        "B. Hidung – faring – laring – trakea – bronkus – bronkiolus – alveolus",
+        "C. Hidung – bronkus – faring – paru-paru – alveolus",
+        "D. Hidung – laring – bronkiolus – trakea – alveolus"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>Zat sisa metabolisme berupa cairan empedu dikeluarkan melalui....</b>",
+      "pilihan_jawaban": [
+        "A. Kulit",
+        "B. Paru-paru",
+        "C. Ginjal",
+        "D. Hati"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>Hati manusia terletak di dalam...</b>",
+      "pilihan_jawaban": [
+        "A. Rongga perut disebelah kiri,dibawah lambung",
+        "B. Rongga perut sebelah kanan, dibawah diafragma",
+        "C. Rongga perut sebelah kiri, dibawah diafragma",
+        "D. Rongga perut sebelah kanan, dikiri lambung"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>Bagaimanakah warna urine yang menandakan sakit kuning akibat hepatitis, khususnya jika tinja tampak sangat pucat serta kulit dan putih mata terlihat kuning...</b>",
+      "pilihan_jawaban": [
+        "A. Coklat gelap",
+        "B. Hijau",
+        "C. Merah jambu",
+        "D. Kuning gelap"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Ginjal berperan dalam proses penyaringan darah sampai terbentuknya urin,<br><br><b>Dimanakah tempat proses penyaringan darah pada tahap penyaringan (filtrasi)…</b>",
+      "pilihan_jawaban": [
+        "A. Glomerulus",
+        "B. Tubulus kontortus proksimal",
+        "C. Tubulus kontortus distal",
+        "D. Lekung henle"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>Glomerulus terdapat pada bagian yang ditunjukan oleh nomor...</b>",
+      "gambar": "Images/SAS_1/images_IPA_8/30.jpg",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>Tubulus kontortus distal terdapat pada bagian yang ditunjukan oleh nomor...</b>",
+      "gambar": "Images/SAS_1/images_IPA_8/30.jpg",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 5",
+        "C. 9",
+        "D. 2"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>Lengkung henle terdapat pada bagian yang ditunjukan oleh nomor…</b>",
+      "gambar": "Images/SAS_1/images_IPA_8/30.jpg",
+      "pilihan_jawaban": [
+        "A. 5",
+        "B. 7",
+        "C. 6",
+        "D. 8"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>Kapsul bowman terdapat pada bagian yang ditunjukan oleh nomor…</b>",
+      "gambar": "Images/SAS_1/images_IPA_8/30.jpg",
+      "pilihan_jawaban": [
+        "A. 1",
+        "B. 3",
+        "C. 2",
+        "D. 4"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>Kelenjar keringat berfungsi untuk mengeksresikan ...</b>",
+      "pilihan_jawaban": [
+        "A. O<sub>2, </sub>CO<sub>2,</sub>dan H<sub>2</sub>O",
+        "B. Urea, empedu, dan air",
+        "C. Empedu,asam amino, dan glukosa",
+        "D. Air, larutan garam, dan urea"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>Urin yang dikeluarkan oleh ginjal menuju kandung kemih mengandung...</b>",
+      "pilihan_jawaban": [
+        "A. Air,glukosa, asam amino dan garam mineral",
+        "B. Air , garam, glukosa, dan pigmen empedu",
+        "C. Air, urea,glukosa,dan garam mineral",
+        "D. Air,urea, asam urat, dan amonia"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>Faktor yang tidak mempegaruhi pengeluaran keringat adalah...</b>",
+      "pilihan_jawaban": [
+        "A. Cuaca",
+        "B. Aktifitas tubuh",
+        "C. Makanan",
+        "D. Bentuk tubuh"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>Kegagalan ginjal menghasilkan urine.disebut...</b>",
+      "pilihan_jawaban": [
+        "A. Anuria",
+        "B. sistitis",
+        "C. Gagal ginjal",
+        "D. Nefrosis"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>Seseorang mengalami penyempitan saluran pernapasan akibat reaksi alergi terhadap debu atau udara dingin sehingga menimbulkan bunyi mengi dan sesak napas. Gangguan ini disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Asma",
+        "B. Pneumonia",
+        "C. Tuberkulosis (TBC)",
+        "D. Emfisema"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>Pada mekanisme pernapasan perut, proses ekspirasi terjadi apabila ....</b>",
+      "pilihan_jawaban": [
+        "A. Otot diafragma berkontraksi sehingga posisi diafragma mendatar",
+        "B. Otot diafragma berelaksasi sehingga posisi diafragma melengkung ke atas",
+        "C. Otot antartulang rusuk berkontraksi sehingga rongga dada membesar",
+        "D. Tekanan udara di dalam rongga dada lebih kecil daripada udara luar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>Katup yang berfungsi menutup saluran tenggorokan saat menelan makanan agar tidak tersedak disebut ....</b>",
+      "pilihan_jawaban": [
+        "A. Bronkiolus",
+        "B. Alveolus",
+        "C. Epiglotis",
+        "D. Pleura"
+      ],
+      "kunci_jawaban": "C"
+    }
+  ]
+}
