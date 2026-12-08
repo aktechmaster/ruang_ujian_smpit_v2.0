@@ -1,1 +1,452 @@
-
+{
+  "metadata": {
+    "mata_pelajaran": "Bahasa Arab",
+    "jenis_ujian": "SAS_1",
+    "kelas": 8,
+    "tahun_ajaran": "2026/2027",
+    "jumlah_soal": 40,
+    "durasi_menit": 90
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "<b>يَا أَخِي! هَلْ .... الْوَاجِبَ الْمَنْزِلِيَّ؟</b>",
+      "pilihan_jawaban": [
+        "A. كَتَبْتَ",
+        "B. كَتَبَ",
+        "C. كَتَبَتْ",
+        "D. كَتَبْتُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "<b>يَا أُخْتِي! هَلْ .... الْقَلَمَ مِنَ الْحَقِيبَةِ؟</b>",
+      "pilihan_jawaban": [
+        "A. أَخَذْتَ",
+        "B. أَخَذَتْ",
+        "C. أَخَذْتِ",
+        "D. أَخَذْتُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "<b>نَحْنُ .... اللهَ وَحْدَهُ لَا شَرِيكَ لَهُ</b>",
+      "pilihan_jawaban": [
+        "A. نَعْبُدُ",
+        "B. أَعْبُدُ",
+        "C. يَعْبُدُ",
+        "D. تَعْبُدُونَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "<b>أَنَا .... اسْمَ أُسْتَاذِي الْقَدِيمِ أَمْسِ</b>",
+      "pilihan_jawaban": [
+        "A. أَذْكُرُ",
+        "B. ذَكَرْنَا",
+        "C. ذَكَرْتَ",
+        "D. ذَكَرْتُ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "<b>أَنْتِ .... الْمَجَلَّةَ فِي الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ</b>",
+      "pilihan_jawaban": [
+        "A. يَقْرَأُ",
+        "B. تَقْرَئِينَ",
+        "C. قَرَأْتِ",
+        "D. تَقْرَأُ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "<b>يَا سَلْمَى! أَيْنَ .... الْمِظَلَّةَ أَمْسِ؟</b>",
+      "pilihan_jawaban": [
+        "A. وَضَعْتَ",
+        "B. وَضَعَتْ",
+        "C. وَضَعْتِ",
+        "D. تَضَعِينَ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "<b>أَنَا .... عَلَى الْكُرْسِيِّ فِي الْفَصْلِ أَمْسِ</b>",
+      "pilihan_jawaban": [
+        "A. جَلَسْتَ",
+        "B. جَلَسَ",
+        "C. جَلَسْتُ",
+        "D. أَجْلِسُ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "<b>يَا عُمَرُ! هَلْ .... الْمَكْتَبَةَ الْآنَ؟</b>",
+      "pilihan_jawaban": [
+        "A. تَدْخُلِينَ",
+        "B. تَدْخُلُ",
+        "C. دَخَلْتَ",
+        "D. يَدْخُلُ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "<b>مُحَمَّدٌ .... إِلَى الْمَدْرَسَةِ مُبَكِّرًا أَمْسِ</b>",
+      "pilihan_jawaban": [
+        "A. ذَهَبَ",
+        "B. يَذْهَبُ",
+        "C. ذَهَبْتُ",
+        "D. ذَهَبْتَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "<b>أَنَا .... نَافِذَةَ الْغُرْفَةِ كُلَّ صَبَاحٍ</b>",
+      "pilihan_jawaban": [
+        "A. فَتَحْتُ",
+        "B. تَفْتَحُ",
+        "C. أَفْتَحُ",
+        "D. نَفْتَحُ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "<b>يَا فَاطِمَةُ! مَاذَا .... فِي الْمَكْتَبَةِ الْآنَ؟</b>",
+      "pilihan_jawaban": [
+        "A. يَقْرَأُ",
+        "B. تَقْرَئِينَ",
+        "C. تَقْرَأُ",
+        "D. قَرَأْتِ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "<b>نَحْنُ .... الْكُتُبَ الدِّرَاسِيَّةَ مِنَ الرَّفِّ أَمْسِ</b>",
+      "pilihan_jawaban": [
+        "A. أَخَذَتْ",
+        "B. أَخَذْنَا",
+        "C. أَخَذَ",
+        "D. نَأْخُذُ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "<b>الْأُسْتَاذُ .... الْحَقِيبَةَ عَلَى الْمَكْتَبِ الْآنَ</b>",
+      "pilihan_jawaban": [
+        "A. تَضَعُ",
+        "B. أَضَعُ",
+        "C. وَضَعَ",
+        "D. يَضَعُ"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "<b>يَا زَيْنَبُ! مَتَى .... الْمَسْجِدَ أَمْسِ؟</b>",
+      "pilihan_jawaban": [
+        "A. دَخَلَ",
+        "B. دَخَلْتِ",
+        "C. تَدْخُلِينَ",
+        "D. دَخَلْتَ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "<b>أَنَا .... إِلَى السُّوقِ مَعَ أُمِّي غَدًا</b>",
+      "pilihan_jawaban": [
+        "A. يَذْهَبُ",
+        "B. ذَهَبْتُ",
+        "C. أَذْهَبُ",
+        "D. نَذْهَبُ"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "<b>يَا لَيْلَى! هَلْ .... الصَّفْحَةَ السَّابِعَةَ الْآنَ؟</b>",
+      "pilihan_jawaban": [
+        "A. تَفْتَحِينَ",
+        "B. تَفْتَحُ",
+        "C. يَفْتَحُ",
+        "D. فَتَحْتِ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "<b>أَنَا .... قِصَّةً مُفِيدَةً فِي الْمَكْتَبَةِ أَمْسِ</b>",
+      "pilihan_jawaban": [
+        "A. قَرَأْتُ",
+        "B. قَرَأَتْ",
+        "C. أَقْرَأُ",
+        "D. قَرَأَ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "<b>يَا أُمِّي! مَتَى .... إِلَى السُّوقِ الْآنَ؟</b>",
+      "pilihan_jawaban": [
+        "A. تَخْرُجُ",
+        "B. تَخْرُجِينَ",
+        "C. يَخْرُجُ",
+        "D. خَرَجْتِ"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "<b>يَا صَدِيقِي! مَاذَا .... هُنَا الْآنَ؟</b>",
+      "pilihan_jawaban": [
+        "A. تَنْتَظِرُ",
+        "B. تَنْتَظِرِينَ",
+        "C. اِنْتَظَرْتَ",
+        "D. يَنْتَظِرُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "<b>أَنَا .... إِلَى بَيْتِ جَدِّي فِي الْقَرْيَةِ أَمْسِ</b>",
+      "pilihan_jawaban": [
+        "A. ذَهَبْتُ",
+        "B. ذَهَبَ",
+        "C. ذَهَبَتْ",
+        "D. أَذْهَبُ"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «الْمُوَظَّفُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Petani",
+        "B. Pedagang",
+        "C. Insinyur",
+        "D. Pegawai"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «الْفَلَّاحُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Pekerja pabrik",
+        "B. Petani",
+        "C. Nelayan",
+        "D. Tukang kayu"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «الصَّيَّادُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Dokter",
+        "B. Peneliti",
+        "C. Nelayan",
+        "D. Polisi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «التَّاجِرُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Tukang kayu",
+        "B. Pegawai",
+        "C. Buruh pabrik",
+        "D. Pedagang"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «النَّجَّارُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Petani",
+        "B. Peneliti",
+        "C. Tukang kayu",
+        "D. Insinyur"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «الْبَاحِثُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Pegawai kantor",
+        "B. Peneliti",
+        "C. Tukang kayu",
+        "D. Pedagang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "<b>مَا مَعْنَى عِبَارَةِ «سَاعَةُ الْعَمَلِ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Waktu istirahat",
+        "B. Upah kerja",
+        "C. Hari libur",
+        "D. Jam kerja"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «الْحَرْثِ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Proyek",
+        "B. Toko",
+        "C. Sawah",
+        "D. Jalan raya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "<b>مَا مَعْنَى الْفِعْلِ «يَحْرُثُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Menjual",
+        "B. Membangun",
+        "C. Membajak",
+        "D. Memeriksa"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «سَفِينَةٌ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Kapal laut",
+        "B. Perabotan",
+        "C. Sepeda",
+        "D. Jembatan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «شَبَكَةٌ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Jaring",
+        "B. Senapan",
+        "C. Pistol",
+        "D. Gergaji"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "<b>مَا مَعْنَى الْفِعْلِ «يَصِيدُ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Membantu",
+        "B. Membuat",
+        "C. Menangkap",
+        "D. Menjaga"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «السُّوقِ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Pasar",
+        "B. Pabrik",
+        "C. Kantor",
+        "D. Kantor polisi"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "<b>مَا مَعْنَى الْفِعْلِ «يَشْتَرِي»؟</b>",
+      "pilihan_jawaban": [
+        "A. Membajak",
+        "B. Menjual",
+        "C. Menanam",
+        "D. Membeli"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "<b>مَا مَعْنَى كَلِمَةِ «مِنْشَارٌ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Cangkul",
+        "B. Palu",
+        "C. Pistol",
+        "D. Gergaji"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "<b>يَا أَحْمَدُ، ... عَلَى الْكُرْسِيِّ!</b> <span style=\"color:blue\">أَنْتَ</span>",
+      "pilihan_jawaban": [
+        "A. يَجْلِسُ",
+        "B. اِجْلِسِي",
+        "C. اِجْلِسْ",
+        "D. اِجْلِسُوا"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "<b>يَا زَيْنَبُ، ... إِلَى الْمَدْرَسَةِ مُبَكِّرًا!</b> <span style=\"color:blue\">أَنْتِ</span>",
+      "pilihan_jawaban": [
+        "A. ذَهَبَتْ",
+        "B. اِذْهَبِي",
+        "C. اِذْهَبْ",
+        "D. اِذْهَبُوا"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "<b>يَا تَلَامِيذُ، ... الْكِتَابَ صَفْحَةَ الْعَاشِرَةِ!</b> <span style=\"color:blue\">أَنْتُمْ</span>",
+      "pilihan_jawaban": [
+        "A. اِفْتَحْ",
+        "B. اِفْتَحِي",
+        "C. فَتَحُوا",
+        "D. اِفْتَحُوا"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "<b>يَا يُوسُفُ، ... الْكِتَابَ فِي الْحَقِيبَةِ!</b> <span style=\"color:blue\">أَنْتَ</span>",
+      "pilihan_jawaban": [
+        "A. ضَعُوا",
+        "B. ضَعْ",
+        "C. يَضَعُ",
+        "D. ضَعِي"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "<b>مَا مَعْنَى أَدَاةِ الِاسْتِفْهَامِ «هَلْ»؟</b>",
+      "pilihan_jawaban": [
+        "A. Mengapa",
+        "B. Apakah",
+        "C. Berapa",
+        "D. Di mana"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
