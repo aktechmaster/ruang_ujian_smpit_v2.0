@@ -96,7 +96,8 @@
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "[Gambar Arah Mata Angin: 1 = Atas, 2 = Kanan, 3 = Bawah, 4 = Kiri]\nAngka nomer 1 menunjukkan arah….",
+      "gambar": "Images/SAS_1/images_ARAB_9/9-10.png",
+      "teks_pertanyaan": "Angka nomer 1 menunjukkan arah….",
       "pilihan_jawaban": [
         "a. جَنُوبٌ",
         "b. غَرْبٌ",
@@ -107,7 +108,8 @@
     },
     {
       "id_soal": 10,
-      "teks_pertanyaan": "[Gambar Arah Mata Angin: 1 = Atas, 2 = Kanan, 3 = Bawah, 4 = Kiri]\nAngka nomer 3 menunjukkan arah……",
+      "gambar": "Images/SAS_1/images_ARAB_9/9-10.png",
+      "teks_pertanyaan": "Angka nomer 3 menunjukkan arah……",
       "pilihan_jawaban": [
         "a. جَنُوبٌ",
         "b. غَرْبٌ",
@@ -140,7 +142,8 @@
     },
     {
       "id_soal": 13,
-      "teks_pertanyaan": "<span dir=\"ltr\">[Gambar Denah Arah Mata Angin: Tengah = <bdi>مَدْرَسَةٌ</bdi>, Atas = <bdi>مَلْعَبٌ</bdi>, Bawah = <bdi>مَطَارٌ</bdi>, Kanan = <bdi>مُسْتَشْفَى</bdi>, Kiri = <bdi>مَسْجِدٌ</bdi>]</span>\n<bdi>المَطَارُ ............... المَدْرسةَ</bdi>",
+      "gambar": "Images/SAS_1/images_ARAB_9/13-15.jpg",
+      "teks_pertanyaan": "<bdi>المَطَارُ ............... المَدْرسةَ</bdi>",
       "pilihan_jawaban": [
         "a. جَنُوْبٌ",
         "b. شَرْقٌ",
@@ -151,7 +154,8 @@
     },
     {
       "id_soal": 14,
-      "teks_pertanyaan": "<span dir=\"ltr\">[Gambar Denah Arah Mata Angin: Tengah = <bdi>مَدْرَسَةٌ</bdi>, Atas = <bdi>مَلْعَبٌ</bdi>, Bawah = <bdi>مَطَارٌ</bdi>, Kanan = <bdi>مُسْتَشْفَى</bdi>, Kiri = <bdi>مَسْجِدٌ</bdi>]</span>\n<bdi>المَدْرَسَةُ .......... الَمَسْجِدُ</bdi>",
+      "gambar": "Images/SAS_1/images_ARAB_9/13-15.jpg",
+      "teks_pertanyaan": "<bdi>المَدْرَسَةُ .......... الَمَسْجِدُ</bdi>",
       "pilihan_jawaban": [
         "a. جَنُوْبٌ",
         "b. شَرْقٌ",
@@ -162,7 +166,8 @@
     },
     {
       "id_soal": 15,
-      "teks_pertanyaan": "<span dir=\"ltr\">[Gambar Denah Arah Mata Angin: Tengah = <bdi>مَدْرَسَةٌ</bdi>, Atas = <bdi>مَلْعَبٌ</bdi>, Bawah = <bdi>مَطَارٌ</bdi>, Kanan = <bdi>مُسْتَشْفَى</bdi>, Kiri = <bdi>مَسْجِدٌ</bdi>]</span>\n<bdi>المَسْجِدُ .......... المَدْرَسَةُ</bdi>",
+      "gambar": "Images/SAS_1/images_ARAB_9/13-15.jpg",
+      "teks_pertanyaan": "<bdi>المَسْجِدُ .......... المَدْرَسَةُ</bdi>",
       "pilihan_jawaban": [
         "a. جَنُوْبٌ",
         "b. شَرْقٌ",
