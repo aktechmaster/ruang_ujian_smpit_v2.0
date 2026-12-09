@@ -193,6 +193,7 @@
     },
     {
       "id_soal": 17,
+      "gambar": "Images/PAS_1/images_MTK_8/17.png",
       "teks_pertanyaan": "<b>Diagram panah diatas, yang merupakan pemetaan adalah...</b>",
       "pilihan_jawaban": [
         "A. (i) dan (ii)",
