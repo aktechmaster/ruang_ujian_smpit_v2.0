@@ -181,7 +181,7 @@
     },
     {
       "id_soal": 16,
-      "gambar": "Images/PAS_1/images_MTK_8/16.jpeg",
+      "gambar": "Images/PAS_1/images_MTK_8/16.png",
       "teks_pertanyaan": "<b>Himpunan pasangan berurutan sesuai diagram di bawah adalah ...</b>",
       "pilihan_jawaban": [
         "A. {(2,2), (4,2), (9,3), (15,3), (15,5)}",
@@ -238,7 +238,7 @@
     },
     {
       "id_soal": 21,
-      "gambar": "Images/PAS_1/images_MTK_8/21.jpeg",
+      "gambar": "Images/PAS_1/images_MTK_8/21.png",
       "teks_pertanyaan": "<b>Pilihlah relasi yang merupakan fungsi dari A = {1, 2, 3} dan B = {a, b, c, d}, jika:</b>",
       "pilihan_jawaban": [
         "A. a dan d",
@@ -283,7 +283,7 @@
     },
     {
       "id_soal": 25,
-      "gambar": "Images/PAS_1/images_MTK_8/25.jpeg",
+      "gambar": "Images/PAS_1/images_MTK_8/25.png",
       "teks_pertanyaan": "Perhatikan diagram panah berikut!<br><br><b>Yang merupakan korespondensi satu-satu = ..</b>",
       "pilihan_jawaban": [
         "A. (i) dan (ii)",
