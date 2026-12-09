@@ -2,7 +2,7 @@
 {
   "metadata": {
     "mata_pelajaran": "Matematika",
-    "jenis_ujian": "PAS_1",
+    "jenis_ujian": "SAS_1",
     "kelas": 8,
     "tahun_ajaran": "2026/2027",
     "jumlah_soal": 40,
@@ -11,13 +11,13 @@
   "bank_soal": [
     {
       "id_soal": 1,
-      "gambar": "Images/PAS_1/images_MTK_8/1.png",
+      "gambar": "Images/SAS_1/images_MTK_8/1.png",
       "teks_pertanyaan": "<b>Gambar berikut membentuk susunan pola …</b>",
       "pilihan_jawaban": [
         "A. Persegi",
         "B. Persegi panjang",
         "C. Segitiga",
-        "D. Pascal"
+        "D. SAScal"
       ],
       "kunci_jawaban": "B"
     },
@@ -133,7 +133,7 @@
     },
     {
       "id_soal": 12,
-      "gambar": "Images/PAS_1/images_MTK_8/12.png",
+      "gambar": "Images/SAS_1/images_MTK_8/12.png",
       "teks_pertanyaan": "Perhatikan gambar berikut!<br><br><b>Koordinat titik F, yaitu...</b>",
       "pilihan_jawaban": [
         "A. (-2,1)",
@@ -145,7 +145,7 @@
     },
     {
       "id_soal": 13,
-      "gambar": "Images/PAS_1/images_MTK_8/13.png",
+      "gambar": "Images/SAS_1/images_MTK_8/13.png",
       "teks_pertanyaan": "Perhatikan gambar berikut!<br><br><b>Koordinat titik G, yaitu...</b>",
       "pilihan_jawaban": [
         "A. (-3,-3)",
@@ -157,7 +157,7 @@
     },
     {
       "id_soal": 14,
-      "gambar": "Images/PAS_1/images_MTK_8/14.png",
+      "gambar": "Images/SAS_1/images_MTK_8/14.png",
       "teks_pertanyaan": "Perhatikan gambar berikut!<br><br><b>Jarak titik E terhadap sumbu X, yaitu..</b>",
       "pilihan_jawaban": [
         "A. 1 satuan",
@@ -169,7 +169,7 @@
     },
     {
       "id_soal": 15,
-      "gambar": "Images/PAS_1/images_MTK_8/15.png",
+      "gambar": "Images/SAS_1/images_MTK_8/15.png",
       "teks_pertanyaan": "<b>Diagram panah pada gambar di atas menunjukkan hubungan atau relasi ....</b>",
       "pilihan_jawaban": [
         "A. Lebih dari",
@@ -181,8 +181,8 @@
     },
     {
       "id_soal": 16,
-      "gambar": "Images/PAS_1/images_MTK_8/16.png",
-      "teks_pertanyaan": "<b>Himpunan pasangan berurutan sesuai diagram di bawah adalah ...</b>",
+      "gambar": "Images/SAS_1/images_MTK_8/16.png",
+      "teks_pertanyaan": "<b>Himpunan SASangan berurutan sesuai diagram di bawah adalah ...</b>",
       "pilihan_jawaban": [
         "A. {(2,2), (4,2), (9,3), (15,3), (15,5)}",
         "B. {(2,2), (4,2), (9,3), (15,3)}",
@@ -193,7 +193,7 @@
     },
     {
       "id_soal": 17,
-      "gambar": "Images/PAS_1/images_MTK_8/17.png",
+      "gambar": "Images/SAS_1/images_MTK_8/17.png",
       "teks_pertanyaan": "<b>Diagram panah diatas, yang merupakan pemetaan adalah...</b>",
       "pilihan_jawaban": [
         "A. (i) dan (ii)",
@@ -205,7 +205,7 @@
     },
     {
       "id_soal": 18,
-      "gambar": "Images/PAS_1/images_MTK_8/18.png",
+      "gambar": "Images/SAS_1/images_MTK_8/18.png",
       "teks_pertanyaan": "<b>Pada pemetaan di bawah, yang merupakan daerah hasil (range) adalah....</b>",
       "pilihan_jawaban": [
         "A. {2, 3}",
@@ -239,7 +239,7 @@
     },
     {
       "id_soal": 21,
-      "gambar": "Images/PAS_1/images_MTK_8/21.png",
+      "gambar": "Images/SAS_1/images_MTK_8/21.png",
       "teks_pertanyaan": "<b>Pilihlah relasi yang merupakan fungsi dari A = {1, 2, 3} dan B = {a, b, c, d}, jika:</b>",
       "pilihan_jawaban": [
         "A. a dan d",
@@ -262,7 +262,7 @@
     },
     {
       "id_soal": 23,
-      "teks_pertanyaan": "Diketahui himpunan pasangan berurutan sebagai berikut:<br><br>(i) {(a,1), (a,2), (a,3), (a,4)}<br>(ii) {(a,2), (a,2), (a,2), (a,2)}<br>(iii) {(a,1), (b,2), (c,1), (d,2)}<br>(iv) {(a,1), (b,2), (c,3), (d,4)}<br><br><b>Di antara himpunan pasangan berurutan di atas, yang merupakan korespondensi satu-satu, yaitu..</b>",
+      "teks_pertanyaan": "Diketahui himpunan SASangan berurutan sebagai berikut:<br><br>(i) {(a,1), (a,2), (a,3), (a,4)}<br>(ii) {(a,2), (a,2), (a,2), (a,2)}<br>(iii) {(a,1), (b,2), (c,1), (d,2)}<br>(iv) {(a,1), (b,2), (c,3), (d,4)}<br><br><b>Di antara himpunan SASangan berurutan di atas, yang merupakan korespondensi satu-satu, yaitu..</b>",
       "pilihan_jawaban": [
         "A. (i)",
         "B. (ii)",
@@ -284,7 +284,7 @@
     },
     {
       "id_soal": 25,
-      "gambar": "Images/PAS_1/images_MTK_8/25.png",
+      "gambar": "Images/SAS_1/images_MTK_8/25.png",
       "teks_pertanyaan": "Perhatikan diagram panah berikut!<br><br><b>Yang merupakan korespondensi satu-satu = ..</b>",
       "pilihan_jawaban": [
         "A. (i) dan (ii)",
