@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "mata_pelajaran": "PKn",
+    "jenis_ujian": "SAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Pemerintah suatu negara telah memiliki berbagai peraturan untuk mengatur kehidupan masyarakat. Namun, dalam pelaksanaannya, setiap kebijakan hanya didasarkan pada kepentingan penguasa tanpa memperhatikan dasar nilai yang menjadi pedoman negara. Jika dikaitkan dengan kedudukan Pancasila menurut Winarno (2016), kelemahan paling mendasar dari penyelenggaraan negara tersebut adalah ....",
+      "pilihan_jawaban": [
+        "a. Peraturan negara belum sepenuhnya mencerminkan kebiasaan dan nilai-nilai yang berkembang dalam masyarakat.",
+        "b. Penyelenggaraan negara kehilangan landasan yuridis-ketatanegaraan.",
+        "c. Pemerintah belum mampu membangun hubungan antarwarga negara.",
+        "d. Kebijakan negara belum mengikuti perkembangan kebudayaan."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Dalam kehidupan masyarakat, muncul pandangan bahwa nilai-nilai yang berkembang sejak dahulu tidak selalu sesuai dengan perubahan zaman. Sebagian masyarakat berpendapat bahwa cara pandang bangsa harus mengikuti perkembangan dunia, sedangkan sebagian lainnya menganggap nilai-nilai lama harus dipertahankan sepenuhnya. Jika dikaitkan dengan pemikiran Sukarno tentang Pancasila sebagai weltanschauung, penilaian yang paling tepat terhadap kedua pandangan tersebut adalah ...",
+      "pilihan_jawaban": [
+        "a. Pandangan pertama tepat karena cara pandang bangsa harus menyesuaikan perkembangan dunia agar tidak tertinggal.",
+        "b. Pandangan kedua tepat karena Pancasila merupakan nilai falsafah yang telah hidup sejak lama sehingga tidak perlu dikaji kembali.",
+        "c. Kedua pandangan kurang tepat apabila mengabaikan Pancasila sebagai landasan cara pandang bangsa terhadap Indonesia dan dunia.",
+        "d. Kedua pandangan dapat diterima karena Pancasila hanya berfungsi sebagai dasar dalam mengatur sistem ketatanegaraan dan tidak berkaitan langsung dengan kehidupan sosial, budaya, serta perilaku masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Dalam penyelenggaraan negara, terdapat anggapan bahwa Pancasila hanya berfungsi sebagai pedoman moral, sedangkan aturan yang memiliki kekuatan hukum mengikat hanyalah pasal-pasal UUD NRI Tahun 1945. Jika ditinjau dari kedudukan Pancasila dalam aspek politis-yuridis dan filosofis-sosiologis, penilaian yang paling tepat terhadap anggapan tersebut adalah……..",
+      "pilihan_jawaban": [
+        "a. Benar, karena Pancasila tidak hanya menjadi sumber nilai dalam kehidupan masyarakat, tetapi juga menjadi pedoman dalam penyelenggaraan negara dan pembentukan peraturan perundang-undangan.",
+        "b. Benar, karena kekuatan hukum Pancasila bergantung pada aturan pelaksanaannya.",
+        "c. Kurang tepat, karena Pancasila merupakan norma dasar negara dan memiliki kekuatan hukum yang sah, berlaku, serta mengikat.",
+        "d. Kurang tepat, karena Pancasila memiliki kedudukan yang sama dengan seluruh pasal UUD NRI Tahun 1945."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Dalam proses penyusunan suatu peraturan, terdapat usulan agar isi pasal-pasal UUD NRI Tahun 1945 dapat diubah tanpa mempertimbangkan nilai-nilai Pancasila, selama peraturan tersebut disepakati oleh pihak yang berwenang. Jika dianalisis berdasarkan hubungan formal Pancasila dengan UUD NRI Tahun 1945, kelemahan utama usulan tersebut adalah ...",
+      "pilihan_jawaban": [
+        "a. Mengabaikan kedudukan Pancasila sebagai pokok kaidah negara yang fundamental dan dasar bagi penyusunan pasal-pasal UUD NRI Tahun 1945.",
+        "b. Mengabaikan kedudukan Pembukaan UUD NRI Tahun 1945 sebagai bagian yang tidak memiliki hubungan dengan Pancasila.",
+        "c. Menyamakan kedudukan Pancasila dengan pasal-pasal UUD NRI Tahun 1945 sebagai tertib hukum yang setara.",
+        "d. Menganggap Pancasila hanya sebagai cita-cita hukum yang tidak mempunyai kekuatan hukum mengikat."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Dalam suatu kegiatan sekolah, beberapa siswa menolak bekerja sama dengan teman yang berbeda suku. Mereka beralasan bahwa kelompok sendiri harus lebih diutamakan daripada kelompok lain. Jika dikaitkan dengan makna sila ketiga Pancasila, sikap yang seharusnya dikembangkan adalah ...",
+      "pilihan_jawaban": [
+        "a. Mempertahankan kepentingan kelompok selama tidak mengganggu kegiatan sekolah.",
+        "b. Mengutamakan persatuan serta kepentingan bersama di atas kepentingan pribadi atau golongan.",
+        "c. Mengurangi hubungan dan interaksi antarkelompok masyarakat agar perbedaan yang ada tidak berkembang menjadi perselisihan atau konflik sosial.",
+        "d. Memberikan kebebasan setiap kelompok untuk mengutamakan kepentingannya masing-masing."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Perhatikan pernyataan berikut!\n1. Bhinneka Tunggal Ika menggambarkan keberagaman bangsa Indonesia yang tetap menjadi satu kesatuan.\n2. Sila ketiga Pancasila mencerminkan makna berbeda-beda tetapi tetap satu.\n3. Persatuan Indonesia mengharuskan seluruh masyarakat memiliki karakteristik budaya yang sama.\n4. Keberagaman masyarakat dapat disatukan melalui kerja sama untuk membentuk persatuan nasional.\n\nBerdasarkan hubungan Pancasila dengan Bhinneka Tunggal Ika, pernyataan yang menunjukkan pemahaman tepat adalah ...",
+      "pilihan_jawaban": [
+        "a. 1, 2, dan 3.",
+        "b. 1 dan 3.",
+        "c. 2, 3, dan 4.",
+        "d. 1, 2, dan 4."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Dalam penyelenggaraan pemerintahan, terdapat pendapat bahwa Pancasila hanya berfungsi sebagai pedoman moral bagi masyarakat, sedangkan pengaturan rakyat, wilayah, dan pemerintah sepenuhnya menjadi urusan UUD NRI Tahun 1945. Jika dianalisis berdasarkan kedudukan Pancasila sebagai dasar negara, kelemahan pendapat tersebut adalah ...",
+      "pilihan_jawaban": [
+        "a. Menganggap Pancasila hanya mengatur perilaku masyarakat, bukan penyelenggaraan negara.",
+        "b. Mengabaikan Pancasila sebagai sumber kaidah hukum konstitusional yang mengatur seluruh unsur NKRI.",
+        "c. Menganggap UUD NRI Tahun 1945 tidak memiliki hubungan dengan penyelenggaraan pemerintahan.",
+        "d. Menempatkan Pancasila sebagai salah satu peraturan perundang-undangan yang memiliki kedudukan setara dengan undang-undang dalam sistem hukum nasional."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Suatu kelompok mengusulkan perubahan bentuk Negara Kesatuan Republik Indonesia menjadi bentuk negara lain dengan alasan bahwa perubahan tersebut merupakan hasil kesepakatan bersama. Jika ditinjau berdasarkan Pasal 1 Ayat (1) dan Pasal 37 Ayat (5) UUD NRI Tahun 1945, penilaian yang paling tepat adalah ...",
+      "pilihan_jawaban": [
+        "a. Usulan dapat diterima apabila memperoleh dukungan mayoritas rakyat Indonesia.",
+        "b. Usulan dapat dilakukan selama tidak mengubah dasar falsafah negara.",
+        "c. Usulan dapat dipertimbangkan karena bentuk negara merupakan bagian dari sistem pemerintahan.",
+        "d. Usulan bertentangan dengan ketentuan konstitusi yang menegaskan bentuk NKRI tidak dapat diubah."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Dalam kehidupan bernegara, pemerintah telah memberikan jaminan kebebasan kepada warga negara. Namun, sebagian warga menggunakan kebebasan tersebut tanpa memperhatikan kepentingan orang lain. Berdasarkan hubungan hak dan kewajiban, kesalahan utama dalam tindakan tersebut adalah ...",
+      "pilihan_jawaban": [
+        "a. Menganggap bahwa seseorang hanya berhak memperoleh haknya setelah seluruh kewajiban yang dimilikinya diselesaikan, tanpa memperhatikan bahwa hak dan kewajiban merupakan dua hal yang saling berkaitan dan harus dilaksanakan secara seimbang.",
+        "b. Menganggap kebebasan pribadi lebih tinggi daripada seluruh hak masyarakat.",
+        "c. Mengabaikan kewajiban untuk menghormati dan memberikan hak kepada orang lain.",
+        "d. Menganggap negara tidak memiliki tanggung jawab terhadap hak warga negara."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Seorang warga negara menganggap bahwa hak hidup, kemerdekaan, dan hak milik dapat dicabut oleh negara karena seluruh hak tersebut berada dalam kekuasaan pemerintah. Jika dianalisis berdasarkan pemikiran John Locke, pendapat tersebut ...",
+      "pilihan_jawaban": [
+        "a. Tepat, karena negara memiliki kekuasaan penuh atas seluruh hak warga negara.",
+        "b. Tepat, karena hak manusia baru muncul setelah terbentuknya negara.",
+        "c. Kurang tepat, karena hak dasar manusia melekat pada dirinya dan harus dijamin oleh negara.",
+        "d. Benar, karena hak milik merupakan satu-satunya hak yang dimiliki manusia sejak lahir."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Seorang siswa memiliki kemampuan untuk menerima dan memiliki sesuatu yang memang menjadi haknya. Namun, hak tersebut tidak dapat dialihkan begitu saja kepada siswa lain. Jika dikaitkan dengan pendapat para ahli tentang hak, pandangan tersebut paling sesuai dengan pemikiran ...",
+      "pilihan_jawaban": [
+        "a. John Locke.",
+        "b. Notonagoro.",
+        "c. John Salmond.",
+        "d. C.S.T. Kansil."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Seorang pekerja menuntut agar kepentingannya dipenuhi karena kepentingan tersebut telah mendapatkan perlindungan hukum. Jika tuntutan tersebut dikaitkan dengan pengertian hak menurut para ahli, pendapat yang paling sesuai adalah ...",
+      "pilihan_jawaban": [
+        "a. Hak merupakan kekuasaan untuk mengubah kewajiban melalui jalur hukum.",
+        "b. Hak merupakan kemampuan seseorang untuk menerima sesuatu yang telah ditetapkan.",
+        "c. Hak merupakan kepentingan yang dilindungi oleh hukum.",
+        "d. Hak merupakan izin atau wewenang yang diberikan oleh lingkungan masyarakat."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Dalam sebuah hubungan hukum, seseorang memiliki hak untuk menuntut pihak lain agar melakukan atau tidak melakukan suatu tindakan tertentu. Berdasarkan ciri-ciri hak menurut Satjipto Rahardjo, keadaan tersebut menunjukkan bahwa ...",
+      "pilihan_jawaban": [
+        "a. Hak hanya melekat pada pemiliknya dan tidak berhubungan dengan orang lain.",
+        "b. Hak selalu dapat dipindahkan kepada pihak lain sesuai kesepakatan.",
+        "c. Hak mewajibkan pihak lain melakukan atau tidak melakukan suatu perbuatan.",
+        "d. Hak seseorang tidak bergantung sepenuhnya pada penyelesaian kewajibannya, karena hak dan kewajiban merupakan dua hal yang saling berkaitan dan harus dilaksanakan secara seimbang dalam kehidupan bermasyarakat, berbangsa, dan bernegara."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Seorang karyawan memperoleh tunjangan pensiun karena hak tersebut telah diatur dalam undang-undang tentang tenaga kerja. Berdasarkan jenis hak, tunjangan tersebut termasuk ...",
+      "pilihan_jawaban": [
+        "a. Hak moral.",
+        "b. Hak konvensional.",
+        "c. Hak individual.",
+        "d. Hak legal."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Seorang siswa ingin menyampaikan pendapat dalam suatu diskusi. Ia berhak mengemukakan pandangannya tanpa dihalangi orang lain, tetapi tetap harus menghormati hak teman-temannya. Berdasarkan jenis hak, tindakan tersebut paling tepat menggambarkan ...",
+      "pilihan_jawaban": [
+        "a. Hak positif dan hak sosial.",
+        "b. Hak negatif dan hak individual.",
+        "c. Hak legal dan hak khusus.",
+        "d. Hak konvensional dan hak sosial."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Pemerintah menyediakan pelayanan kesehatan dan pendidikan bagi masyarakat. Kedua hal tersebut membutuhkan tindakan nyata dari negara agar hak warga negara dapat terpenuhi. Berdasarkan jenis-jenis hak, kedua hak tersebut termasuk ...",
+      "pilihan_jawaban": [
+        "a. Hak negatif dan hak individual.",
+        "b. Hak moral dan hak umum.",
+        "c. Hak positif dan hak sosial.",
+        "d. Hak konvensional dan hak khusus."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Andi meminjam sebuah buku milik Budi dengan kesepakatan akan mengembalikannya dalam waktu satu minggu. Setelah satu minggu berlalu, Budi menagih buku tersebut. Berdasarkan jenis hak, hak Budi untuk menagih buku termasuk ...",
+      "pilihan_jawaban": [
+        "a. Hak umum.",
+        "b. Hak individual.",
+        "c. Hak moral.",
+        "d. Hak khusus."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "John Locke menyatakan bahwa manusia memiliki hak-hak dasar sejak lahir. Jika pemerintah membuat kebijakan yang menghilangkan hak hidup, kemerdekaan, dan hak milik warga negara tanpa alasan yang dapat dibenarkan, kebijakan tersebut bertentangan dengan pemikiran John Locke karena ...",
+      "pilihan_jawaban": [
+        "a. Hak dasar manusia sepenuhnya ditentukan oleh kebijakan pemerintah.",
+        "b. Hak dasar manusia hanya berlaku bagi warga negara yang taat hukum.",
+        "c. Hak dasar manusia melekat pada diri manusia dan bukan sekadar pemberian pemerintah.",
+        "d. Pemerintah berhak menghapus hak manusia demi kepentingan kelompok tertentu."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Dalam sebuah kegiatan diskusi, seorang siswa diberi kebebasan menyampaikan pendapat. Namun, ia tidak boleh menghina atau menghalangi teman lain untuk menyampaikan pendapatnya. Berdasarkan pemikiran John Salmond, keadaan tersebut menunjukkan bahwa ...",
+      "pilihan_jawaban": [
+        "a. Kemerdekaan seseorang tidak memiliki batas selama dilakukan secara terbuka.",
+        "b. Kebebasan seseorang dibatasi oleh kewajiban menghormati hak orang lain.",
+        "c. Hak seseorang hanya berlaku apabila disetujui oleh seluruh peserta diskusi.",
+        "d. Setiap orang harus mengutamakan pendapat orang lain daripada pendapatnya sendiri."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Seorang pegawai memperoleh cuti tahunan karena ketentuan tersebut tercantum dalam peraturan yang berlaku. Sementara itu, seseorang menghormati orang lain karena merasa tindakan tersebut merupakan hal yang patut dilakukan secara moral. Perbedaan kedua hak tersebut adalah ...",
+      "pilihan_jawaban": [
+        "a. Hak pertama merupakan hak moral, sedangkan hak kedua merupakan hak legal.",
+        "b. Hak pertama merupakan hak khusus, sedangkan hak kedua merupakan hak umum.",
+        "c. Hak pertama merupakan hak legal, sedangkan hak kedua merupakan hak moral.",
+        "d. Hak pertama merupakan hak positif, sedangkan hak kedua merupakan hak negatif."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Perhatikan tindakan berikut!\n1. Pemerintah menyediakan fasilitas pendidikan bagi masyarakat.\n2. Seseorang tidak mengganggu kebebasan orang lain.\n3. Warga negara memperoleh perlindungan hukum.\n4. Seseorang tidak melakukan tindakan yang merugikan orang lain.\n\nTindakan yang paling tepat menggambarkan hak positif dan hak negatif secara berurutan adalah ...",
+      "pilihan_jawaban": [
+        "a. Nomor 1 dan 2.",
+        "b. Nomor 2 dan 3.",
+        "c. Nomor 3 dan 4.",
+        "d. Nomor 1 dan 4."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Seorang pengendara melanggar aturan lalu lintas sehingga membahayakan pengguna jalan lain. Di sisi lain, petugas kepolisian berkewajiban memberikan perlindungan dan pelayanan kepada masyarakat. Berdasarkan jenis kewajiban menurut George Nathaniel Curzon, kedua contoh tersebut menunjukkan ...",
+      "pilihan_jawaban": [
+        "a. Kewajiban negatif dan kewajiban umum.",
+        "b. Kewajiban primer dan kewajiban mutlak.",
+        "c. Kewajiban khusus dan kewajiban publik.",
+        "d. Kewajiban yang bersifat memberi sanksi dan kewajiban khusus."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Seorang murid menuntut hak untuk belajar dengan nyaman, tetapi ia sering membuat keributan dan mengganggu teman yang sedang mengikuti pelajaran. Jika dikaitkan dengan keseimbangan hak dan kewajiban, tindakan murid tersebut menunjukkan bahwa ...",
+      "pilihan_jawaban": [
+        "a. Hak belajar dapat diperoleh tanpa memperhatikan kewajiban pribadi.",
+        "b. Kewajiban murid hanya berlaku ketika guru sedang mengajar.",
+        "c. Murid belum memahami bahwa pemenuhan hak harus disertai pelaksanaan kewajiban.",
+        "d. Hak belajar lebih penting daripada kewajiban menjaga ketenangan kelas."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Seorang anak memperoleh kasih sayang, perlindungan, dan pemenuhan kebutuhan dari orang tuanya. Akan tetapi, anak tersebut tidak mau membantu pekerjaan rumah dan tidak menghormati anggota keluarga lainnya. Berdasarkan materi, penilaian paling tepat terhadap perilaku anak tersebut adalah ...",
+      "pilihan_jawaban": [
+        "a. Anak telah melaksanakan kewajibannya karena kebutuhan hidupnya sudah terpenuhi.",
+        "b. Anak hanya menerima hak, tetapi belum menjalankan kewajibannya sebagai anggota keluarga.",
+        "c. Anak tidak memiliki kewajiban selama masih berada dalam pengasuhan orang tua.",
+        "d. Anak dapat mengabaikan kewajiban karena hak keluarga merupakan tanggung jawab orang tua."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Keluarga merupakan tempat pertama seseorang belajar berinteraksi dan bersosialisasi. Berdasarkan penjelasan tersebut, keluarga memiliki peran penting dalam pembentukan karakter karena ...",
+      "pilihan_jawaban": [
+        "a. Keluarga menjadi tempat pertama anak mengenal proses sosialisasi dan penerapan hak serta kewajiban.",
+        "b. Keluarga bertugas menggantikan seluruh fungsi sekolah dalam pendidikan anak.",
+        "c. Keluarga merupakan satu-satunya lingkungan yang menentukan perilaku seseorang.",
+        "d. Keluarga memiliki kewenangan untuk menentukan seluruh aturan masyarakat."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Seorang anak selalu menaati perintah orang tua, menjaga nama baik keluarga, dan membantu pekerjaan rumah. Jika dikaitkan dengan contoh penerapan hak dan kewajiban dalam keluarga, perilaku tersebut merupakan ...",
+      "pilihan_jawaban": [
+        "a. Bentuk pemenuhan hak anak terhadap orang tua.",
+        "b. Bentuk perlindungan orang tua terhadap anak.",
+        "c. Pelaksanaan kewajiban anak sebagai anggota keluarga.",
+        "d. Pelaksanaan hak anak dalam memperoleh pendidikan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Di sebuah sekolah terdapat tata tertib tertulis dan kebiasaan tidak tertulis yang harus dihormati oleh seluruh warga sekolah. Seorang murid beranggapan bahwa kebiasaan tidak tertulis tidak perlu ditaati karena tidak tercantum dalam dokumen resmi. Berdasarkan materi, anggapan tersebut ...",
+      "pilihan_jawaban": [
+        "a. Benar, karena hanya aturan tertulis yang berpengaruh terhadap karakter murid.",
+        "b. Benar, karena norma budaya tidak memiliki hubungan dengan kehidupan sekolah.",
+        "c. Kurang tepat, karena aturan tertulis dan tidak tertulis sama-sama penting dalam pembentukan karakter dan etika murid.",
+        "d. Tepat, karena kebiasaan tidak tertulis hanya berlaku dalam lingkungan keluarga."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Seorang murid memperoleh bimbingan dari guru dan kesempatan menggunakan fasilitas sekolah. Namun, murid tersebut sering tidak hadir, mengabaikan pelajaran, dan melanggar tata tertib. Jika dianalisis berdasarkan hak dan kewajiban murid, permasalahan utamanya adalah ...",
+      "pilihan_jawaban": [
+        "a. Sekolah belum memenuhi hak murid karena memberikan terlalu banyak kewajiban.",
+        "b. Murid telah memenuhi kewajibannya dengan memanfaatkan fasilitas sekolah.",
+        "c. Murid menuntut pemenuhan hak, tetapi tidak menjalankan kewajiban sebagai peserta didik.",
+        "d. Guru harus mengurangi hak murid agar kewajiban lebih mudah dilaksanakan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Dalam suatu perusahaan, seorang pegawai telah melaksanakan pekerjaannya dengan baik. Namun, perusahaan memberikan imbalan yang tidak layak dan memperlakukannya secara tidak adil dalam hubungan kerja. Ketentuan UUD NRI Tahun 1945 yang paling khusus menjamin hak pegawai tersebut adalah ....",
+      "pilihan_jawaban": [
+        "a. Pasal 27 ayat (2)",
+        "b. Pasal 28D ayat (2)",
+        "c. Pasal 28H ayat (2)",
+        "d. Pasal 28C ayat (1)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Dalam pemilihan ketua organisasi sekolah, seluruh siswa diperbolehkan hadir. Akan tetapi, beberapa siswa dilarang menyampaikan pendapat karena perbedaan latar belakang. Hak yang paling tepat dijadikan dasar untuk menilai tindakan tersebut adalah ....",
+      "pilihan_jawaban": [
+        "a. Hak memperoleh informasi.",
+        "b. Hak mengembangkan diri.",
+        "c. Hak kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.",
+        "d. Hak memperoleh kesempatan dalam pemerintahan."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Seorang warga negara menolak mengikuti upaya pembelaan negara dengan alasan bahwa kegiatan tersebut hanya menjadi tanggung jawab anggota TNI. Jika dikaitkan dengan Pasal 27 ayat (3), pernyataan tersebut ....",
+      "pilihan_jawaban": [
+        "a. Tepat, karena pembelaan negara merupakan tugas TNI.",
+        "b. Tepat, karena warga negara hanya memiliki hak membela negara.",
+        "c. Tidak tepat, karena setiap warga negara memiliki hak sekaligus kewajiban membela negara.",
+        "d. Tidak tepat, karena pembelaan negara hanya menjadi kewajiban pemerintah."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Seorang warga mencari informasi mengenai kebijakan pemerintah melalui berbagai saluran komunikasi. Setelah memperoleh informasi, ia menyampaikannya kepada masyarakat untuk menambah pengetahuan bersama. Hak yang digunakan warga tersebut paling tepat diatur dalam ....",
+      "pilihan_jawaban": [
+        "a. Pasal 28E ayat (2)",
+        "b. Pasal 28F",
+        "c. Pasal 28C ayat (2)",
+        "d. Pasal 28D ayat (1)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Seorang anak mengalami kekerasan dan tidak mendapatkan perlindungan dari lingkungan sekitarnya. Jika keluarga dan masyarakat ingin memperjuangkan hak anak tersebut, ketentuan yang paling langsung berkaitan dengan kasus itu adalah ....",
+      "pilihan_jawaban": [
+        "a. Pasal 28A",
+        "b. Pasal 28B ayat (2)",
+        "c. Pasal 28G ayat (2)",
+        "d. Pasal 28H ayat (1)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Seseorang menganggap bahwa kebebasan menggunakan hak asasi manusia membuat dirinya boleh melakukan apa pun, termasuk mengganggu hak orang lain. Berdasarkan UUD NRI Tahun 1945, pemikiran tersebut bertentangan dengan ....",
+      "pilihan_jawaban": [
+        "a. Pasal 28A",
+        "b. Pasal 28I ayat (1)",
+        "c. Pasal 28J ayat (1)",
+        "d. Pasal 28E ayat (1)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Dalam suatu proses hukum, dua orang yang memiliki kedudukan hukum sama justru mendapatkan perlakuan berbeda. Ketentuan yang paling tepat untuk menjamin persamaan perlakuan di hadapan hukum adalah ....",
+      "pilihan_jawaban": [
+        "a. Pasal 27 ayat (2)",
+        "b. Pasal 28D ayat (1)",
+        "c. Pasal 28E ayat (3)",
+        "d. Pasal 28H ayat (3)"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Seorang siswa selalu menuntut haknya untuk mendapatkan suasana belajar yang nyaman. Namun, ia sering membuat keributan, tidak mengikuti aturan sekolah, dan mengganggu teman-temannya. Faktor utama yang menyebabkan perilaku tersebut adalah ....",
+      "pilihan_jawaban": [
+        "a. Kesadaran berbangsa dan bernegara yang rendah.",
+        "b. Penyalahgunaan kekuasaan.",
+        "c. Sikap egois dan mementingkan diri sendiri.",
+        "d. Sikap tidak toleran."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Dalam suatu lingkungan masyarakat, terdapat kelompok yang menolak berinteraksi dengan warga lain karena perbedaan agama dan latar belakang ekonomi. Bahkan, mereka membatasi hak kelompok tersebut untuk ikut dalam kegiatan masyarakat. Faktor penyebab pelanggaran hak yang paling tepat adalah ....",
+      "pilihan_jawaban": [
+        "a. Penyalahgunaan kekuasaan.",
+        "b. Kesadaran berbangsa dan bernegara yang rendah.",
+        "c. Sikap egois dan mementingkan diri sendiri.",
+        "d. Sikap tidak toleran."
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Dalam kehidupan bermasyarakat, seseorang dituntut melaksanakan kewajibannya, tetapi tidak diberikan hak yang seharusnya ia terima. Berdasarkan pendapat Harjono (1995) dalam materi, keadaan tersebut merupakan ....",
+      "pilihan_jawaban": [
+        "a. Bentuk keadilan dalam masyarakat.",
+        "b. Salah satu bentuk kezaliman.",
+        "c. Wujud keseimbangan hak dan kewajiban.",
+        "d. Bentuk penghormatan terhadap kewajiban."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Dalam kehidupan berbangsa, seseorang lebih mengutamakan kepentingan kelompoknya daripada kepentingan bangsa dan negara. Bahkan, ia tidak bersedia berkorban demi kepentingan bersama. Jika dikaitkan dengan nilai Pancasila dan HAM, tindakan tersebut bertentangan dengan sila ....",
+      "pilihan_jawaban": [
+        "a. Kemanusiaan yang Adil dan Beradab.",
+        "b. Persatuan Indonesia.",
+        "c. Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+        "d. Keadilan Sosial bagi Seluruh Rakyat Indonesia."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Indonesia telah mengatur hak asasi manusia dalam UUD NRI Tahun 1945 dan memiliki undang-undang khusus yang mengatur serta melindungi HAM. Undang-undang yang dimaksud adalah ....",
+      "pilihan_jawaban": [
+        "a. UU RI No. 39 Tahun 1999.",
+        "b. UU RI No. 39 Tahun 2000.",
+        "c. UU RI No. 28 Tahun 1999.",
+        "d. UU RI No. 28 Tahun 2000."
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
