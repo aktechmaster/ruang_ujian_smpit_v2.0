@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "mata_pelajaran": "PJOK",
+    "jenis_ujian": "SAS_1",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Permainan bola basket termasuk dalam permainan bola...",
+      "pilihan_jawaban": [
+        "a. Bola besar",
+        "b. Bola kecil",
+        "c. Permainan berkelompok",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Siapa nama pencipta permainan bola basket...",
+      "pilihan_jawaban": [
+        "a. Bulutangkis",
+        "b. Dr. James Naismith",
+        "c. William G Morgan",
+        "d. Crocodilee sandman"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Ada berapa type permainan Bola basket...",
+      "pilihan_jawaban": [
+        "a. 1 type 5 vs 5",
+        "b. 3 type",
+        "c. 2 type Ganda dan Tunggal",
+        "d. campuran"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Berapakah jumlah waktu 1 quarter dalam permainan bola basket...",
+      "pilihan_jawaban": [
+        "a. 5/7 menit",
+        "b. 5/20 menit",
+        "c. 10/15 menit",
+        "d. 30/40 menit"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Dibawah ini yang termasuk teknik dasar bola basket adalah....",
+      "pilihan_jawaban": [
+        "a. passing, service, smash dan block",
+        "b. dribbling, shooting, heading",
+        "c. Service, dribble, dan lay-up",
+        "d. Dribble, passing, dan lay-up"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Berapakah ukuran lapangan bola basket..",
+      "pilihan_jawaban": [
+        "a. P 28 x L 15",
+        "b. P 30 x L 17",
+        "c. P 48 x L 10",
+        "d. P 25 x L 30"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Passing yang searah dada didalam permainan bola basket dinamakan..",
+      "pilihan_jawaban": [
+        "a. Bounce pass",
+        "b. Overhead pass",
+        "c. Pass break",
+        "d. Chest pass"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Pada tahun berapakah bola basket diciptakan...",
+      "pilihan_jawaban": [
+        "a. Tahun 1891",
+        "b. Tahun 1895",
+        "c. Tahun 1896",
+        "d. Tahun 1892"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Perhatikan gambar berikut !\n[Gambar teknik permainan bola basket]\nNama teknik yang digunakan dalam gambar diatas adalah...",
+      "pilihan_jawaban": [
+        "a. Shooting",
+        "b. Lay-up",
+        "c. dribbling",
+        "d. Passing"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Berapa jumlah pemain 1 tim dalam permainan bola basket...",
+      "pilihan_jawaban": [
+        "a. 10 pemain",
+        "b. 2 pemain",
+        "c. 5 pemain",
+        "d. 3 pemain"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Berapa point yang dihasilkan ketika bola ditembakan diluar garis free throw didalam permainan bola basket..",
+      "pilihan_jawaban": [
+        "a. 3 point",
+        "b. 2 point",
+        "c. 4 point",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Dibawah ini yang termasuk fouls bola basket adalah...",
+      "pilihan_jawaban": [
+        "a. Kick, sleding tackle dan handball",
+        "b. Dobble, carryin dan traffling",
+        "c. Spear dan basic attack",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Dibawah ini organisasi yang mengurus permainan bola basket dunia adalah",
+      "pilihan_jawaban": [
+        "a. FCKA",
+        "b. FIBA",
+        "c. FIVB",
+        "d. FIFA"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "\"Gerakan sehari-hari yang melakukan aktivitas fisik tanpa mengalami kelelahan yang berarti\" merupakan pengertian dari",
+      "pilihan_jawaban": [
+        "a. Gerakan Berirama",
+        "b. Kebugaran Jasmani",
+        "c. Atletik",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Secara umum ada berapakah indikator didalam kebugaran jasmani...",
+      "pilihan_jawaban": [
+        "a. 2 indikator",
+        "b. 5 indikator",
+        "c. 4 indikator",
+        "d. 3 indikator"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Dibawah ini yang bukan termasuk indikator kebugaran jasmani adalah...",
+      "pilihan_jawaban": [
+        "a. Kekuatan",
+        "b. Kelincahan",
+        "c. keteguhan",
+        "d. Kelenturan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Pola latihan untuk meningkatkan indikator daya tahan adalah...",
+      "pilihan_jawaban": [
+        "a. Jogging dan Bersepeda",
+        "b. Berenang dan Push-up",
+        "c. Plank dan Pull-up",
+        "d. Bersepeda dan Gelantungan"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Pola latihan untuk meningkatkan indikator kecepatan adalah",
+      "pilihan_jawaban": [
+        "a. Push-up",
+        "b. Lompat tali",
+        "c. Jogging",
+        "d. Sprint pendek"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Apa kepanjangan dari IMT....",
+      "pilihan_jawaban": [
+        "a. Indikator Melihat Tubuh",
+        "b. Indeks Massa Tubuh",
+        "c. Intansi Mrt Tubuh",
+        "d. Semua Benar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Carilah IMT dengan TB 176 dan BB 67...",
+      "pilihan_jawaban": [
+        "a. 17 IMT (sangat kurus)",
+        "b. 18 (Kurus)",
+        "c. 21 (Normal)",
+        "d. 25 (Normal)"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Dibawah ini manakah rumus yang benar untuk menghitung berat badan ideal untuk laki-laki...",
+      "pilihan_jawaban": [
+        "a. 20 point",
+        "b. 15 point",
+        "c. Tb dikurangi 110",
+        "d. Tb dikurangi 105"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Dibawah ini manakah rumus yang benar untuk menghitung berat badan ideal untuk Perempuan..",
+      "pilihan_jawaban": [
+        "a. -200 x 0,80",
+        "b. Tb 110 x 0,85",
+        "c. Tb 100 x 0,85",
+        "d. Tb 105 x 0,80"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Klasfikasi nilai IMT yang menyatakan seseorang itu kurus berada diangka...",
+      "pilihan_jawaban": [
+        "a. 17 <",
+        "b. 17,5-18",
+        "c. 27 >",
+        "d. 19-25"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Selain pola latihan, untuk meningkatkan kebugaran jasmani hal lain apa yang kita perlu perhatikan...",
+      "pilihan_jawaban": [
+        "a. Gaya hidup dan pola makan",
+        "b. Cukup latihan terus",
+        "c. Minum vitamin c",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Dibawah ini yang perlu kita perhatikan untuk meningkatkan kebugaran jasmani kecuali",
+      "pilihan_jawaban": [
+        "a. Program latihan",
+        "b. Kualitas tidur",
+        "c. Latihan terus menerus",
+        "d. Pola makan"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Perhatikan gambar berikut ini!\n[Gambar teknik passing bawah bola voli]\nNama teknik gambar diatas adalah..",
+      "pilihan_jawaban": [
+        "a. Passing bawah",
+        "b. Chest pass",
+        "c. Passing atas",
+        "d. Overhead pass"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Dibawah ini yang bukan merupakan teknik dasar bola voli adalah...",
+      "pilihan_jawaban": [
+        "a. Smash",
+        "b. Lay-up",
+        "c. Passing",
+        "d. Service"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Nama organisasi yang mengurus bola voli dunia adalah..",
+      "pilihan_jawaban": [
+        "a. FIBA",
+        "b. FIFA",
+        "c. FIVB",
+        "d. FIVC"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Dibawah ini yang bukan merupakan pola latihan untuk meningkatkan passing bawah adalah..",
+      "pilihan_jawaban": [
+        "a. Latihan berpasangan",
+        "b. Passing sendiri",
+        "c. Ngedunk",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Bagian tubuh yang digunakan untuk melakukan passing bawah adalah..",
+      "pilihan_jawaban": [
+        "a. Telapak tangan",
+        "b. Jari-jari tangan",
+        "c. Kedua lengan bagian bawah",
+        "d. Ujung jari"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Bagaimana posisi kedua tangan saat melakukan passing bawah..",
+      "pilihan_jawaban": [
+        "a. Kedua tangan dirapatkan dan diluruskan",
+        "b. Kedua tangan diletakkan di pinggang",
+        "c. Kedua tangan diangkat ke atas",
+        "d. Kedua tangan dikepalkan di depan dada"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Apa tujuan utama melakukan passing bawah dalam permainan bola voli..",
+      "pilihan_jawaban": [
+        "a. Melakukan smash",
+        "b. Menghentikan permainan",
+        "c. Menerima dan mengoper bola kepada teman",
+        "d. Melakukan servis"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Saat melakukan passing bawah, posisi lutut yang benar adalah..",
+      "pilihan_jawaban": [
+        "a. Lurus dan kaku",
+        "b. Sedikit ditekuk",
+        "c. Diangkat ke atas",
+        "d. Ditekuk hingga duduk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Sebelum melakukan passing bawah, posisi kedua kaki sebaiknya..",
+      "pilihan_jawaban": [
+        "a. Dirapatkan",
+        "b. Disilangkan",
+        "c. Dibuka selebar bahu",
+        "d. Diangkat sebelah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Bagaimana cara mengayunkan kedua lengan saat melakukan passing bawah..",
+      "pilihan_jawaban": [
+        "a. Diayunkan dari bawah ke depan atas",
+        "b. Diayunkan ke belakang",
+        "c. Diayunkan ke samping",
+        "d. Diayunkan ke atas kepala"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Dalam permainan bola voli, passing bawah dapat digunakan untuk menerima..",
+      "pilihan_jawaban": [
+        "a. Lemparan ke dalam",
+        "b. Tendangan lawan",
+        "c. Bola basket",
+        "d. Service lawan"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Apa yang harus dilakukan agar passing bawah menghasilkan arah bola yang baik?",
+      "pilihan_jawaban": [
+        "a. Menggunakan satu tangan",
+        "b. Mengatur posisi kedua lengan dengan benar",
+        "c. Memejamkan mata",
+        "d. Melompat setinggi mungkin"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Sikap badan yang benar saat melakukan passing bawah adalah..",
+      "pilihan_jawaban": [
+        "a. Tegak dan kaku",
+        "b. Membungkuk sedikit ke depan",
+        "c. Condong ke belakang",
+        "d. Duduk dilantai"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Ketika bola voli yang kita terima keras dan cepat langkah yang baik untuk menyelamatkan bola adalah..",
+      "pilihan_jawaban": [
+        "a. Sikap tubuh passing bawah dan bolanya kita balas",
+        "b. Sikap tubuh passing atas",
+        "c. Ambil sikap posisi service",
+        "d. Sikap tubuh passing bawah dan cukup ditahan saja tanpa dibalas"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Dalam permainan bola voli, passing bawah yang baik akan membantu tim untuk ...",
+      "pilihan_jawaban": [
+        "a. Mengatur serangan",
+        "b. Mencetak poin",
+        "c. Menghentikan pertandingan",
+        "d. Semua benar"
+      ],
+      "kunci_jawaban": "A"
+    }
+  ]
+}
