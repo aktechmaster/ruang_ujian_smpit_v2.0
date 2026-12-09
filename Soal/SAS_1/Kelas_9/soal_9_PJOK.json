@@ -96,7 +96,8 @@
     },
     {
       "id_soal": 9,
-      "teks_pertanyaan": "Perhatikan gambar berikut !\n[Gambar teknik permainan bola basket]\nNama teknik yang digunakan dalam gambar diatas adalah...",
+      "gambar": "Images/SAS_1/images_PJOK_9/2.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut !\n\nNama teknik yang digunakan dalam gambar diatas adalah...",
       "pilihan_jawaban": [
         "a. Shooting",
         "b. Lay-up",
@@ -283,7 +284,8 @@
     },
     {
       "id_soal": 26,
-      "teks_pertanyaan": "Perhatikan gambar berikut ini!\n[Gambar teknik passing bawah bola voli]\nNama teknik gambar diatas adalah..",
+      "gambar": "Images/SAS_1/images_PJOK_9/26.png",
+      "teks_pertanyaan": "Perhatikan gambar berikut ini!\n\nNama teknik gambar diatas adalah..",
       "pilihan_jawaban": [
         "a. Passing bawah",
         "b. Chest pass",
