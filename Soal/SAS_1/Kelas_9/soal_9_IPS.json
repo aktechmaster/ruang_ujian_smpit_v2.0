@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "mata_pelajaran": "IPS",
+    "jenis_ujian": "PAS_GANJIL",
+    "jumlah_soal": 40,
+    "durasi_menit": 60
+  },
+  "bank_soal": [
+    {
+      "id_soal": 1,
+      "teks_pertanyaan": "Salah satu ciri fisik utama ras Melanesoid adalah memiliki rambut...",
+      "pilihan_jawaban": [
+        "a. Lurus",
+        "b. Pirang",
+        "c. Keriting",
+        "d. Merah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 2,
+      "teks_pertanyaan": "Bangsa Melayu Muda (Deutero Melayu) masuk ke Indonesia dengan membawa kebudayaan dari bahan...",
+      "pilihan_jawaban": [
+        "a. Plastik",
+        "b. Kertas",
+        "c. Logam (perunggu)",
+        "d. Kaca"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 3,
+      "teks_pertanyaan": "Salah satu ciri fisik yang dimiliki keturunan bangsa Proto Melayu adalah...",
+      "pilihan_jawaban": [
+        "a. kepala panjang, wajah datar, hidung lebar dan rambut kriting/berombak",
+        "b. Mata sipit dengan tulang pipi agak menonjol",
+        "c. Hidung sangat mancung dan rahang persegi besar",
+        "d. Mata berwarna biru dan alis sangat tebal"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 4,
+      "teks_pertanyaan": "Gelombang migrasi pertama nenek moyang bangsa Indonesia dikenal dengan sebutan bangsa...",
+      "pilihan_jawaban": [
+        "a. Deutro Melayu",
+        "b. Proto Melayu",
+        "c. Melanesoid",
+        "d. Weddid"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 5,
+      "teks_pertanyaan": "Bangsa Proto Melayu diperkirakan berasal dari daerah...",
+      "pilihan_jawaban": [
+        "a. Yunan, Tiongkok Selatan",
+        "b. Arab Saudi",
+        "c. India Selatan",
+        "d. Jepang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 6,
+      "teks_pertanyaan": "Hasil kebudayaan utama yang dibawa oleh bangsa Proto Melayu ke Indonesia berasal dari zaman...",
+      "pilihan_jawaban": [
+        "a. Logam modern",
+        "b. Batu muda (Neolitikum)",
+        "c. Besi dan baja",
+        "d. Perunggu murni"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 7,
+      "teks_pertanyaan": "Salah satu alasan alamiah mengapa nenek moyang bangsa Indonesia bermigrasi dari daratan Asia ke Nusantara adalah...",
+      "pilihan_jawaban": [
+        "a. Sengaja mencari daerah yang tidak memiliki air bersih",
+        "b. Mencari lahan yang subur dan ketersediaan sumber makanan yang lebih baik",
+        "c. Menghindari aturan adat dari raja di negeri asal",
+        "d. Mengikuti ajakan kelompok musuh berperang"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 8,
+      "teks_pertanyaan": "Jika suatu kelompok masyarakat purba terpaksa pindah karena daerah asalnya sering dilanda gempa bumi dan banjir besar, maka faktor penyebab migrasi tersebut adalah...",
+      "pilihan_jawaban": [
+        "a. Faktor alamiah (lingkungan)",
+        "b. Faktor antropogenik (aktivitas manusia)",
+        "c. Faktor kebijakan politik modern",
+        "d. Faktor hobi berpetualang"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 9,
+      "teks_pertanyaan": "Faktor antropogenik adalah pemicu migrasi yang bersumber dari aktivitas atau interaksi antarmanusia. Manakah di bawah ini yang termasuk contoh alasan antropogenik...",
+      "pilihan_jawaban": [
+        "a. Terjadinya bencana letusan gunung berapi",
+        "b. Perubahan iklim dan kekeringan panjang di wilayah asal",
+        "c. Naiknya permukaan air laut akibat berakhirnya Zaman Es",
+        "d. Desakan, tekanan, atau konflik dengan kelompok/suku lain yang lebih kuat"
+      ],
+      "kunci_jawaban": "D"
+    },
+    {
+      "id_soal": 10,
+      "teks_pertanyaan": "Manakah pernyataan di bawah ini yang paling tepat untuk membedakan faktor alamiah dan faktor antropogenik...",
+      "pilihan_jawaban": [
+        "a. Faktor alamiah disebabkan oleh perang antar-suku, sedangkan faktor antropogenik disebabkan oleh gempa bumi",
+        "b. Faktor alamiah berkaitan dengan kondisi lingkungan/geografis, sedangkan faktor antropogenik berkaitan dengan aktivitas atau konflik manusia",
+        "c. Faktor alamiah hanya terjadi pada zaman sekarang, sedangkan faktor antropogenik hanya terjadi pada zaman purba",
+        "d. Faktor alamiah tidak pernah membuat manusia berpindah tempat"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 11,
+      "teks_pertanyaan": "Kata \"majemuk\" dalam istilah kemajemukan masyarakat Indonesia memiliki arti...",
+      "pilihan_jawaban": [
+        "a. Tunggal atau hanya terdiri dari satu jenis saja",
+        "b. Beragam atau terdiri dari berbagai macam latar belakang",
+        "c. Kaku dan tidak bisa berubah",
+        "d. Serupa dan sama persis"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 12,
+      "teks_pertanyaan": "Manakah di bawah ini yang merupakan contoh adanya kemajemukan di lingkungan sekolah...",
+      "pilihan_jawaban": [
+        "a. Memiliki teman dengan suku, agama, dan kebiasaan yang berbeda-beda di dalam kelas",
+        "b. Hanya bermain dengan teman yang berasal dari satu daerah yang sama",
+        "c. Meminta semua teman memakai baju adat yang sama persis setiap hari",
+        "d. Melarang teman yang berbeda agama untuk ikut belajar bersama"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 13,
+      "teks_pertanyaan": "Mengapa letak wilayah Indonesia dianggap sangat strategis dan menjadi salah satu penyebab kemajemukan bangsa...",
+      "pilihan_jawaban": [
+        "a. Karena luas wilayahnya sangat kecil dan mudah dijangkau.",
+        "b. Berada di antara dua benua dan dua samudra yang menjadi jalur perdagangan dunia",
+        "c. Karena Indonesia hanya memiliki satu musim sepanjang tahun",
+        "d. Karena dikelilingi oleh satu daratan benua yang sama."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 14,
+      "teks_pertanyaan": "Masyarakat yang tinggal di daerah pegunungan umumnya bermata pencaharian sebagai petani, sedangkan yang tinggal di dekat pantai bekerja sebagai nelayan. Perbedaan ini disebabkan oleh...",
+      "pilihan_jawaban": [
+        "a. Perbedaan kondisi geografis atau alam tempat mereka tinggal.",
+        "b. Keinginan pemerintah semata tanpa melihat lingkungan sekitar.",
+        "c. Gaya hidup yang sengaja disamakan oleh seluruh warga negara.",
+        "d. Kesamaan jenis tanah dan cuaca di seluruh wilayah Indonesia."
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 15,
+      "teks_pertanyaan": "Apa yang dimaksud dengan integrasi secara umum...",
+      "pilihan_jawaban": [
+        "a. Proses memecah belah suatu kelompok menjadi bagian-bagian yang lebih kecil.",
+        "b. Proses pembauran atau penyesuaian unsur-unsur yang berbeda sehingga menjadi satu kesatuan yang utuh.",
+        "c. Upaya untuk menjauhkan satu kelompok dari kelompok lainnya secara permanen.",
+        "d. Perubahan budaya secara paksa yang menghilangkan seluruh tradisi lama."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 16,
+      "teks_pertanyaan": "Apa arti atau makna dari semboyan \"Bhinneka Tunggal Ika\"...",
+      "pilihan_jawaban": [
+        "a. Berbeda-beda tetapi tidak bisa bersatu",
+        "b. Berbeda-beda tetapi tetap satu jua",
+        "c. Sama dan serupa dalam segala hal",
+        "d. Bersatu untuk saling menguasai"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 17,
+      "teks_pertanyaan": "Apa makna penting semboyan Bhinneka Tunggal Ika bagi kehidupan bangsa Indonesia yang memiliki banyak suku dan budaya...",
+      "pilihan_jawaban": [
+        "a. Menghilangkan seluruh adat istiadat daerah agar sama",
+        "b. Mempersilahkan tiap suku untuk memisahkan diri dari negara",
+        "c. Menjadi dasar persatuan dan kesatuan di tengah keragaman bangsa",
+        "d. Membuat satu suku menjadi lebih unggul dari suku lainnya"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 18,
+      "teks_pertanyaan": "Saat jam istirahat sekolah, Riki melihat temannya yang berbeda agama sedang berdoa sebelum makan. Sikap Riki yang menunjukkan nilai toleransi sebaiknya adalah...",
+      "pilihan_jawaban": [
+        "a. Mengajak teman lain untuk mengobrol dengan suara keras di dekatnya.",
+        "b. Menjaga ketenangan dan membiarkan temannya berdoa dengan baik",
+        "c. Melarang teman tersebut berdoa di dalam kelas.",
+        "d. Menertawakan cara berdoa temannya."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 19,
+      "teks_pertanyaan": "Apa yang dimaksud dengan sensitivitas gender...",
+      "pilihan_jawaban": [
+        "a. Kemampuan untuk membeda-bedakan hak antara laki-laki dan perempuan secara tidak adil.",
+        "b. Kemampuan untuk memahami dan peduli terhadap peran, kebutuhan, serta keadilan bagi laki-laki maupun perempuan.",
+        "c. Keharusan bagi laki-laki dan perempuan untuk memiliki sifat dan hobi yang sama persis.",
+        "d. Anggapan bahwa pekerjaan rumah tangga hanya boleh dikerjakan oleh satu jenis kelamin."
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 20,
+      "teks_pertanyaan": "Di sebuah rumah, baik anak laki-laki maupun anak perempuan sama-sama membantu merapikan tempat tidur dan mencuci piring. Sikap tersebut mencerminkan...",
+      "pilihan_jawaban": [
+        "a. Pembagian tugas yang membeda-bedakan kemampuan fisik secara kaku.",
+        "b. Pelanggaran terhadap aturan adat keluarga secara umum.",
+        "c. Pembagian tugas rumah tangga yang adil tanpa memandang jenis kelamin.",
+        "d. Paksaan agar anak laki-laki mengerjakan pekerjaan yang tidak pantas."
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 21,
+      "teks_pertanyaan": "Rempah asli dari Kepulauan Maluku yang sejak lama menjadi primadona perdagangan dunia karena aroma dan khasiatnya adalah...",
+      "pilihan_jawaban": [
+        "a. Kurma dan zaitun",
+        "b. Cengkih dan pala",
+        "c. kurma dan vanili",
+        "d. Gandum dan kedelai"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 22,
+      "teks_pertanyaan": "Rempah yang sering diolah menjadi minuman penghangat tubuh, pereda mual, serta bahan jamu tradisional di Nusantara adalah...",
+      "pilihan_jawaban": [
+        "a. Jahe",
+        "b. Ketumbar",
+        "c. Kemiri",
+        "d. Daun salam"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 23,
+      "teks_pertanyaan": "Bagian tanaman pala yang dimanfaatkan sebagai rempah selain bijinya adalah...",
+      "pilihan_jawaban": [
+        "a. Akar serabutnya",
+        "b. Kulit batang mudanya",
+        "c. Bunga atau fulinya",
+        "d. Kelopak bunganya yang kering"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 24,
+      "teks_pertanyaan": "Alasan utama tingginya permintaan rempah-rempah Nusantara oleh bangsa Eropa pada masa lalu adalah...",
+      "pilihan_jawaban": [
+        "a. Eropa tidak memiliki pelabuhan dagang",
+        "b. Rempah berguna untuk menghangatkan tubuh, mengawetkan makanan, dan obat-obatan",
+        "c. Rempah hanya bisa tumbuh di daerah bersalju",
+        "d. Masyarakat Eropa melarang konsumsi daging segar"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 25,
+      "teks_pertanyaan": "Dari sisi ekonomi, keberadaan Jalur Rempah membuat Nusantara...",
+      "pilihan_jawaban": [
+        "a. Terhubung dalam jaringan niaga global dan menjadi pusat perdagangan komoditas bernilai tinggi",
+        "b. Menggantungkan seluruh kebutuhan pangan dari impor",
+        "c. Menutup akses perdagangan bagi seluruh pedagang Asia",
+        "d. Menghapuskan sistem mata uang di wilayah pesisir"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 26,
+      "teks_pertanyaan": "Dampak politik negatif yang muncul akibat memuncaknya persaingan memperebutkan rempah-rempah di Nusantara adalah...",
+      "pilihan_jawaban": [
+        "a. Terbentuknya perserikatan dagang bebas antar-kerajaan lokal",
+        "b. Munculnya praktik monopoli perdagangan dan kolonialisme bangsa Eropa",
+        "c. Berakhirnya seluruh konflik perebutan wilayah di laut",
+        "d. Pindahnya pusat pemerintahan Eropa ke Maluku"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 27,
+      "teks_pertanyaan": "Secara umum, perdagangan internasional dapat diartikan sebagai...",
+      "pilihan_jawaban": [
+        "a. Kegiatan jual beli barang dan jasa yang dilakukan antardaerah dalam satu provinsi",
+        "b. Kegiatan pertukaran barang dan jasa yang terjadi antarnegara atas dasar kesepakatan bersama",
+        "c. Proses distribusi hasil pertanian dari desa ke kota dalam satu negara",
+        "d. Kerja sama militer antarnegara untuk menjaga keamanan wilayah perbatasan"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 28,
+      "teks_pertanyaan": "Pihak-pihak yang dapat terlibat sebagai pelaku dalam kegiatan perdagangan internasional meliputi...",
+      "pilihan_jawaban": [
+        "a. Hanya pemerintah pusat suatu negara",
+        "b. Individu, perusahaan swasta, maupun pemerintah dari negara yang berbeda",
+        "c. Pedagang pasar tradisional dalam satu wilayah kecamatan",
+        "d. Lembaga perbankan dalam negeri saja"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 29,
+      "teks_pertanyaan": "Salah satu faktor utama yang mendorong terjadinya perdagangan internasional adalah...",
+      "pilihan_jawaban": [
+        "a. Kesamaan seluruh sumber daya alam di setiap negara",
+        "b. Perbedaan sumber daya alam, teknologi, dan kemampuan produksi antarnegara",
+        "c. Larangan masyarakat untuk membeli produk buatan luar negeri",
+        "d. Keinginan setiap negara untuk menutup diri dari hubungan luar negeri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 30,
+      "teks_pertanyaan": "Kegiatan menjual barang atau jasa dari dalam negeri ke luar negeri dalam perdagangan internasional disebut sebagai...",
+      "pilihan_jawaban": [
+        "a. Impor",
+        "b. Barter",
+        "c. Ekspor",
+        "d. Konsumsi"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 31,
+      "teks_pertanyaan": "Dalam perdagangan internasional, kegiatan impor diartikan sebagai...",
+      "pilihan_jawaban": [
+        "a. Kegiatan menjual barang hasil produksi dalam negeri ke luar negeri",
+        "b. Kegiatan mendatangkan atau membeli barang dan jasa dari luar negeri ke dalam negeri",
+        "c. Proses pertukaran barang secara langsung antarpedagang di pasar lokal",
+        "d. Pengiriman tenaga kerja dari dalam negeri ke negara tetangga"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 32,
+      "teks_pertanyaan": "Faktor utama yang menyebabkan timbulnya perdagangan internasional adalah...",
+      "pilihan_jawaban": [
+        "a. Keinginan setiap negara untuk menutup diri dari pengaruh asing",
+        "b. Adanya kebutuhan dalam negeri yang tidak dapat dipenuhi oleh produksi sendiri",
+        "c. Kesamaan jenis barang yang dihasilkan oleh seluruh negara di dunia",
+        "d. Larangan pemerintah untuk menggunakan produk dalam negeri"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 33,
+      "teks_pertanyaan": "Indonesia mengekspor hasil perkebunan seperti kelapa sawit dan kopi ke negara-negara Eropa, sementara Eropa mengekspor gandum dan buah-buahan subtropis ke Indonesia. Faktor pendorong terjadinya perdagangan tersebut adalah...",
+      "pilihan_jawaban": [
+        "a. Perbedaan tingkat upah tenaga kerja",
+        "b. Perbedaan iklim dan kesuburan tanah (sumber daya alam)",
+        "c. Perbedaan sistem pemerintahan",
+        "d. Perbedaan jumlah penduduk"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 34,
+      "teks_pertanyaan": "Meningkatnya permintaan produk fesyen, kuliner, dan hiburan asal Korea Selatan di berbagai negara menunjukkan bahwa perdagangan internasional juga didorong oleh...",
+      "pilihan_jawaban": [
+        "a. Perbedaan letak geografis",
+        "b. Perbedaan selera dan gaya hidup konsumen",
+        "c. Keterbatasan alat transportasi laut",
+        "d. Kebijakan proteksi pemerintah"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 35,
+      "teks_pertanyaan": "Suatu negara memilih membeli suatu produk dari negara lain daripada memproduksinya sendiri karena biaya produksinya jauh lebih murah jika diimpor. Pertimbangan yang mendorong perdagangan ini adalah...",
+      "pilihan_jawaban": [
+        "a. Penghematan biaya produksi (efisiensi)",
+        "b. Peningkatan tarif bea masuk",
+        "c. Pembatasan kuota ekspor",
+        "d. Penurunan nilai mata uang dalam negeri"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 36,
+      "teks_pertanyaan": "Kegiatan jual beli barang atau jasa yang dilakukan secara online melalui jaringan internet disebut...",
+      "pilihan_jawaban": [
+        "a. Barter",
+        "b. E-commerce (perdagangan elektronik)",
+        "c. Ekspor tradisional",
+        "d. Lelang terbuka"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 37,
+      "teks_pertanyaan": "Contoh platform digital yang sering digunakan masyarakat Indonesia untuk berbelanja online adalah...",
+      "pilihan_jawaban": [
+        "a. Tokopedia dan Shopee",
+        "b. Microsoft Word dan Excel",
+        "c. Google Maps dan Waze",
+        "d. Spotify dan Joox"
+      ],
+      "kunci_jawaban": "A"
+    },
+    {
+      "id_soal": 38,
+      "teks_pertanyaan": "Salah satu kemudahan berbelanja di era digital bagi pembeli adalah...",
+      "pilihan_jawaban": [
+        "a. Harus datang langsung ke pabrik pembuatan barang",
+        "b. Hanya bisa membayar menggunakan uang kertas",
+        "c. Bisa memesan barang kapan saja dan dari mana saja lewat ponsel",
+        "d. Pilihan barang terbatas hanya dari toko di sekitar rumah"
+      ],
+      "kunci_jawaban": "C"
+    },
+    {
+      "id_soal": 39,
+      "teks_pertanyaan": "Salah satu risiko yang harus diwaspadai saat bertransaksi di era digital adalah...",
+      "pilihan_jawaban": [
+        "a. Barang datang terlalu cepat",
+        "b. Penipuan online dan pencurian data pribadi",
+        "c. Harga barang menjadi terlalu murah",
+        "d. Toko buka selama 24 jam"
+      ],
+      "kunci_jawaban": "B"
+    },
+    {
+      "id_soal": 40,
+      "teks_pertanyaan": "Fitur pada toko online yang membantu calon pembeli mengetahui kualitas barang dari pengalaman pembeli sebelumnya adalah...",
+      "pilihan_jawaban": [
+        "a. Nomor resi pengiriman",
+        "b. Ulasan (review) dan peringkat bintang (rating)",
+        "c. Keranjang belanja",
+        "d. Pengaturan bahasa"
+      ],
+      "kunci_jawaban": "B"
+    }
+  ]
+}
