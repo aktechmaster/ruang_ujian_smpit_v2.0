@@ -1,9 +1,11 @@
 /**
- * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced + Fix Double Prompt)
+ * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced)
  */
 const Proctor = {
     tabSwitchCount: 0,
     lastViolationTime: 0,
+    lastViolationPrevCount: 0,
+    wasBlockedBeforeLastViolation: false,
     isBlocked: false,
     pressTimer: null,
     baseWidth: window.innerWidth,
@@ -11,6 +13,7 @@ const Proctor = {
     initialized: false,
     isPromptOpen: false,
     isRedirecting: false,
+    isUnloading: false,
 
     // Konfigurasi Default (Bisa ditimpa oleh objek CONFIG global jika ada)
     getConfig() {
@@ -33,8 +36,12 @@ const Proctor = {
     init() {
         if (this.initialized) return;
         this.initialized = true;
+        this.isUnloading = false;
 
-        // 1. Daftarkan reset admin PALING AWAL agar tetap aktif meski terblokir
+        // 0. Tangkap event refresh / tutup halaman agar tidak dianggap pelanggaran pindah tab
+        this.initPageUnloadGuard();
+
+        // 1. Daftarkan shortcut reset admin PALING AWAL agar tetap aktif meski terblokir
         this.initAdminReset();
 
         const config = this.getConfig();
@@ -61,6 +68,24 @@ const Proctor = {
         if (config.enableCopyPaste) this.disableCopyPaste();
         if (config.enableAntiTab) this.initTabSwitchMonitoring();
         if (config.enableSplitScreenCheck) this.initSplitScreenMonitoring();
+    },
+
+    // Mencegah aksi refresh/reload halaman dihitung sebagai pelanggaran
+    initPageUnloadGuard() {
+        const handleUnload = () => {
+            this.isUnloading = true;
+
+            // Rollback otomatis jika browser sempat memicu visibilitychange sesaat sebelum beforeunload
+            if (this.lastViolationTime && (Date.now() - this.lastViolationTime < 1500)) {
+                sessionStorage.setItem('cbt_tab_switches', this.lastViolationPrevCount);
+                if (!this.wasBlockedBeforeLastViolation) {
+                    sessionStorage.removeItem('cbt_is_blocked');
+                }
+            }
+        };
+
+        window.addEventListener('beforeunload', handleUnload, true);
+        window.addEventListener('pagehide', handleUnload, true);
     },
 
     // Validasi apakah halaman dibuka dari WebView Exambro atau sudah mendapat izin khusus pengawas
@@ -130,6 +155,7 @@ const Proctor = {
             const config = this.getConfig();
             if (kode.trim() === config.bypassPassword) {
                 this.isRedirecting = true;
+                this.isUnloading = true;
                 sessionStorage.setItem('cbt_exambro_bypass', 'true');
                 window.location.reload();
             } else {
@@ -152,6 +178,7 @@ const Proctor = {
             const config = this.getConfig();
             if (kode.trim() === config.bypassPassword) {
                 this.isRedirecting = true;
+                this.isUnloading = true;
                 sessionStorage.removeItem('cbt_is_blocked');
                 sessionStorage.setItem('cbt_tab_switches', '0');
                 window.location.reload();
@@ -202,6 +229,9 @@ const Proctor = {
     },
 
     catatPelanggaran() {
+        // Jangan catat jika halaman sedang di-refresh / ditutup
+        if (this.isUnloading || this.isRedirecting) return;
+
         const modalPeringatan = document.getElementById('customPeringatan');
         const isModalOpen = modalPeringatan && modalPeringatan.style.display === 'flex';
         const isQuizActive = document.getElementById('quizArea')?.style.display !== 'none';
@@ -212,6 +242,10 @@ const Proctor = {
 
         const now = Date.now();
         if (now - this.lastViolationTime < 2000) return;
+
+        // Simpan kondisi sebelum ditambah (untuk rollback jika ternyata ini event refresh)
+        this.lastViolationPrevCount = this.tabSwitchCount;
+        this.wasBlockedBeforeLastViolation = this.isBlocked;
         this.lastViolationTime = now;
 
         this.tabSwitchCount++;
@@ -236,14 +270,16 @@ const Proctor = {
 
     initTabSwitchMonitoring() {
         document.addEventListener('visibilitychange', () => {
+            if (this.isUnloading) return;
             if (document.hidden || document.visibilityState === 'hidden') {
                 this.catatPelanggaran();
             }
         });
 
         window.addEventListener('blur', () => {
+            if (this.isUnloading) return;
             setTimeout(() => {
-                if (!document.hasFocus()) {
+                if (!this.isUnloading && !document.hasFocus()) {
                     this.catatPelanggaran();
                 }
             }, 150);
@@ -252,6 +288,7 @@ const Proctor = {
 
     initSplitScreenMonitoring() {
         window.addEventListener('resize', () => {
+            if (this.isUnloading) return;
             const activeTag = document.activeElement?.tagName;
             if (activeTag === 'INPUT' || activeTag === 'TEXTAREA') return;
 
@@ -311,10 +348,13 @@ const Proctor = {
         this.tutupPeringatan();
 
         const blockScreen = document.getElementById('blockScreen');
-        const tombolBukaBlokir = `
-            <div id="wrapUnlockPengawas" style="margin-top:20px; text-align:center;">
-                <button id="btnUnlockPengawas" type="button" style="background:#ffffff; color:#991b1b; border:none; padding:12px 22px; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.25);">
+        const tombolAksiBlokir = `
+            <div id="wrapUnlockPengawas" style="margin-top:22px; display:flex; flex-wrap:wrap; gap:12px; justify-content:center; align-items:center;">
+                <button id="btnUnlockPengawas" type="button" style="background:#ffffff; color:#991b1b; border:none; padding:12px 20px; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.25);">
                     🔑 Buka Blokir (Kode Pengawas)
+                </button>
+                <button id="btnResetAdminBlock" type="button" style="background:rgba(0,0,0,0.35); color:#ffffff; border:1.5px solid rgba(255,255,255,0.75); padding:11px 20px; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer;">
+                    🔄 Reset Admin
                 </button>
             </div>
         `;
@@ -326,14 +366,14 @@ const Proctor = {
             blockScreen.style.justifyContent = 'center';
 
             if (!document.getElementById('wrapUnlockPengawas')) {
-                blockScreen.insertAdjacentHTML('beforeend', tombolBukaBlokir);
+                blockScreen.insertAdjacentHTML('beforeend', tombolAksiBlokir);
             }
         } else {
             document.body.innerHTML = `
                 <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; background:#b91c1c; color:#ffffff; font-family:sans-serif; padding:24px; text-align:center;">
                     <h1 style="margin:0 0 12px 0;">AKSES UJIAN DIBLOKIR</h1>
                     <p style="margin:0 0 16px 0;">Batas pelanggaran telah terlampaui.</p>
-                    ${tombolBukaBlokir}
+                    ${tombolAksiBlokir}
                 </div>
             `;
         }
@@ -344,6 +384,15 @@ const Proctor = {
                 e.preventDefault();
                 e.stopPropagation();
                 this.bukaBlokirPengawas();
+            };
+        }
+
+        const btnReset = document.getElementById('btnResetAdminBlock');
+        if (btnReset) {
+            btnReset.onclick = (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                this.verifikasiReset();
             };
         }
 
@@ -396,7 +445,6 @@ const Proctor = {
         const setupLongPress = (elem) => {
             if (!elem) return;
             elem.addEventListener('touchstart', (e) => {
-                // Abaikan jika yang disentuh adalah tombol kode pengawas
                 if (e.target.closest('button')) return;
 
                 if (this.pressTimer) clearTimeout(this.pressTimer);
@@ -418,7 +466,6 @@ const Proctor = {
 
         setupLongPress(blockScreen);
         document.querySelectorAll('img').forEach((img) => {
-            // Jangan pasang dua kali jika gambar sudah berada di dalam blockScreen
             if (!blockScreen || !blockScreen.contains(img)) {
                 setupLongPress(img);
             }
@@ -436,6 +483,7 @@ const Proctor = {
             const config = this.getConfig();
             if (pass.trim() === config.passwordReset) {
                 this.isRedirecting = true;
+                this.isUnloading = true;
                 sessionStorage.clear();
                 localStorage.clear();
                 alert("Sistem berhasil di-reset! Mengalihkan ke halaman login...");
