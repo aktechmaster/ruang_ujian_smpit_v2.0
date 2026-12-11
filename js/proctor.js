@@ -72,10 +72,16 @@ const Proctor = {
         if (!isAndroidWebView && !isIOSWebView && !isCustomExambro) {
             const blockScreen = document.getElementById('blockScreen');
             const pesanBlokir = `
-                <div style="text-align:center; padding:24px; max-width:420px; margin:auto; font-family:sans-serif;">
-                    <h2 style="color:#dc2626; margin-bottom:12px;">AKSES DITOLAK</h2>
-                    <p style="color:#334155; line-height:1.6;">
-                        Ujian ini wajib dibuka menggunakan aplikasi <b>Exambro</b>.<br>
+                <div style="text-align:center; padding:28px; max-width:440px; margin:auto; font-family:sans-serif; color:#ffffff;">
+                    <div style="display:inline-block; background:rgba(0,0,0,0.25); border:1px solid rgba(255,255,255,0.4); padding:6px 14px; border-radius:999px; font-size:12px; font-weight:700; letter-spacing:1px; margin-bottom:14px;">
+                        PERINGATAN KEAMANAN
+                    </div>
+                    <h2 style="color:#ffffff; font-size:26px; font-weight:800; margin:0 0 12px 0; text-shadow:0 2px 4px rgba(0,0,0,0.25);">
+                        AKSES DITOLAK
+                    </h2>
+                    <p style="color:#ffffff; font-size:16px; line-height:1.65; margin:0;">
+                        Ujian ini wajib dibuka menggunakan aplikasi 
+                        <span style="background:#fef08a; color:#7f1d1d; padding:2px 8px; border-radius:4px; font-weight:800;">Exambro</span>.<br>
                         Dilarang membuka tautan ujian melalui browser biasa (Chrome / Safari).
                     </p>
                 </div>
@@ -85,7 +91,7 @@ const Proctor = {
                 blockScreen.innerHTML = pesanBlokir;
                 blockScreen.style.display = 'flex';
             } else {
-                document.body.innerHTML = `<div style="display:flex; align-items:center; justify-content:center; height:100vh;">${pesanBlokir}</div>`;
+                document.body.innerHTML = `<div style="display:flex; align-items:center; justify-content:center; height:100vh; background:#b91c1c;">${pesanBlokir}</div>`;
             }
             document.body.style.overflow = "hidden";
             return false;
@@ -169,7 +175,7 @@ const Proctor = {
             }
         });
 
-        // 2. Kehilangan Fokus Windows / Overlay (Perbaikan: gunakan !document.hasFocus())
+        // 2. Kehilangan Fokus Windows / Overlay
         window.addEventListener('blur', () => {
             setTimeout(() => {
                 if (!document.hasFocus()) {
@@ -247,7 +253,7 @@ const Proctor = {
         if (blockScreen) {
             blockScreen.style.display = 'flex';
         } else {
-            document.body.innerHTML = "<h1 style='color:red; text-align:center; padding-top:100px;'>AKSES UJIAN DIBLOKIR</h1>";
+            document.body.innerHTML = "<div style='display:flex; align-items:center; justify-content:center; height:100vh; background:#b91c1c; color:#ffffff; font-family:sans-serif;'><h1>AKSES UJIAN DIBLOKIR</h1></div>";
         }
         document.body.style.overflow = "hidden";
 
