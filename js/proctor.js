@@ -82,7 +82,7 @@ const Proctor = {
                     <p style="color:#ffffff; font-size:16px; line-height:1.65; margin:0;">
                         Ujian ini wajib dibuka menggunakan aplikasi 
                         <span style="background:#fef08a; color:#7f1d1d; padding:2px 8px; border-radius:4px; font-weight:800;">Exambro</span>.<br>
-                        Dilarang membuka tautan ujian melalui browser biasa (Chrome / Safari).
+                        Dilarang membuka tautan ujian melalui browser biasa.
                     </p>
                 </div>
             `;
