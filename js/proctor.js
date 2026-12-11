@@ -1,5 +1,5 @@
 /**
- * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced)
+ * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced + Bypass Pengawas)
  */
 const Proctor = {
     tabSwitchCount: 0,
@@ -14,6 +14,7 @@ const Proctor = {
         return {
             maxViolations: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.MAX_TAB_SWITCH_WARNINGS) || 3,
             passwordReset: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.PASSWORD_RESET) || "12345",
+            bypassPassword: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.BYPASS_PASSWORD) || "GURU123",
             autoSubmit: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.AUTO_SUBMIT_ON_MAX_VIOLATION) ?? true,
             enableRightClick: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ENABLE_DISABLE_RIGHT_CLICK) ?? true,
             enableDevTools: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ENABLE_DISABLE_DEVTOOLS_KEYS) ?? true,
@@ -32,7 +33,7 @@ const Proctor = {
 
         const config = this.getConfig();
 
-        // 2. Validasi Wajib Exambro (Tolak jika dibuka lewat Chrome/Safari biasa)
+        // 2. Validasi Wajib Exambro (Tolak jika dibuka lewat browser biasa, kecuali sudah diizinkan pengawas)
         if (config.requireExambro && !this.cekWajibExambro(config.allowedUserAgents)) {
             return;
         }
@@ -56,14 +57,19 @@ const Proctor = {
         if (config.enableSplitScreenCheck) this.initSplitScreenMonitoring();
     },
 
-    // Validasi apakah halaman dibuka dari WebView Exambro (Android/iOS) dan bukan browser biasa
+    // Validasi apakah halaman dibuka dari WebView Exambro atau sudah mendapat izin khusus pengawas
     cekWajibExambro(customKeywords = []) {
+        // Cek apakah sesi ini sudah diberi izin khusus oleh pengawas
+        if (sessionStorage.getItem('cbt_exambro_bypass') === 'true') {
+            return true;
+        }
+
         const ua = navigator.userAgent || "";
 
         // Deteksi WebView Android (; wv) atau Version/x.x khas WebView
         const isAndroidWebView = /; wv\)/i.test(ua) || (/Android/i.test(ua) && /Version\/\d+\.\d+/i.test(ua));
 
-        // Deteksi WebView iOS (WKWebView tidak menyertakan string "Safari/" maupun "CriOS/")
+        // Deteksi WebView iOS (WKWebView tidak menyertakan string "Safari/")
         const isIOSWebView = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(ua);
 
         // Deteksi kata kunci khusus dari aplikasi Exambro sekolah
@@ -79,11 +85,14 @@ const Proctor = {
                     <h2 style="color:#ffffff; font-size:26px; font-weight:800; margin:0 0 12px 0; text-shadow:0 2px 4px rgba(0,0,0,0.25);">
                         AKSES DITOLAK
                     </h2>
-                    <p style="color:#ffffff; font-size:16px; line-height:1.65; margin:0;">
+                    <p style="color:#ffffff; font-size:16px; line-height:1.65; margin:0 0 24px 0;">
                         Ujian ini wajib dibuka menggunakan aplikasi 
                         <span style="background:#fef08a; color:#7f1d1d; padding:2px 8px; border-radius:4px; font-weight:800;">Exambro</span>.<br>
-                        Dilarang membuka tautan ujian melalui browser biasa.
+                        Dilarang membuka tautan ujian melalui browser biasa (Chrome / Safari).
                     </p>
+                    <button id="btnBypassExambro" type="button" style="background:#ffffff; color:#991b1b; border:none; padding:12px 20px; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                        🔑 Izin Akses Khusus (Pengawas)
+                    </button>
                 </div>
             `;
 
@@ -94,20 +103,50 @@ const Proctor = {
                 document.body.innerHTML = `<div style="display:flex; align-items:center; justify-content:center; height:100vh; background:#b91c1c;">${pesanBlokir}</div>`;
             }
             document.body.style.overflow = "hidden";
+
+            // Hubungkan tombol izin khusus ke fungsi verifikasi
+            const btnBypass = document.getElementById('btnBypassExambro');
+            if (btnBypass) {
+                btnBypass.addEventListener('click', () => this.verifikasiBypass());
+            }
+
             return false;
         }
 
         return true;
     },
 
-    // Menampilkan lencana visual untuk memudahkan guru pengawas mengecek layar siswa
+    // Verifikasi kode izin khusus oleh guru pengawas di kelas
+    verifikasiBypass() {
+        const kode = prompt("MASUKKAN KODE IZIN KHUSUS PENGAWAS:");
+        if (!kode) return;
+
+        const config = this.getConfig();
+        if (kode === config.bypassPassword) {
+            sessionStorage.setItem('cbt_exambro_bypass', 'true');
+            alert("Akses khusus disetujui! Halaman akan dimuat ulang dalam mode pengawasan browser.");
+            window.location.reload();
+        } else {
+            alert("Kode Izin Khusus Salah! Hubungi pengawas ujian.");
+        }
+    },
+
+    // Menampilkan lencana status Exambro atau Akses Khusus bagi guru pengawas
     tampilkanBadgeExambro() {
         const elemInfo = document.getElementById('infoPelanggaran');
         if (elemInfo && !document.getElementById('badgeExambro')) {
+            const isBypass = sessionStorage.getItem('cbt_exambro_bypass') === 'true';
             const badge = document.createElement('span');
             badge.id = 'badgeExambro';
-            badge.innerText = ' • Exambro Aktif';
-            badge.style.color = '#16a34a';
+
+            if (isBypass) {
+                badge.innerText = ' • Akses Khusus (Browser)';
+                badge.style.color = '#d97706'; // Kuning-oranye agar pengawas tahu siswa ini perlu diawasi ekstra
+            } else {
+                badge.innerText = ' • Exambro Aktif';
+                badge.style.color = '#16a34a'; // Hijau jika memakai aplikasi Exambro resmi
+            }
+
             badge.style.fontSize = '0.85em';
             badge.style.fontWeight = 'bold';
             elemInfo.insertAdjacentElement('afterend', badge);
