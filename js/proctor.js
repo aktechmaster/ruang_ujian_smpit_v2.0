@@ -59,20 +59,13 @@ const Proctor = {
 
     // Validasi apakah halaman dibuka dari WebView Exambro atau sudah mendapat izin khusus pengawas
     cekWajibExambro(customKeywords = []) {
-        // Cek apakah sesi ini sudah diberi izin khusus oleh pengawas
         if (sessionStorage.getItem('cbt_exambro_bypass') === 'true') {
             return true;
         }
 
         const ua = navigator.userAgent || "";
-
-        // Deteksi WebView Android (; wv) atau Version/x.x khas WebView
         const isAndroidWebView = /; wv\)/i.test(ua) || (/Android/i.test(ua) && /Version\/\d+\.\d+/i.test(ua));
-
-        // Deteksi WebView iOS (WKWebView tidak menyertakan string "Safari/")
         const isIOSWebView = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(ua);
-
-        // Deteksi kata kunci khusus dari aplikasi Exambro sekolah
         const isCustomExambro = customKeywords.some(kw => ua.toLowerCase().includes(kw.toLowerCase()));
 
         if (!isAndroidWebView && !isIOSWebView && !isCustomExambro) {
@@ -104,7 +97,6 @@ const Proctor = {
             }
             document.body.style.overflow = "hidden";
 
-            // Hubungkan tombol izin khusus ke fungsi verifikasi
             const btnBypass = document.getElementById('btnBypassExambro');
             if (btnBypass) {
                 btnBypass.addEventListener('click', () => this.verifikasiBypass());
@@ -116,7 +108,7 @@ const Proctor = {
         return true;
     },
 
-    // Verifikasi kode izin khusus oleh guru pengawas di kelas
+    // Verifikasi kode izin khusus untuk masuk lewat browser biasa
     verifikasiBypass() {
         const kode = prompt("MASUKKAN KODE IZIN KHUSUS PENGAWAS:");
         if (!kode) return;
@@ -131,6 +123,22 @@ const Proctor = {
         }
     },
 
+    // Verifikasi kode pengawas untuk membuka blokir pelanggaran tanpa menghapus jawaban
+    bukaBlokirPengawas() {
+        const kode = prompt("MASUKKAN KODE PENGAWAS (BYPASS):");
+        if (!kode) return;
+
+        const config = this.getConfig();
+        if (kode === config.bypassPassword) {
+            sessionStorage.removeItem('cbt_is_blocked');
+            sessionStorage.setItem('cbt_tab_switches', '0');
+            alert("Blokir berhasil dibuka oleh pengawas! Ujian akan dilanjutkan.");
+            window.location.reload();
+        } else {
+            alert("Kode Pengawas Salah!");
+        }
+    },
+
     // Menampilkan lencana status Exambro atau Akses Khusus bagi guru pengawas
     tampilkanBadgeExambro() {
         const elemInfo = document.getElementById('infoPelanggaran');
@@ -141,10 +149,10 @@ const Proctor = {
 
             if (isBypass) {
                 badge.innerText = ' • Akses Khusus (Browser)';
-                badge.style.color = '#d97706'; // Kuning-oranye agar pengawas tahu siswa ini perlu diawasi ekstra
+                badge.style.color = '#d97706';
             } else {
                 badge.innerText = ' • Exambro Aktif';
-                badge.style.color = '#16a34a'; // Hijau jika memakai aplikasi Exambro resmi
+                badge.style.color = '#16a34a';
             }
 
             badge.style.fontSize = '0.85em';
@@ -153,7 +161,6 @@ const Proctor = {
         }
     },
 
-    // Memperbarui teks dan warna status pelanggaran di layar tanpa merusak DOM
     updateDisplay() {
         const elemCount = document.getElementById('violationCount');
         if (elemCount) {
@@ -170,18 +177,15 @@ const Proctor = {
         }
     },
 
-    // Pencatat Pelanggaran Utama (Dengan Guard Clause & Debounce)
     catatPelanggaran() {
         const modalPeringatan = document.getElementById('customPeringatan');
         const isModalOpen = modalPeringatan && modalPeringatan.style.display === 'flex';
         const isQuizActive = document.getElementById('quizArea')?.style.display !== 'none';
 
-        // Guard Clause: Jangan catat jika ujian selesai, terblokir, modal terbuka, atau tidak di area ujian
         if (sessionStorage.getItem('ujianSelesai') === 'true' || window.isConfirming || this.isBlocked || isModalOpen || !isQuizActive) {
             return;
         }
 
-        // Debounce: Jeda 2 detik untuk cegah double-count pada mobile browser
         const now = Date.now();
         if (now - this.lastViolationTime < 2000) return;
         this.lastViolationTime = now;
@@ -207,14 +211,12 @@ const Proctor = {
     },
 
     initTabSwitchMonitoring() {
-        // 1. Visibilitas Layar / Pindah Tab
         document.addEventListener('visibilitychange', () => {
             if (document.hidden || document.visibilityState === 'hidden') {
                 this.catatPelanggaran();
             }
         });
 
-        // 2. Kehilangan Fokus Windows / Overlay
         window.addEventListener('blur', () => {
             setTimeout(() => {
                 if (!document.hasFocus()) {
@@ -224,17 +226,14 @@ const Proctor = {
         });
     },
 
-    // 3. Deteksi Split-Screen atau Floating Window di HP
     initSplitScreenMonitoring() {
         window.addEventListener('resize', () => {
             const activeTag = document.activeElement?.tagName;
-            // Abaikan jika ukuran layar berubah karena keyboard virtual muncul saat mengetik jawaban
             if (activeTag === 'INPUT' || activeTag === 'TEXTAREA') return;
 
             const currentW = window.innerWidth;
             const currentH = window.innerHeight;
 
-            // Abaikan jika pengguna sekadar memutar layar (portrait <-> landscape)
             const wasLandscape = this.baseWidth > this.baseHeight;
             const isLandscape = currentW > currentH;
             if (wasLandscape !== isLandscape) {
@@ -243,7 +242,6 @@ const Proctor = {
                 return;
             }
 
-            // Jika tinggi/lebar layar menyusut drastis (> 28%), anggap split-screen / jendela mengambang
             if (currentH < this.baseHeight * 0.72 || currentW < this.baseWidth * 0.72) {
                 this.catatPelanggaran();
             }
@@ -289,11 +287,38 @@ const Proctor = {
         this.tutupPeringatan();
 
         const blockScreen = document.getElementById('blockScreen');
+        const tombolBukaBlokir = `
+            <div id="wrapUnlockPengawas" style="margin-top:20px; text-align:center;">
+                <button id="btnUnlockPengawas" type="button" style="background:#ffffff; color:#991b1b; border:none; padding:12px 22px; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,0.25);">
+                    🔑 Buka Blokir (Kode Pengawas)
+                </button>
+            </div>
+        `;
+
         if (blockScreen) {
             blockScreen.style.display = 'flex';
+            blockScreen.style.flexDirection = 'column';
+            blockScreen.style.alignItems = 'center';
+            blockScreen.style.justifyContent = 'center';
+
+            if (!document.getElementById('wrapUnlockPengawas')) {
+                blockScreen.insertAdjacentHTML('beforeend', tombolBukaBlokir);
+            }
         } else {
-            document.body.innerHTML = "<div style='display:flex; align-items:center; justify-content:center; height:100vh; background:#b91c1c; color:#ffffff; font-family:sans-serif;'><h1>AKSES UJIAN DIBLOKIR</h1></div>";
+            document.body.innerHTML = `
+                <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; background:#b91c1c; color:#ffffff; font-family:sans-serif; padding:24px; text-align:center;">
+                    <h1 style="margin:0 0 12px 0;">AKSES UJIAN DIBLOKIR</h1>
+                    <p style="margin:0 0 16px 0;">Batas pelanggaran telah terlampaui.</p>
+                    ${tombolBukaBlokir}
+                </div>
+            `;
         }
+
+        const btnUnlock = document.getElementById('btnUnlockPengawas');
+        if (btnUnlock) {
+            btnUnlock.onclick = () => this.bukaBlokirPengawas();
+        }
+
         document.body.style.overflow = "hidden";
 
         if (window.timerInterval) clearInterval(window.timerInterval);
@@ -326,9 +351,8 @@ const Proctor = {
         this.lastViolationTime = Date.now();
     },
 
-    // Reset Ujian Rahasia (Desktop & Mobile)
+    // Reset Ujian Rahasia (Desktop & Mobile) - Menghapus semua data & kembali ke Login
     initAdminReset() {
-        // Shortcut Desktop: Ctrl + Shift + 9 (mendukung baris angka atas maupun Numpad)
         document.addEventListener('keydown', (e) => {
             const isNine = e.code === 'Digit9' || e.code === 'Numpad9' || e.keyCode === 57 || e.key === '(';
 
@@ -339,7 +363,6 @@ const Proctor = {
             }
         }, true);
 
-        // Trigger Long Press Mobile (Tahan 5 Detik di BlockScreen / Logo)
         const setupLongPress = (elem) => {
             if (!elem) return;
             elem.addEventListener('touchstart', () => {
