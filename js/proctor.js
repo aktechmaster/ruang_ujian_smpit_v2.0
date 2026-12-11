@@ -1,5 +1,5 @@
 /**
- * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced + Bypass Pengawas)
+ * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced + Fix Double Prompt)
  */
 const Proctor = {
     tabSwitchCount: 0,
@@ -8,6 +8,9 @@ const Proctor = {
     pressTimer: null,
     baseWidth: window.innerWidth,
     baseHeight: window.innerHeight,
+    initialized: false,
+    isPromptOpen: false,
+    isRedirecting: false,
 
     // Konfigurasi Default (Bisa ditimpa oleh objek CONFIG global jika ada)
     getConfig() {
@@ -28,6 +31,9 @@ const Proctor = {
     },
 
     init() {
+        if (this.initialized) return;
+        this.initialized = true;
+
         // 1. Daftarkan reset admin PALING AWAL agar tetap aktif meski terblokir
         this.initAdminReset();
 
@@ -99,7 +105,11 @@ const Proctor = {
 
             const btnBypass = document.getElementById('btnBypassExambro');
             if (btnBypass) {
-                btnBypass.addEventListener('click', () => this.verifikasiBypass());
+                btnBypass.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    this.verifikasiBypass();
+                });
             }
 
             return false;
@@ -110,32 +120,46 @@ const Proctor = {
 
     // Verifikasi kode izin khusus untuk masuk lewat browser biasa
     verifikasiBypass() {
-        const kode = prompt("MASUKKAN KODE IZIN KHUSUS PENGAWAS:");
-        if (!kode) return;
+        if (this.isPromptOpen || this.isRedirecting) return;
+        this.isPromptOpen = true;
 
-        const config = this.getConfig();
-        if (kode === config.bypassPassword) {
-            sessionStorage.setItem('cbt_exambro_bypass', 'true');
-            alert("Akses khusus disetujui! Halaman akan dimuat ulang dalam mode pengawasan browser.");
-            window.location.reload();
-        } else {
-            alert("Kode Izin Khusus Salah! Hubungi pengawas ujian.");
+        try {
+            const kode = prompt("MASUKKAN KODE IZIN KHUSUS PENGAWAS:");
+            if (!kode) return;
+
+            const config = this.getConfig();
+            if (kode.trim() === config.bypassPassword) {
+                this.isRedirecting = true;
+                sessionStorage.setItem('cbt_exambro_bypass', 'true');
+                window.location.reload();
+            } else {
+                alert("Kode Izin Khusus Salah! Hubungi pengawas ujian.");
+            }
+        } finally {
+            this.isPromptOpen = false;
         }
     },
 
     // Verifikasi kode pengawas untuk membuka blokir pelanggaran tanpa menghapus jawaban
     bukaBlokirPengawas() {
-        const kode = prompt("MASUKKAN KODE PENGAWAS (BYPASS):");
-        if (!kode) return;
+        if (this.isPromptOpen || this.isRedirecting) return;
+        this.isPromptOpen = true;
 
-        const config = this.getConfig();
-        if (kode === config.bypassPassword) {
-            sessionStorage.removeItem('cbt_is_blocked');
-            sessionStorage.setItem('cbt_tab_switches', '0');
-            alert("Blokir berhasil dibuka oleh pengawas! Ujian akan dilanjutkan.");
-            window.location.reload();
-        } else {
-            alert("Kode Pengawas Salah!");
+        try {
+            const kode = prompt("MASUKKAN KODE PENGAWAS (BYPASS):");
+            if (!kode) return;
+
+            const config = this.getConfig();
+            if (kode.trim() === config.bypassPassword) {
+                this.isRedirecting = true;
+                sessionStorage.removeItem('cbt_is_blocked');
+                sessionStorage.setItem('cbt_tab_switches', '0');
+                window.location.reload();
+            } else {
+                alert("Kode Pengawas Salah!");
+            }
+        } finally {
+            this.isPromptOpen = false;
         }
     },
 
@@ -316,7 +340,11 @@ const Proctor = {
 
         const btnUnlock = document.getElementById('btnUnlockPengawas');
         if (btnUnlock) {
-            btnUnlock.onclick = () => this.bukaBlokirPengawas();
+            btnUnlock.onclick = (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                this.bukaBlokirPengawas();
+            };
         }
 
         document.body.style.overflow = "hidden";
@@ -354,6 +382,7 @@ const Proctor = {
     // Reset Ujian Rahasia (Desktop & Mobile) - Menghapus semua data & kembali ke Login
     initAdminReset() {
         document.addEventListener('keydown', (e) => {
+            if (e.repeat) return;
             const isNine = e.code === 'Digit9' || e.code === 'Numpad9' || e.keyCode === 57 || e.key === '(';
 
             if (e.ctrlKey && e.shiftKey && isNine) {
@@ -363,32 +392,59 @@ const Proctor = {
             }
         }, true);
 
+        const blockScreen = document.getElementById('blockScreen');
         const setupLongPress = (elem) => {
             if (!elem) return;
-            elem.addEventListener('touchstart', () => {
-                this.pressTimer = setTimeout(() => this.verifikasiReset(), 5000);
+            elem.addEventListener('touchstart', (e) => {
+                // Abaikan jika yang disentuh adalah tombol kode pengawas
+                if (e.target.closest('button')) return;
+
+                if (this.pressTimer) clearTimeout(this.pressTimer);
+                this.pressTimer = setTimeout(() => {
+                    this.pressTimer = null;
+                    this.verifikasiReset();
+                }, 5000);
             }, { passive: true });
 
-            const cancel = () => { if (this.pressTimer) clearTimeout(this.pressTimer); };
+            const cancel = () => {
+                if (this.pressTimer) {
+                    clearTimeout(this.pressTimer);
+                    this.pressTimer = null;
+                }
+            };
             elem.addEventListener('touchend', cancel);
             elem.addEventListener('touchmove', cancel);
         };
 
-        setupLongPress(document.getElementById('blockScreen'));
-        document.querySelectorAll('img').forEach(setupLongPress);
+        setupLongPress(blockScreen);
+        document.querySelectorAll('img').forEach((img) => {
+            // Jangan pasang dua kali jika gambar sudah berada di dalam blockScreen
+            if (!blockScreen || !blockScreen.contains(img)) {
+                setupLongPress(img);
+            }
+        });
     },
 
     verifikasiReset() {
-        const pass = prompt("PASSWORD RESET ADMIN:");
-        const config = this.getConfig();
-        if (pass === config.passwordReset) {
-            sessionStorage.clear();
-            localStorage.clear();
-            alert("Sistem berhasil di-reset! Mengalihkan ke halaman login...");
+        if (this.isPromptOpen || this.isRedirecting) return;
+        this.isPromptOpen = true;
 
-            window.location.href = config.loginUrl;
-        } else if (pass) {
-            alert("Password Salah!");
+        try {
+            const pass = prompt("PASSWORD RESET ADMIN:");
+            if (!pass) return;
+
+            const config = this.getConfig();
+            if (pass.trim() === config.passwordReset) {
+                this.isRedirecting = true;
+                sessionStorage.clear();
+                localStorage.clear();
+                alert("Sistem berhasil di-reset! Mengalihkan ke halaman login...");
+                window.location.href = config.loginUrl;
+            } else {
+                alert("Password Salah!");
+            }
+        } finally {
+            this.isPromptOpen = false;
         }
     }
 };
