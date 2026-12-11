@@ -1,11 +1,13 @@
 /**
- * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT
+ * PROCTORING ENGINE - Sistem Proteksi & Keamanan Ujian CBT (Enhanced)
  */
 const Proctor = {
     tabSwitchCount: 0,
     lastViolationTime: 0,
     isBlocked: false,
     pressTimer: null,
+    baseWidth: window.innerWidth,
+    baseHeight: window.innerHeight,
 
     // Konfigurasi Default (Bisa ditimpa oleh objek CONFIG global jika ada)
     getConfig() {
@@ -17,31 +19,93 @@ const Proctor = {
             enableDevTools: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ENABLE_DISABLE_DEVTOOLS_KEYS) ?? true,
             enableAntiTab: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ENABLE_ANTI_TAB_SWITCH) ?? true,
             enableCopyPaste: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ENABLE_DISABLE_COPY_PASTE) ?? true,
+            enableSplitScreenCheck: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ENABLE_SPLIT_SCREEN_CHECK) ?? true,
+            requireExambro: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.REQUIRE_EXAMBRO) ?? true,
+            allowedUserAgents: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.ALLOWED_USER_AGENTS) || ["Exambro", "ExamBrowser"],
             loginUrl: (typeof CONFIG !== 'undefined' && CONFIG.PROCTOR?.LOGIN_URL) || "index.html"
         };
     },
 
     init() {
-        // Daftarkan reset admin PALING AWAL agar tetap aktif meski halaman di-refresh saat terblokir
+        // 1. Daftarkan reset admin PALING AWAL agar tetap aktif meski terblokir
         this.initAdminReset();
 
-        // Load status terblokir & hitungan lama dari sessionStorage
+        const config = this.getConfig();
+
+        // 2. Validasi Wajib Exambro (Tolak jika dibuka lewat Chrome/Safari biasa)
+        if (config.requireExambro && !this.cekWajibExambro(config.allowedUserAgents)) {
+            return;
+        }
+
+        // 3. Load status terblokir & hitungan lama dari sessionStorage
         this.isBlocked = sessionStorage.getItem('cbt_is_blocked') === 'true';
         this.tabSwitchCount = parseInt(sessionStorage.getItem('cbt_tab_switches'), 10) || 0;
-        
+
         this.updateDisplay();
+        this.tampilkanBadgeExambro();
 
         if (this.isBlocked) {
             this.blockExam();
             return;
         }
 
-        const config = this.getConfig();
-
         if (config.enableRightClick) this.disableRightClick();
         if (config.enableDevTools) this.disableDevToolsKeys();
         if (config.enableCopyPaste) this.disableCopyPaste();
         if (config.enableAntiTab) this.initTabSwitchMonitoring();
+        if (config.enableSplitScreenCheck) this.initSplitScreenMonitoring();
+    },
+
+    // Validasi apakah halaman dibuka dari WebView Exambro (Android/iOS) dan bukan browser biasa
+    cekWajibExambro(customKeywords = []) {
+        const ua = navigator.userAgent || "";
+
+        // Deteksi WebView Android (; wv) atau Version/x.x khas WebView
+        const isAndroidWebView = /; wv\)/i.test(ua) || (/Android/i.test(ua) && /Version\/\d+\.\d+/i.test(ua));
+
+        // Deteksi WebView iOS (WKWebView tidak menyertakan string "Safari/" maupun "CriOS/")
+        const isIOSWebView = /(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(ua);
+
+        // Deteksi kata kunci khusus dari aplikasi Exambro sekolah
+        const isCustomExambro = customKeywords.some(kw => ua.toLowerCase().includes(kw.toLowerCase()));
+
+        if (!isAndroidWebView && !isIOSWebView && !isCustomExambro) {
+            const blockScreen = document.getElementById('blockScreen');
+            const pesanBlokir = `
+                <div style="text-align:center; padding:24px; max-width:420px; margin:auto; font-family:sans-serif;">
+                    <h2 style="color:#dc2626; margin-bottom:12px;">AKSES DITOLAK</h2>
+                    <p style="color:#334155; line-height:1.6;">
+                        Ujian ini wajib dibuka menggunakan aplikasi <b>Exambro</b>.<br>
+                        Dilarang membuka tautan ujian melalui browser biasa (Chrome / Safari).
+                    </p>
+                </div>
+            `;
+
+            if (blockScreen) {
+                blockScreen.innerHTML = pesanBlokir;
+                blockScreen.style.display = 'flex';
+            } else {
+                document.body.innerHTML = `<div style="display:flex; align-items:center; justify-content:center; height:100vh;">${pesanBlokir}</div>`;
+            }
+            document.body.style.overflow = "hidden";
+            return false;
+        }
+
+        return true;
+    },
+
+    // Menampilkan lencana visual untuk memudahkan guru pengawas mengecek layar siswa
+    tampilkanBadgeExambro() {
+        const elemInfo = document.getElementById('infoPelanggaran');
+        if (elemInfo && !document.getElementById('badgeExambro')) {
+            const badge = document.createElement('span');
+            badge.id = 'badgeExambro';
+            badge.innerText = ' • Exambro Aktif';
+            badge.style.color = '#16a34a';
+            badge.style.fontSize = '0.85em';
+            badge.style.fontWeight = 'bold';
+            elemInfo.insertAdjacentElement('afterend', badge);
+        }
     },
 
     // Memperbarui teks dan warna status pelanggaran di layar tanpa merusak DOM
@@ -105,16 +169,39 @@ const Proctor = {
             }
         });
 
-        // 2. Kehilangan Fokus Windows / Blur
+        // 2. Kehilangan Fokus Windows / Overlay (Perbaikan: gunakan !document.hasFocus())
         window.addEventListener('blur', () => {
             setTimeout(() => {
-                if (document.activeElement !== document.body) {
-                    const customAlert = document.getElementById('customPeringatan');
-                    if (customAlert && !customAlert.contains(document.activeElement)) {
-                        this.catatPelanggaran();
-                    }
+                if (!document.hasFocus()) {
+                    this.catatPelanggaran();
                 }
             }, 150);
+        });
+    },
+
+    // 3. Deteksi Split-Screen atau Floating Window di HP
+    initSplitScreenMonitoring() {
+        window.addEventListener('resize', () => {
+            const activeTag = document.activeElement?.tagName;
+            // Abaikan jika ukuran layar berubah karena keyboard virtual muncul saat mengetik jawaban
+            if (activeTag === 'INPUT' || activeTag === 'TEXTAREA') return;
+
+            const currentW = window.innerWidth;
+            const currentH = window.innerHeight;
+
+            // Abaikan jika pengguna sekadar memutar layar (portrait <-> landscape)
+            const wasLandscape = this.baseWidth > this.baseHeight;
+            const isLandscape = currentW > currentH;
+            if (wasLandscape !== isLandscape) {
+                this.baseWidth = currentW;
+                this.baseHeight = currentH;
+                return;
+            }
+
+            // Jika tinggi/lebar layar menyusut drastis (> 28%), anggap split-screen / jendela mengambang
+            if (currentH < this.baseHeight * 0.72 || currentW < this.baseWidth * 0.72) {
+                this.catatPelanggaran();
+            }
         });
     },
 
@@ -174,7 +261,7 @@ const Proctor = {
         if (modalPeringatan && textEl) {
             textEl.innerHTML = pesan;
             modalPeringatan.style.display = 'flex';
-            
+
             const box = modalPeringatan.querySelector('.peringatan-box');
             if (box) {
                 box.style.animation = 'none';
@@ -199,7 +286,7 @@ const Proctor = {
         // Shortcut Desktop: Ctrl + Shift + 9 (mendukung baris angka atas maupun Numpad)
         document.addEventListener('keydown', (e) => {
             const isNine = e.code === 'Digit9' || e.code === 'Numpad9' || e.keyCode === 57 || e.key === '(';
-            
+
             if (e.ctrlKey && e.shiftKey && isNine) {
                 e.preventDefault();
                 e.stopPropagation();
@@ -219,7 +306,6 @@ const Proctor = {
             elem.addEventListener('touchmove', cancel);
         };
 
-        // Langsung eksekusi tanpa dibungkus event DOMContentLoaded bersarang
         setupLongPress(document.getElementById('blockScreen'));
         document.querySelectorAll('img').forEach(setupLongPress);
     },
@@ -231,8 +317,7 @@ const Proctor = {
             sessionStorage.clear();
             localStorage.clear();
             alert("Sistem berhasil di-reset! Mengalihkan ke halaman login...");
-            
-            // Pengalihan otomatis ke halaman Login (Cegah ke soal dengan nama 'Siswa Ujian')
+
             window.location.href = config.loginUrl;
         } else if (pass) {
             alert("Password Salah!");
